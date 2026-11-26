@@ -19,6 +19,7 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private Button craftingButton;
         [SerializeField] private Button settingButton;
         [SerializeField] private Button questButton;
+        [SerializeField] private Button currencyShopButton;
 
         [Header("Views")]
         [SerializeField] private CustomizeView customizeView;
@@ -55,6 +56,7 @@ namespace Assets.Source.UI.Feature.HUD
             craftingButton.onClick.AddListener(() => Open(craftingView, craftingButton));
             settingButton.onClick.AddListener(() => uiService.ShowSetting());
             questButton.onClick.AddListener(() => uiService.ShowQuest());
+            currencyShopButton.onClick.AddListener(() => uiService.ShowCurrencyShop());
         }
 
         private void OnDestroy()

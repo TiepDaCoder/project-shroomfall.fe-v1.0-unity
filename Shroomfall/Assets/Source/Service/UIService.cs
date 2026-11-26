@@ -33,6 +33,7 @@ namespace Assets.Source.Service
         public event Action OnTravelBoardRequested;
         public event Action OnShopRequested;
         public event Action OnQuestRequested;
+        public event Action OnCurrencyShopRequested;
         public event Action OnCloseAllPopupsRequested;
         public event Action<bool> OnGlobalInteractableChanged;
         public event Action<CursorType> OnCursorChanged;
@@ -112,6 +113,11 @@ namespace Assets.Source.Service
         public void ShowQuest()
         {
             OnQuestRequested?.Invoke();
+        }
+
+        public void ShowCurrencyShop()
+        {
+            OnCurrencyShopRequested?.Invoke();
         }
 
         public void CloseAllPopups()

@@ -100,6 +100,10 @@ namespace Assets.Source.Core
             var questService = new QuestService();
             ServiceProvider.Register<QuestService>(questService);
 
+            // Currency service
+            var currencyService = new CurrencyService();
+            ServiceProvider.Register<CurrencyService>(currencyService);
+
             // Screen service
             var screenService = new ScreenService(screenEffectSpawner);
             ServiceProvider.Register<ScreenService>(screenService);
