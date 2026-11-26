@@ -34,22 +34,16 @@ namespace Assets.Source.Service
             gameService = Core.ServiceProvider.Get<GameService>();
             authService = Core.ServiceProvider.Get<AuthService>();
 
-            gameService.OnConnected = ConnectAsync;
-            gameService.OnDisconnected = DisconnectAsync;
-
             IsInitialized = true;
             return Task.CompletedTask;
         }
 
         public async Task ShutdownAsync()
         {
-            gameService.OnConnected = null;
-            gameService.OnDisconnected = null;
-
             await DisconnectAsync();
         }
 
-        private async Task ConnectAsync()
+        public async Task ConnectAsync()
         {
             var settings = new JsonSerializerSettings();
             settings.Converters.Add(new ComponentInstanceConverter());
@@ -72,7 +66,7 @@ namespace Assets.Source.Service
             IsConnected = true;
         }
 
-        private async Task DisconnectAsync()
+        public async Task DisconnectAsync()
         {
             if (connection == null)
                 return;

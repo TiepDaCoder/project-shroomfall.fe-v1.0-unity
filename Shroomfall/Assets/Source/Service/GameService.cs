@@ -4,7 +4,6 @@ using Assets.Source.Utility;
 using Assets.Source.Utility.Map;
 using Contract.DTO.Feature.Connection.Response;
 using Contract.DTO.Runtime.EntityDomain;
-using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using UnityEngine.SceneManagement;
@@ -18,15 +17,13 @@ namespace Assets.Source.Service
         private PlayerService playerService;
         private EntityService entityService;
         private DefinitionService definitionService;
+        private NetworkService networkService;
 
         private WorldBuilder worldBuilder;
         #endregion
 
         #region Properties
         public bool IsInitialized { get; private set; } = false;
-
-        public Func<Task> OnConnected { get; set; }
-        public Func<Task> OnDisconnected { get; set; }
         #endregion
 
         public GameService(
@@ -42,6 +39,7 @@ namespace Assets.Source.Service
             playerService = ServiceProvider.Get<PlayerService>();
             entityService = ServiceProvider.Get<EntityService>();
             definitionService = ServiceProvider.Get<DefinitionService>();
+            networkService = ServiceProvider.Get<NetworkService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -82,7 +80,7 @@ namespace Assets.Source.Service
         {
             AsyncHelper.Run(uiService, async () =>
             {
-                if (OnConnected != null) await OnConnected();
+                await networkService.ConnectAsync();
                 await definitionService.RefreshDefinitions();
                 uiService.SetState(UIState.ListSession);
             });
@@ -92,7 +90,7 @@ namespace Assets.Source.Service
         {
             AsyncHelper.Run(uiService, async () =>
             {
-                if (OnDisconnected != null) await OnDisconnected();
+                await networkService.DisconnectAsync();
                 DestructWorld();
             });
         }
