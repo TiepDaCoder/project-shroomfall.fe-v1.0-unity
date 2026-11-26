@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 735b37a9def59fd4a86da67e7ad265e3
+guid: 14a2709f3f7390c49b0290769105f312
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -125,7 +125,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: emoji-frame
+  - name: chat
     originalName: 
     pivot: {x: 0.5, y: 0}
     alignment: 9
@@ -135,9 +135,9 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 62
-      height: 199
-    spriteID: bb1469f146bad5b43a258f047fa6860d
+      width: 224
+      height: 224
+    spriteID: 13e6c3c683c66fa47ad19ae76d2dada1
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -151,25 +151,25 @@ ScriptedImporter:
   asepriteLayers:
   - layerIndex: 0
     uuid:
-      value0: 1408015092
+      value0: 4169979588
       value1: 0
       value2: 0
       value3: 0
     guid: 0
-    name: emoji-frame
+    name: chat
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: emoji-frame
+    - name: chat
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
         x: 0
         y: 0
-        width: 62
-        height: 199
-      spriteId: bb1469f146bad5b43a258f047fa6860d
+        width: 224
+        height: 224
+      spriteId: 13e6c3c683c66fa47ad19ae76d2dada1
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
@@ -178,5 +178,5 @@ ScriptedImporter:
   platformSettings: []
   generatePhysicsShape: 0
   secondarySpriteTextures: []
-  previousTextureSize: {x: 128, y: 256}
-  canvasSize: {x: 62, y: 199}
+  previousTextureSize: {x: 256, y: 256}
+  canvasSize: {x: 224, y: 224}
