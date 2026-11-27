@@ -68,6 +68,10 @@ namespace Assets.Source.Core
             var audioService = new AudioService(musicSource, ambientSource, uiSource, musicPlayer);
             ServiceProvider.Register<AudioService>(audioService);
 
+            // Chat service
+            var chatService = new ChatService();
+            ServiceProvider.Register<ChatService>(chatService);
+
             // Cursor service
             var cursorService = new CursorService(cursorCatalog);
             ServiceProvider.Register<CursorService>(cursorService);

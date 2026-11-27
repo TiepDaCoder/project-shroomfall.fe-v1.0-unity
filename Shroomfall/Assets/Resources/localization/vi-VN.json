@@ -349,6 +349,10 @@
       "value": "Bản đồ"
     },
     {
+      "key": "chat-view.chat-header",
+      "value": "Trò chuyện"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Nạp tiền"
     },

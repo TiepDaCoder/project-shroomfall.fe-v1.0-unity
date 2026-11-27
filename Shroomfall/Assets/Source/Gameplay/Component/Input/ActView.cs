@@ -183,7 +183,7 @@ namespace Assets.Source.Gameplay.Component.Input
 
         private void FixedUpdate()
         {
-            if (uiService.IsBackpackOpen || (tutorialService != null && !tutorialService.IsActive))
+            if (uiService.IsBackpackOpen || IsTyping() || (tutorialService != null && !tutorialService.IsActive))
             {
                 rb.linearVelocity = Vector2.zero;
                 return;

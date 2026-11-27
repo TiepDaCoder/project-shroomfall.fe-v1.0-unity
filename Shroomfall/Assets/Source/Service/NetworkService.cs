@@ -2,6 +2,7 @@
 using Assets.Source.Utility;
 using Contract;
 using Contract.DTO.Feature.Connection.Response;
+using Contract.DTO.Feature.Game.Command;
 using Contract.DTO.Feature.Game.Response;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Microsoft.AspNetCore.SignalR.Client;
@@ -163,6 +164,11 @@ namespace Assets.Source.Service
             connection.On<QuestProgressInstanceDTO>(
                 NetworkMethod.OnQuestProgressUpdated,
                 dto => { Core.ServiceProvider.Get<PlayerService>().OnQuestProgressUpdated(dto); });
+
+            // --- Chat Service ---
+            connection.On<ChatDTO>(
+                NetworkMethod.OnMessageChatted,
+                dto => { Core.ServiceProvider.Get<ChatService>().OnMessageChatted(dto); });
 
             // --- Session Service ---
             connection.On<SaveGameDTO>(

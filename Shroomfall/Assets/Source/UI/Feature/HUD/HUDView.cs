@@ -20,6 +20,7 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private Button settingButton;
         [SerializeField] private Button questButton;
         [SerializeField] private Button currencyShopButton;
+        [SerializeField] private Button chatButton;
 
         [Header("Views")]
         [SerializeField] private CustomizeView customizeView;
@@ -57,6 +58,7 @@ namespace Assets.Source.UI.Feature.HUD
             settingButton.onClick.AddListener(() => uiService.ShowSetting());
             questButton.onClick.AddListener(() => uiService.ShowQuest());
             currencyShopButton.onClick.AddListener(() => uiService.ShowCurrencyShop());
+            chatButton.onClick.AddListener(() => uiService.ShowChat());
         }
 
         private void OnDestroy()
@@ -74,6 +76,8 @@ namespace Assets.Source.UI.Feature.HUD
             craftingButton.onClick.RemoveAllListeners();
             settingButton.onClick.RemoveAllListeners();
             questButton.onClick.RemoveAllListeners();
+            currencyShopButton.onClick.RemoveAllListeners();
+            chatButton.onClick.RemoveAllListeners();
         }
 
         private void OnUIStateChanged(

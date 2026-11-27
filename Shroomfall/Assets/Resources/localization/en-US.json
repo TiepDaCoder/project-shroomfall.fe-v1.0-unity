@@ -349,6 +349,10 @@
       "value": "Travel board"
     },
     {
+      "key": "chat-view.chat-header",
+      "value": "Chatting"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Currency shop"
     },

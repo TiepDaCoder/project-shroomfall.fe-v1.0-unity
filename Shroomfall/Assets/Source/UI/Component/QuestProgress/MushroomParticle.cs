@@ -3,7 +3,6 @@ using UnityEngine.UI;
 
 namespace Assets.Source.UI.Component.QuestProgress
 {
-    // Self-driven UI particle: bursts out in a random direction, slows, spins, fades, then destroys itself
     [RequireComponent(typeof(Graphic))]
     public class MushroomParticle : MonoBehaviour
     {
