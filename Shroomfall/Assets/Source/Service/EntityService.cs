@@ -164,6 +164,22 @@ namespace Assets.Source.Service
             view.ApplyAppearance(entity, ColorHelper.ToColor(dto.Appearance.SkinColor), null);
         }
 
+        private void UpdateEntityOwnership(
+            EntityInstanceDTO entity,
+            EntityOwnershipChangedDTO dto)
+        {
+            var ownership = entity.Components.OfType<OwnershipInstanceDTO>().FirstOrDefault();
+            if (ownership != null)
+            {
+                ownership.Name = dto.Ownership.Name;
+                ownership.BirthDate = dto.Ownership.BirthDate;
+                ownership.Gender = dto.Ownership.Gender;
+                return;
+            }
+
+            entity.Components.Add(dto.Ownership);
+        }
+
         #region Senders
         #endregion
 
@@ -216,6 +232,21 @@ namespace Assets.Source.Service
 
                 UpdateEntityAppearance(entity, dto);
                 UpdateEntityAppearanceView(dto);
+            });
+        }
+
+        public void OnEntityOwnershipChanged(
+            EntityOwnershipChangedDTO dto)
+        {
+            CoroutineRunner.Instance.Schedule(() =>
+            {
+                if (!entities.TryGetValue(dto.EntityInstanceID, out var entity))
+                    return;
+
+                UpdateEntityOwnership(entity, dto);
+
+                if (entityViews.TryGetValue(dto.EntityInstanceID, out var view))
+                    view.SetName($"{EntityFactory.GetGenderIcon(dto.Ownership.Gender)} {dto.Ownership.Name}");
             });
         }
 

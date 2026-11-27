@@ -29,6 +29,9 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private Button submitButton;
         [SerializeField] private Button skinToLeftButton;
         [SerializeField] private Button skinToRightButton;
+        [SerializeField] private Button maleButton;
+        [SerializeField] private Button femaleButton;
+        [SerializeField] private Button unspecifiedButton;
 
         [Header("Scrolls")]
         [SerializeField] private Scroll skinScroll;
@@ -50,7 +53,6 @@ namespace Assets.Source.UI.Feature.HUD
 
         private UIService uiService;
         private PlayerService playerService;
-        private AuthService authService;
         private DefinitionService definitionService;
 
         private EntityDirection direction = EntityDirection.DOWN;
@@ -60,6 +62,8 @@ namespace Assets.Source.UI.Feature.HUD
         private string dobDayStr;
         private string dobMonthStr;
         private string dobYearStr;
+        private Gender gender = Gender.Unspecified;
+        private bool isInteractable = true;
         #endregion
 
         #region Properties
@@ -70,7 +74,6 @@ namespace Assets.Source.UI.Feature.HUD
         {
             uiService = ServiceProvider.Get<UIService>();
             playerService = ServiceProvider.Get<PlayerService>();
-            authService = ServiceProvider.Get<AuthService>();
             definitionService = ServiceProvider.Get<DefinitionService>();
 
             // UI Service
@@ -82,6 +85,9 @@ namespace Assets.Source.UI.Feature.HUD
             submitButton.onClick.AddListener(OnSubmitClicked);
             skinToLeftButton.onClick.AddListener(OnSkinToLeftClicked);
             skinToRightButton.onClick.AddListener(OnSkinToRightClicked);
+            maleButton.onClick.AddListener(OnMaleClicked);
+            femaleButton.onClick.AddListener(OnFemaleClicked);
+            unspecifiedButton.onClick.AddListener(OnUnspecifiedClicked);
 
             // Scrolls
             skinScroll.OnValueChanged += OnSkinChanged;
@@ -107,6 +113,9 @@ namespace Assets.Source.UI.Feature.HUD
             submitButton.onClick.RemoveListener(OnSubmitClicked);
             skinToLeftButton.onClick.RemoveListener(OnSkinToLeftClicked);
             skinToRightButton.onClick.RemoveListener(OnSkinToRightClicked);
+            maleButton.onClick.RemoveListener(OnMaleClicked);
+            femaleButton.onClick.RemoveListener(OnFemaleClicked);
+            unspecifiedButton.onClick.RemoveListener(OnUnspecifiedClicked);
 
             // Scrolls
             skinScroll.OnValueChanged -= OnSkinChanged;
@@ -126,6 +135,7 @@ namespace Assets.Source.UI.Feature.HUD
         {
             root.SetActive(true);
             CurrentAppearanceSync();
+            CurrentOwnershipSync();
         }
 
         public void Hide()
@@ -162,19 +172,22 @@ namespace Assets.Source.UI.Feature.HUD
         public void SetInteractable(
             bool interactable)
         {
+            isInteractable = interactable;
             submitButton.interactable = interactable;
+            RefreshGenderButtons();
         }
 
         private void OnSubmitClicked()
         {
             AsyncHelper.Run(uiService, async () =>
             {
-                Task updateProfileTask = Task.CompletedTask;
+                Task updateOwnershipTask = Task.CompletedTask;
                 if (!string.IsNullOrWhiteSpace(profileName) && TryGetValidDateOfBirth(out DateTime dob))
-                    updateProfileTask = authService.UpdateProfile(profileName, dob);
+                    updateOwnershipTask = playerService.UpdateOwnershipAsync(profileName, dob, gender);
 
                 Task updateAppearanceTask = playerService.UpdateAppearanceAsync(currentAppearance.SkinID, currentAppearance.SkinColor);
-                await Task.WhenAll(updateProfileTask, updateAppearanceTask);
+                await Task.WhenAll(updateOwnershipTask, updateAppearanceTask);
+                RefreshGenderButtons();
                 uiService.ShowToast(ToastType.Information, "Character updated successfully!");
             });
         }
@@ -252,6 +265,52 @@ namespace Assets.Source.UI.Feature.HUD
         #endregion
 
         #region Profile
+        private void CurrentOwnershipSync()
+        {
+            var ownership = playerService.Runtime?.Components.OfType<OwnershipInstanceDTO>().FirstOrDefault();
+            if (ownership == null)
+                return;
+
+            // Setting .text fires onValueChanged, which fills profileName and the dob strings
+            nameTextField.text = ownership.Name ?? string.Empty;
+            dobDayTextField.text = ownership.BirthDate?.Day.ToString() ?? string.Empty;
+            dobMonthTextField.text = ownership.BirthDate?.Month.ToString() ?? string.Empty;
+            dobYearTextField.text = ownership.BirthDate?.Year.ToString() ?? string.Empty;
+
+            gender = ownership.Gender;
+            RefreshGenderButtons();
+        }
+
+        private void OnMaleClicked()
+        {
+            SelectGender(Gender.Male);
+        }
+
+        private void OnFemaleClicked()
+        {
+            SelectGender(Gender.Female);
+        }
+
+        private void OnUnspecifiedClicked()
+        {
+            SelectGender(Gender.Unspecified);
+        }
+
+        private void SelectGender(
+            Gender value)
+        {
+            gender = value;
+            RefreshGenderButtons();
+        }
+
+        // The selected gender's button is disabled so it reads as chosen
+        private void RefreshGenderButtons()
+        {
+            maleButton.interactable = isInteractable && gender != Gender.Male;
+            femaleButton.interactable = isInteractable && gender != Gender.Female;
+            unspecifiedButton.interactable = isInteractable && gender != Gender.Unspecified;
+        }
+
         private void OnNameChanged(
             string value)
         {

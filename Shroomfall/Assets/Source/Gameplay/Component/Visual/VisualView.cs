@@ -61,6 +61,13 @@ namespace Assets.Source.Gameplay.Component.Visual
             if (skinRenderer != null)
                 skinRenderer.color = skinColor;
 
+            if (name != null)
+                SetName(name);
+        }
+
+        public void SetName(
+            string name)
+        {
             if (nameText != null)
                 nameText.text = name;
         }

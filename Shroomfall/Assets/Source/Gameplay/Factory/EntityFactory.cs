@@ -4,6 +4,7 @@ using Assets.Source.Service;
 using Assets.Source.Utility;
 using Contract.DTO.Runtime.EntityDomain;
 using Contract.DTO.Runtime.EntityDomain.Component;
+using Contract.Enum.EntityDomain;
 using System.Linq;
 using UnityEngine;
 
@@ -67,19 +68,43 @@ namespace Assets.Source.Gameplay.Factory
                 return null;
             }
 
+            string entityName = string.Empty;
+
+            if (ownershipComp != null)
+            {
+                string genderIcon = GetGenderIcon(ownershipComp.Gender);
+                entityName = $"{genderIcon} {ownershipComp.Name}";
+            }
+
             view.Initialize(
                 id: instance.Id,
                 collision: collisionComp,
-                startPosition: new Vector2(transformComp.Position.X, transformComp.Position.Y),
+                startPosition: new Vector2(
+                    transformComp.Position.X,
+                    transformComp.Position.Y
+                ),
                 dir: transformComp.FacingDirection,
                 action: transformComp.CurrentAction,
                 entity: appearanceComp != null ? entity : null,
-                color: appearanceComp != null ? ColorHelper.ToColor(appearanceComp.SkinColor) : Color.white,
-                name: isAuthorizedOwner ? ownershipComp.UserID : string.Empty,
+                color: appearanceComp != null
+                    ? ColorHelper.ToColor(appearanceComp.SkinColor)
+                    : Color.white,
+                name: entityName,
                 direction: direction
             );
 
             return view;
+        }
+
+        public static string GetGenderIcon(
+            Gender gender)
+        {
+            return gender switch
+            {
+                Gender.Male => "<sprite name=\"emoji-frame_20\">",
+                Gender.Female => "<sprite name=\"emoji-frame_21\">",
+                _ => "<sprite name=\"emoji-frame_22\">"
+            };
         }
         #endregion
     }

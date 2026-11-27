@@ -80,6 +80,12 @@ namespace Assets.Source.Gameplay.Factory
             visualView.ApplyAppearance(entity, color, name);
         }
 
+        public void SetName(
+            string name)
+        {
+            visualView.SetName(name);
+        }
+
         private void ApplyRotation(
             Vector2 dir)
         {

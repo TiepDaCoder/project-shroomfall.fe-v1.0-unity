@@ -135,6 +135,10 @@ namespace Assets.Source.Service
                 NetworkMethod.OnEntityAppearanceChanged,
                 dto => { Core.ServiceProvider.Get<EntityService>().OnEntityAppearanceChanged(dto); });
 
+            connection.On<EntityOwnershipChangedDTO>(
+                NetworkMethod.OnEntityOwnershipChanged,
+                dto => { Core.ServiceProvider.Get<EntityService>().OnEntityOwnershipChanged(dto); });
+
             connection.On<EntityVitalChangedDTO>(
                 NetworkMethod.OnEntityVitalChanged,
                 dto => { Core.ServiceProvider.Get<EntityService>().OnEntityVitalChanged(dto); Core.ServiceProvider.Get<PlayerService>().OnVitalChanged(dto); });

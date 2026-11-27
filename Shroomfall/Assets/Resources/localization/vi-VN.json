@@ -341,6 +341,18 @@
       "value": "Thử thách sắp xếp"
     },
     {
+      "key": "quest-view.quest-header",
+      "value": "Nhiệm vụ"
+    },
+    {
+      "key": "travel-board-view.travel-board-header",
+      "value": "Bản đồ"
+    },
+    {
+      "key": "currency-shop-view.currency-shop-header",
+      "value": "Nạp tiền"
+    },
+    {
       "key": "quest-progress-item.reward-header",
       "value": "Phần thưởng"
     },

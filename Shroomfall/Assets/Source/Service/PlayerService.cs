@@ -6,6 +6,7 @@ using Contract.DTO.Feature.Game.Response;
 using Contract.DTO.Runtime.EntityDomain;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.DTO.Runtime.MetaDomain;
+using Contract.Enum.EntityDomain;
 using Contract.Enum.MetaDomain.Item;
 using System;
 using System.Collections.Generic;
@@ -88,6 +89,22 @@ namespace Assets.Source.Service
 
             await HttpCaller.PutAsync<UpdatePlayerAppearanceDTO, VoidResponse>(
                 $"{Configuration.GAME_CONTROLLER}appearance", dto);
+        }
+
+        public async Task UpdateOwnershipAsync(
+            string name,
+            DateTime birthDate,
+            Gender gender)
+        {
+            var dto = new UpdatePlayerOwnershipDTO
+            {
+                Name = name,
+                BirthDate = birthDate,
+                Gender = gender,
+            };
+
+            await HttpCaller.PutAsync<UpdatePlayerOwnershipDTO, VoidResponse>(
+                $"{Configuration.GAME_CONTROLLER}ownership", dto);
         }
         #endregion
 
