@@ -35,6 +35,7 @@ namespace Assets.Source.Service
         public event Action OnQuestRequested;
         public event Action OnCurrencyShopRequested;
         public event Action OnChatRequested;
+        public event Action OnNotificationRequested;
         public event Action OnCloseAllPopupsRequested;
         public event Action<bool> OnGlobalInteractableChanged;
         public event Action<CursorType> OnCursorChanged;
@@ -124,6 +125,11 @@ namespace Assets.Source.Service
         public void ShowChat()
         {
             OnChatRequested?.Invoke();
+        }
+
+        public void ShowNotification()
+        {
+            OnNotificationRequested?.Invoke();
         }
 
         public void CloseAllPopups()

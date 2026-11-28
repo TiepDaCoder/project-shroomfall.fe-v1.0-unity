@@ -353,6 +353,10 @@
       "value": "Trò chuyện"
     },
     {
+      "key": "notification-view.notification-header",
+      "value": "Thông báo"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Nạp tiền"
     },

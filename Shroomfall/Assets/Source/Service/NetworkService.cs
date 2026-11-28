@@ -1,6 +1,7 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Utility;
 using Contract;
+using Contract.DTO.Feature.Admin.Command;
 using Contract.DTO.Feature.Connection.Response;
 using Contract.DTO.Feature.Game.Command;
 using Contract.DTO.Feature.Game.Response;
@@ -169,6 +170,11 @@ namespace Assets.Source.Service
             connection.On<ChatDTO>(
                 NetworkMethod.OnMessageChatted,
                 dto => { Core.ServiceProvider.Get<ChatService>().OnMessageChatted(dto); });
+
+            // --- Notification Service ---
+            connection.On<NotificationDTO>(
+                NetworkMethod.OnNotificationPushed,
+                dto => { Core.ServiceProvider.Get<NotificationService>().OnNotificationPushed(dto); });
 
             // --- Session Service ---
             connection.On<SaveGameDTO>(

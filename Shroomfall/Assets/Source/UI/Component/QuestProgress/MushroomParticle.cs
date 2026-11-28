@@ -75,6 +75,19 @@ namespace Assets.Source.UI.Component.QuestProgress
             if (t >= 1f)
                 Destroy(gameObject);
         }
+
+        public static void Burst(
+            MushroomParticle prefab,
+            RectTransform root,
+            Vector3 origin,
+            int count)
+        {
+            for (int i = 0; i < count; i++)
+            {
+                var particle = Instantiate(prefab, root);
+                particle.transform.position = origin;
+            }
+        }
         #endregion
     }
 }

@@ -213,12 +213,7 @@ namespace Assets.Source.UI.Feature.HUD
         private void NotifyUpdate()
         {
             // Burst from the toggle button's center
-            Vector3 origin = toggleButton.transform.position;
-            for (int i = 0; i < particleBurstCount; i++)
-            {
-                var particle = Instantiate(mushroomParticlePrefab, particleRoot);
-                particle.transform.position = origin;
-            }
+            MushroomParticle.Burst(mushroomParticlePrefab, particleRoot, toggleButton.transform.position, particleBurstCount);
 
             // The dot only matters while the list is hidden
             if (!isShown)

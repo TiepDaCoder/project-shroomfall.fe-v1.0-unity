@@ -96,6 +96,10 @@ namespace Assets.Source.Core
             var localizeService = new LocalizeService();
             ServiceProvider.Register<LocalizeService>(localizeService);
 
+            // Notification service
+            var notificationService = new NotificationService();
+            ServiceProvider.Register<NotificationService>(notificationService);
+
             // Player service
             var playerService = new PlayerService();
             ServiceProvider.Register<PlayerService>(playerService);

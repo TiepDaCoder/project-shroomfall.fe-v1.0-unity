@@ -353,6 +353,10 @@
       "value": "Chatting"
     },
     {
+      "key": "notification-view.notification-header",
+      "value": "Notification"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Currency shop"
     },
