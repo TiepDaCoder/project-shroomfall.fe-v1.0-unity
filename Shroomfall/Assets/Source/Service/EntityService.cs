@@ -180,6 +180,21 @@ namespace Assets.Source.Service
             entity.Components.Add(dto.Ownership);
         }
 
+        public string FindPlayerAt(
+            Vector2 worldPosition)
+        {
+            foreach (var (id, view) in entityViews)
+            {
+                if (view == null || !view.Contains(worldPosition))
+                    continue;
+
+                if (entities.TryGetValue(id, out var entity) && entity.Components.OfType<OwnershipInstanceDTO>().Any())
+                    return id;
+            }
+
+            return null;
+        }
+
         #region Senders
         #endregion
 

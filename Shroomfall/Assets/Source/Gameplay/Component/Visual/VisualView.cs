@@ -65,6 +65,13 @@ namespace Assets.Source.Gameplay.Component.Visual
                 SetName(name);
         }
 
+        public bool Contains(
+            Vector2 worldPosition)
+        {
+            Bounds bounds = skinRenderer.bounds;
+            return bounds.Contains(new Vector3(worldPosition.x, worldPosition.y, bounds.center.z));
+        }
+
         public void SetName(
             string name)
         {

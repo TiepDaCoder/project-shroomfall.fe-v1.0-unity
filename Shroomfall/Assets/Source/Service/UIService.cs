@@ -24,6 +24,7 @@ namespace Assets.Source.Service
         public UIState State { get; private set; }
         public CursorType CurrentCursor { get; private set; }
         public bool IsBackpackOpen { get; private set; }
+        public bool IsReportCapturing { get; set; }
 
         public event Action<UIService> OnUIStateChanged;
         public event Action OnBackpackToggle;
@@ -33,9 +34,11 @@ namespace Assets.Source.Service
         public event Action OnTravelBoardRequested;
         public event Action OnShopRequested;
         public event Action OnQuestRequested;
+        public event Action OnReportRequested;
         public event Action OnCurrencyShopRequested;
         public event Action OnChatRequested;
         public event Action OnNotificationRequested;
+        public event Action OnBannedRequested;
         public event Action OnCloseAllPopupsRequested;
         public event Action<bool> OnGlobalInteractableChanged;
         public event Action<CursorType> OnCursorChanged;
@@ -117,6 +120,11 @@ namespace Assets.Source.Service
             OnQuestRequested?.Invoke();
         }
 
+        public void ShowReport()
+        {
+            OnReportRequested?.Invoke();
+        }
+
         public void ShowCurrencyShop()
         {
             OnCurrencyShopRequested?.Invoke();
@@ -130,6 +138,11 @@ namespace Assets.Source.Service
         public void ShowNotification()
         {
             OnNotificationRequested?.Invoke();
+        }
+
+        public void ShowBanned()
+        {
+            OnBannedRequested?.Invoke();
         }
 
         public void CloseAllPopups()

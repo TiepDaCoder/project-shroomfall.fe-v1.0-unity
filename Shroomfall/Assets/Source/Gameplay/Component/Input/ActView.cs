@@ -63,7 +63,7 @@ namespace Assets.Source.Gameplay.Component.Input
                 return;
 
             var keyboard = Keyboard.current;
-            var mouse = Mouse.current;
+            var mouse = uiService.IsReportCapturing ? null : Mouse.current;
 
             if (keyboard == null)
                 return;

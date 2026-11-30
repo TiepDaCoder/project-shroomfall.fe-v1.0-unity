@@ -357,6 +357,22 @@
       "value": "Notification"
     },
     {
+      "key": "report-view.report-header",
+      "value": "Report"
+    },
+    {
+      "key": "report-view.description-placeholder",
+      "value": "Enter description. . ."
+    },
+    {
+      "key": "report-view.send-btn",
+      "value": "Send"
+    },
+    {
+      "key": "banned-view.announcement-header",
+      "value": "You have been banned!"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Currency shop"
     },

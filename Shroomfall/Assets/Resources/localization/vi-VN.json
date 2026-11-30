@@ -357,6 +357,22 @@
       "value": "Thông báo"
     },
     {
+      "key": "report-view.report-header",
+      "value": "Tố cáo"
+    },
+    {
+      "key": "report-view.description-placeholder",
+      "value": "Điền mô tả chi tiết. . ."
+    },
+    {
+      "key": "report-view.send-btn",
+      "value": "Gửi"
+    },
+    {
+      "key": "banned-view.announcement-header",
+      "value": "Bạn đã bị ban!"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Nạp tiền"
     },

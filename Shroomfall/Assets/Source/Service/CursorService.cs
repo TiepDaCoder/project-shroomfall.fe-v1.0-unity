@@ -9,6 +9,7 @@ namespace Assets.Source.Service
     {
         #region Attributes 
         private CursorCatalogSO cursorCatalog;
+        private bool isLocked;
         #endregion
 
         #region Properties
@@ -35,9 +36,26 @@ namespace Assets.Source.Service
             return Task.CompletedTask;
         }
 
+        public void LockCursor(
+            CursorType type)
+        {
+            isLocked = false;
+            SetCursor(type);
+            isLocked = true;
+        }
+
+        public void UnlockCursor()
+        {
+            isLocked = false;
+            SetCursor(CursorType.Default);
+        }
+
         public void SetCursor(
             CursorType type)
         {
+            if (isLocked)
+                return;
+
             Texture2D texture = cursorCatalog.Get(type);
             if (texture == null)
                 return;

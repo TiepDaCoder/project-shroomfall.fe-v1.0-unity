@@ -43,6 +43,14 @@ namespace Assets.Source.Utility
             return await ParseResponse<TResponse>(response);
         }
 
+        public static async Task<TResponse> PostFormAsync<TResponse>(
+            string endpoint,
+            MultipartFormDataContent form)
+        {
+            var response = await client.PostAsync(endpoint, form);
+            return await ParseResponse<TResponse>(response);
+        }
+
         public static async Task<TResponse> PutAsync<TRequest, TResponse>(
             string endpoint,
             TRequest dto)

@@ -166,6 +166,10 @@ namespace Assets.Source.Service
                 NetworkMethod.OnQuestProgressUpdated,
                 dto => { Core.ServiceProvider.Get<PlayerService>().OnQuestProgressUpdated(dto); });
 
+            connection.On<object>(
+                NetworkMethod.OnPlayerBanned,
+                _ => { Core.ServiceProvider.Get<PlayerService>().OnPlayerBanned(); });
+
             // --- Chat Service ---
             connection.On<ChatDTO>(
                 NetworkMethod.OnMessageChatted,

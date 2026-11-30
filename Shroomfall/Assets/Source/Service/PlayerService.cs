@@ -1,4 +1,5 @@
 ﻿using Assets.Source.Core;
+using Assets.Source.Enum;
 using Assets.Source.Utility;
 using Contract;
 using Contract.DTO.Feature.Game.Command;
@@ -21,6 +22,7 @@ namespace Assets.Source.Service
         #region Attributes
         private NetworkService networkService;
         private InventoryService inventoryService;
+        private UIService uiService;
         #endregion
 
         #region Properties
@@ -39,6 +41,7 @@ namespace Assets.Source.Service
         {
             networkService = ServiceProvider.Get<NetworkService>();
             inventoryService = ServiceProvider.Get<InventoryService>();
+            uiService = ServiceProvider.Get<UIService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -105,6 +108,24 @@ namespace Assets.Source.Service
 
             await HttpCaller.PutAsync<UpdatePlayerOwnershipDTO, VoidResponse>(
                 $"{Configuration.GAME_CONTROLLER}ownership", dto);
+        }
+
+        public async Task ReportPlayerAsync(
+            string targetPlayerInstanceId,
+            string description,
+            byte[] image)
+        {
+            using var form = new System.Net.Http.MultipartFormDataContent
+            {
+                { new System.Net.Http.StringContent(targetPlayerInstanceId), "targetPlayerInstanceId" },
+                { new System.Net.Http.StringContent(description ?? string.Empty), "description" },
+            };
+
+            var imageContent = new System.Net.Http.ByteArrayContent(image);
+            imageContent.Headers.ContentType = new System.Net.Http.Headers.MediaTypeHeaderValue("image/jpeg");
+            form.Add(imageContent, "image", "report.jpg");
+
+            await HttpCaller.PostFormAsync<VoidResponse>(Configuration.REPORT_CONTROLLER, form);
         }
         #endregion
 
@@ -244,6 +265,15 @@ namespace Assets.Source.Service
                     Runtime.Components.Add(new EconomicInstanceDTO { CurrentMoney = dto.CurrentMoney });
 
                 OnEconomicSync?.Invoke();
+            });
+        }
+
+        public void OnPlayerBanned()
+        {
+            CoroutineRunner.Instance.Schedule(() =>
+            {
+                uiService.SetState(UIState.MainMenu);
+                uiService.ShowBanned();
             });
         }
 

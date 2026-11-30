@@ -27,3 +27,5 @@ MonoBehaviour:
     texture: {fileID: 2800000, guid: f4430428ccba999448807ee4fa2bf315, type: 3}
   - type: 6
     texture: {fileID: 2800000, guid: 927af6043ad9bbd458f5e13dfc209a59, type: 3}
+  - type: 7
+    texture: {fileID: 2800000, guid: e15617fa923800240b28283b7830bc26, type: 3}

@@ -80,6 +80,12 @@ namespace Assets.Source.Gameplay.Factory
             visualView.ApplyAppearance(entity, color, name);
         }
 
+        public bool Contains(
+            Vector2 worldPosition)
+        {
+            return visualView.Contains(worldPosition);
+        }
+
         public void SetName(
             string name)
         {

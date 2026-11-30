@@ -11,5 +11,8 @@
         Enter,
         Text,
         Inspect,
+
+        // Report capture mode
+        Camera,
     }
 }
