@@ -6,6 +6,7 @@ using Contract.DTO.Feature.Connection.Response;
 using Contract.DTO.Runtime.EntityDomain;
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace Assets.Source.Service
@@ -88,10 +89,11 @@ namespace Assets.Source.Service
 
         public void End()
         {
+            DestructWorld();
+
             AsyncHelper.Run(uiService, async () =>
             {
                 await networkService.DisconnectAsync();
-                DestructWorld();
             });
         }
         #endregion
@@ -101,6 +103,11 @@ namespace Assets.Source.Service
         {
             playerService.UnloadPlayerData();
             entityService.UnloadEntitiesData();
+            worldBuilder.UnloadRoom();
+
+            // LocalView only ever moves X/Y to follow the player, Z stays as authored in the scene
+            if (Camera.main != null)
+                Camera.main.transform.position = new Vector3(0f, 0f, Camera.main.transform.position.z);
         }
 
         public void ConstructWorld(

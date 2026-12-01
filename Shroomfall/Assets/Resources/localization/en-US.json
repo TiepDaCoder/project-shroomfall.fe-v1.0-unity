@@ -325,6 +325,14 @@
       "value": "None"
     },
     {
+      "key": "setting-view.back-to-menu-header",
+      "value": "Back to Menu"
+    },
+    {
+      "key": "setting-view.back-to-menu-btn",
+      "value": "Back to Menu"
+    },
+    {
       "key": "crafting-view.search-placeholder",
       "value": "Search for item recipe..."
     },

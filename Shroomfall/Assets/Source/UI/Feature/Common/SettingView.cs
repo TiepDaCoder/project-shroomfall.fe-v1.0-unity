@@ -2,6 +2,7 @@ using Assets.Source.Core;
 using Assets.Source.Enum;
 using Assets.Source.Service;
 using Assets.Source.UI.Component.Shared;
+using Assets.Source.Utility;
 using Contract;
 using System.Collections.Generic;
 using TMPro;
@@ -20,6 +21,7 @@ namespace Assets.Source.UI.Feature.Common
         [SerializeField] private Button englishButton;
         [SerializeField] private Button vietnameseButton;
         [SerializeField] private Button closeButton;
+        [SerializeField] private Button backToMainMenuButton;
 
         [Header("Discrete Sliders")]
         [SerializeField] private DiscreteSlider musicSoundSlider;
@@ -51,6 +53,8 @@ namespace Assets.Source.UI.Feature.Common
         private LocalizeService localizeService;
         private AudioService audioService;
         private ScreenService screenService;
+        private GameService gameService;
+        private SessionService sessionService;
 
         public static SettingView Instance { get; private set; }
         #endregion
@@ -77,6 +81,8 @@ namespace Assets.Source.UI.Feature.Common
             localizeService = ServiceProvider.Get<LocalizeService>();
             audioService = ServiceProvider.Get<AudioService>();
             screenService = ServiceProvider.Get<ScreenService>();
+            gameService = ServiceProvider.Get<GameService>();
+            sessionService = ServiceProvider.Get<SessionService>();
 
             // UI Service
             uiService.OnSettingRequested += Open;
@@ -91,6 +97,7 @@ namespace Assets.Source.UI.Feature.Common
             englishButton.onClick.AddListener(OnEnglishClicked);
             vietnameseButton.onClick.AddListener(OnVietnameseClicked);
             closeButton.onClick.AddListener(OnClose);
+            backToMainMenuButton.onClick.AddListener(OnBackToMainMenuClicked);
 
             // Discrete Sliders
             musicSoundSlider.OnValueChanged += OnMusicVolumeChanged;
@@ -124,6 +131,7 @@ namespace Assets.Source.UI.Feature.Common
                 englishButton.onClick.RemoveListener(OnEnglishClicked);
                 vietnameseButton.onClick.RemoveListener(OnVietnameseClicked);
                 closeButton.onClick.RemoveListener(OnClose);
+                backToMainMenuButton.onClick.RemoveListener(OnBackToMainMenuClicked);
 
                 // Discrete Sliders
                 musicSoundSlider.OnValueChanged -= OnMusicVolumeChanged;
@@ -156,6 +164,7 @@ namespace Assets.Source.UI.Feature.Common
         {
             englishButton.interactable = interactable;
             vietnameseButton.interactable = interactable;
+            backToMainMenuButton.interactable = interactable;
             musicSoundSlider.enabled = interactable;
             ambientSoundSlider.enabled = interactable;
             uiSoundSlider.enabled = interactable;
@@ -197,6 +206,26 @@ namespace Assets.Source.UI.Feature.Common
         public void OnClose()
         {
             canvas.SetActive(false);
+        }
+
+        private void OnBackToMainMenuClicked()
+        {
+            canvas.SetActive(false);
+
+            AsyncHelper.Run(uiService, async () =>
+            {
+                try
+                {
+                    // Mirrors the ban flow: server releases the session before the client leaves
+                    await sessionService.UnloadSession();
+                }
+                finally
+                {
+                    // Always leave gameplay, even if the unload call failed
+                    uiService.SetState(UIState.MainMenu);
+                    gameService.End();
+                }
+            });
         }
 
         private void OnMusicVolumeChanged(

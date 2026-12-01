@@ -325,6 +325,14 @@
       "value": "Không"
     },
     {
+      "key": "setting-view.back-to-menu-header",
+      "value": "Quay lại Menu"
+    },
+    {
+      "key": "setting-view.back-to-menu-btn",
+      "value": "Về Menu"
+    },
+    {
       "key": "crafting-view.search-placeholder",
       "value": "Tìm kiếm công thức..."
     },

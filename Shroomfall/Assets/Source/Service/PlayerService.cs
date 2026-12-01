@@ -23,6 +23,7 @@ namespace Assets.Source.Service
         private NetworkService networkService;
         private InventoryService inventoryService;
         private UIService uiService;
+        private GameService gameService;
         #endregion
 
         #region Properties
@@ -42,6 +43,7 @@ namespace Assets.Source.Service
             networkService = ServiceProvider.Get<NetworkService>();
             inventoryService = ServiceProvider.Get<InventoryService>();
             uiService = ServiceProvider.Get<UIService>();
+            gameService = ServiceProvider.Get<GameService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -274,6 +276,7 @@ namespace Assets.Source.Service
             {
                 uiService.SetState(UIState.MainMenu);
                 uiService.ShowBanned();
+                gameService.End();
             });
         }
 

@@ -48,14 +48,19 @@ namespace Assets.Source.Utility.Map
                 return;
 
             // Unload old room
+            UnloadRoom();
+
+            // Load new room
+            currentRoom = Instantiate(asset.roomPrefab);
+        }
+
+        public void UnloadRoom()
+        {
             if (currentRoom != null)
             {
                 Destroy(currentRoom);
                 currentRoom = null;
             }
-
-            // Load new room
-            currentRoom = Instantiate(asset.roomPrefab);
         }
 
         #region Save to Json
