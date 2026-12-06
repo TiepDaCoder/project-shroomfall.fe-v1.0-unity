@@ -718,5 +718,185 @@
                 "Duration": 3.0
             }
         ]
+    },
+    {
+        "Id": "amanita-muscaria-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "amanita-muscaria-projectile",
+                "CollisionRole": 3,
+                "ShapeType": 1,
+                "Width": 0.4,
+                "Height": 0.4,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "amanita-muscaria-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "amanita-muscaria-projectile",
+                "Velocity": 12,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "amanita-muscaria-projectile",
+                "EffectDefinitionIDs": [
+                    "amanita-muscaria-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "amanita-muscaria-projectile",
+                "Duration": 3.0
+            }
+        ]
+    },
+    {
+        "Id": "marasmius-haematocephalus-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "marasmius-haematocephalus-projectile",
+                "CollisionRole": 3,
+                "ShapeType": 1,
+                "Width": 0.4,
+                "Height": 0.4,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "marasmius-haematocephalus-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "marasmius-haematocephalus-projectile",
+                "Velocity": 14,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "marasmius-haematocephalus-projectile",
+                "EffectDefinitionIDs": [
+                    "marasmius-haematocephalus-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "marasmius-haematocephalus-projectile",
+                "Duration": 3.0
+            }
+        ]
+    },
+    {
+        "Id": "mycena-chlorophos-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "mycena-chlorophos-projectile",
+                "CollisionRole": 3,
+                "ShapeType": 1,
+                "Width": 0.4,
+                "Height": 0.4,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "mycena-chlorophos-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "mycena-chlorophos-projectile",
+                "Velocity": 12,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "mycena-chlorophos-projectile",
+                "EffectDefinitionIDs": [
+                    "mycena-chlorophos-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "mycena-chlorophos-projectile",
+                "Duration": 3.0
+            }
+        ]
+    },
+    {
+        "Id": "pink-oyster-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "pink-oyster-projectile",
+                "CollisionRole": 3,
+                "ShapeType": 1,
+                "Width": 0.5,
+                "Height": 0.5,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "pink-oyster-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "pink-oyster-projectile",
+                "Velocity": 10,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "pink-oyster-projectile",
+                "EffectDefinitionIDs": [
+                    "pink-oyster-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "pink-oyster-projectile",
+                "Duration": 3.0
+            }
+        ]
     }
 ]

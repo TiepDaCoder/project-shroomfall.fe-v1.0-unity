@@ -196,3 +196,15 @@ MonoBehaviour:
   - id: stone-furnace
     icon: {fileID: -7911080910287723305, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
     animatorOverride: {fileID: 0}
+  - id: amanita-muscaria-weapon
+    icon: {fileID: 7723227176732947377, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    animatorOverride: {fileID: 0}
+  - id: marasmius-haematocephalus-weapon
+    icon: {fileID: 1248669304690805898, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    animatorOverride: {fileID: 0}
+  - id: mycena-chlorophos-weapon
+    icon: {fileID: -1611229363984969580, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    animatorOverride: {fileID: 0}
+  - id: pink-oyster-weapon
+    icon: {fileID: -6958834608127911907, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    animatorOverride: {fileID: 0}

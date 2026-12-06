@@ -2169,5 +2169,149 @@
         "Quantity": 20
       }
     ]
+  },
+  {
+    "Id": "amanita-muscaria-weapon",
+    "Type": 3,
+    "Category": 4,
+    "MaxStack": 1,
+    "MaxDurability": 100,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.amanita-muscaria-weapon.name",
+        "DescriptionKey": "item.amanita-muscaria-weapon.description"
+      },
+      "IconID": "amanita-muscaria-weapon"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "amanita-muscaria-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 50
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "amanita-muscaria-weapon",
+        "MaterialItemDefinitionID": "mushroom-dark",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "marasmius-haematocephalus-weapon",
+    "Type": 3,
+    "Category": 4,
+    "MaxStack": 1,
+    "MaxDurability": 100,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.marasmius-haematocephalus-weapon.name",
+        "DescriptionKey": "item.marasmius-haematocephalus-weapon.description"
+      },
+      "IconID": "marasmius-haematocephalus-weapon"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "marasmius-haematocephalus-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 50
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "marasmius-haematocephalus-weapon",
+        "MaterialItemDefinitionID": "mushroom-fire",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "mycena-chlorophos-weapon",
+    "Type": 3,
+    "Category": 4,
+    "MaxStack": 1,
+    "MaxDurability": 100,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.mycena-chlorophos-weapon.name",
+        "DescriptionKey": "item.mycena-chlorophos-weapon.description"
+      },
+      "IconID": "mycena-chlorophos-weapon"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "mycena-chlorophos-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 50
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "mycena-chlorophos-weapon",
+        "MaterialItemDefinitionID": "mushroom-light",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "pink-oyster-weapon",
+    "Type": 3,
+    "Category": 4,
+    "MaxStack": 1,
+    "MaxDurability": 100,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.pink-oyster-weapon.name",
+        "DescriptionKey": "item.pink-oyster-weapon.description"
+      },
+      "IconID": "pink-oyster-weapon"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "pink-oyster-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 50
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "pink-oyster-weapon",
+        "MaterialItemDefinitionID": "mushroom-earth",
+        "Quantity": 5
+      }
+    ]
   }
 ]

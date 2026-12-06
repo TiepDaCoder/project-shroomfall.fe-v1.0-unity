@@ -23,6 +23,7 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private Button currencyShopButton;
         [SerializeField] private Button chatButton;
         [SerializeField] private Button notificationButton;
+        [SerializeField] private Button galleryButton;
 
         [Header("Views")]
         [SerializeField] private CustomizeView customizeView;
@@ -63,6 +64,7 @@ namespace Assets.Source.UI.Feature.HUD
             currencyShopButton.onClick.AddListener(() => uiService.ShowCurrencyShop());
             chatButton.onClick.AddListener(() => uiService.ShowChat());
             notificationButton.onClick.AddListener(() => uiService.ShowNotification());
+            galleryButton.onClick.AddListener(() => uiService.ShowGallery());
         }
 
         private void OnDestroy()
@@ -84,6 +86,7 @@ namespace Assets.Source.UI.Feature.HUD
             currencyShopButton.onClick.RemoveAllListeners();
             chatButton.onClick.RemoveAllListeners();
             notificationButton.onClick.RemoveAllListeners();
+            galleryButton.onClick.RemoveAllListeners();
         }
 
         private void OnUIStateChanged(

@@ -2,6 +2,13 @@
   {
     "Id": "fire-shroom",
     "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.fire-shroom.name",
+        "DescriptionKey": "entity.fire-shroom.description"
+      },
+      "IconID": "fire-shroom"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
@@ -374,6 +381,13 @@
   {
     "Id": "ice-shroom",
     "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.ice-shroom.name",
+        "DescriptionKey": "entity.ice-shroom.description"
+      },
+      "IconID": "ice-shroom"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
@@ -746,6 +760,13 @@
   {
     "Id": "earth-shroom",
     "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.earth-shroom.name",
+        "DescriptionKey": "entity.earth-shroom.description"
+      },
+      "IconID": "earth-shroom"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
@@ -1118,6 +1139,13 @@
   {
     "Id": "dark-shroom",
     "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.dark-shroom.name",
+        "DescriptionKey": "entity.dark-shroom.description"
+      },
+      "IconID": "dark-shroom"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
@@ -1490,6 +1518,13 @@
   {
     "Id": "light-shroom",
     "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.light-shroom.name",
+        "DescriptionKey": "entity.light-shroom.description"
+      },
+      "IconID": "light-shroom"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
@@ -1856,6 +1891,1522 @@
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "light-shroom-weapon",
         "AttackRange": 3
+      }
+    ]
+  },
+  {
+    "Id": "amanita-muscaria",
+    "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.amanita-muscaria.name",
+        "DescriptionKey": "entity.amanita-muscaria.description"
+      },
+      "IconID": "amanita-muscaria"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "amanita-muscaria",
+        "CollisionRole": 1,
+        "ShapeType": 1,
+        "Width": 0.8,
+        "Height": 0.8,
+        "Radius": 0,
+        "IsBlocking": true,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "CharacteristicDefinitionDTO",
+        "EntityDefinitionID": "amanita-muscaria",
+        "AttributeValues": [
+          {
+            "Type": 0,
+            "BaseValue": 120,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 1,
+            "BaseValue": 80,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 11,
+            "BaseValue": 18,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 12,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 13,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 14,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 15,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 16,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 17,
+            "BaseValue": 3.2,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 18,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 19,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 20,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 21,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 22,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 23,
+            "BaseValue": 0.10,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 24,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 25,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 26,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 27,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 28,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 29,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 30,
+            "BaseValue": 0.98,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 31,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 32,
+            "BaseValue": 0.80,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 33,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 34,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ComponentType": "InventoryDefinitionDTO",
+        "EntityDefinitionID": "amanita-muscaria",
+        "SlotCount": 1,
+        "DefaultItems": [
+          {
+            "DefinitionID": "mushroom-dark",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "amanita-muscaria-weapon",
+            "Amount": 1,
+            "Quality": 0
+          }
+        ]
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "amanita-muscaria",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      },
+      {
+        "ComponentType": "AIDefinitionDTO",
+        "EntityDefinitionID": "amanita-muscaria",
+        "LeashDistance": 10,
+        "AggroRadius": 8,
+        "ThinkInterval": 0.2,
+        "IsAIControlled": true,
+        "EquippedItemDefinitionID": "amanita-muscaria-weapon",
+        "AttackRange": 2.5
+      }
+    ]
+  },
+  {
+    "Id": "marasmius-haematocephalus",
+    "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.marasmius-haematocephalus.name",
+        "DescriptionKey": "entity.marasmius-haematocephalus.description"
+      },
+      "IconID": "marasmius-haematocephalus"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "marasmius-haematocephalus",
+        "CollisionRole": 1,
+        "ShapeType": 1,
+        "Width": 0.8,
+        "Height": 0.8,
+        "Radius": 0,
+        "IsBlocking": true,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "CharacteristicDefinitionDTO",
+        "EntityDefinitionID": "marasmius-haematocephalus",
+        "AttributeValues": [
+          {
+            "Type": 0,
+            "BaseValue": 120,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 1,
+            "BaseValue": 80,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 11,
+            "BaseValue": 18,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 12,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 13,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 14,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 15,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 16,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 17,
+            "BaseValue": 3.2,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 18,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 19,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 20,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 21,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 22,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 23,
+            "BaseValue": 0.10,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 24,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 25,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 26,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 27,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 28,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 29,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 30,
+            "BaseValue": 0.98,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 31,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 32,
+            "BaseValue": 0.80,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 33,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 34,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ComponentType": "InventoryDefinitionDTO",
+        "EntityDefinitionID": "marasmius-haematocephalus",
+        "SlotCount": 1,
+        "DefaultItems": [
+          {
+            "DefinitionID": "mushroom-fire",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "marasmius-haematocephalus-weapon",
+            "Amount": 1,
+            "Quality": 0
+          }
+        ]
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "marasmius-haematocephalus",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      },
+      {
+        "ComponentType": "AIDefinitionDTO",
+        "EntityDefinitionID": "marasmius-haematocephalus",
+        "LeashDistance": 8,
+        "AggroRadius": 6,
+        "ThinkInterval": 0.2,
+        "IsAIControlled": true,
+        "EquippedItemDefinitionID": "marasmius-haematocephalus-weapon",
+        "AttackRange": 1.5
+      }
+    ]
+  },
+  {
+    "Id": "mycena-chlorophos",
+    "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.mycena-chlorophos.name",
+        "DescriptionKey": "entity.mycena-chlorophos.description"
+      },
+      "IconID": "mycena-chlorophos"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "mycena-chlorophos",
+        "CollisionRole": 1,
+        "ShapeType": 1,
+        "Width": 0.8,
+        "Height": 0.8,
+        "Radius": 0,
+        "IsBlocking": true,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "CharacteristicDefinitionDTO",
+        "EntityDefinitionID": "mycena-chlorophos",
+        "AttributeValues": [
+          {
+            "Type": 0,
+            "BaseValue": 120,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 1,
+            "BaseValue": 80,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 11,
+            "BaseValue": 18,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 12,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 13,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 14,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 15,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 16,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 17,
+            "BaseValue": 3.2,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 18,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 19,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 20,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 21,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 22,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 23,
+            "BaseValue": 0.10,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 24,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 25,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 26,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 27,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 28,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 29,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 30,
+            "BaseValue": 0.98,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 31,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 32,
+            "BaseValue": 0.80,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 33,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 34,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ComponentType": "InventoryDefinitionDTO",
+        "EntityDefinitionID": "mycena-chlorophos",
+        "SlotCount": 1,
+        "DefaultItems": [
+          {
+            "DefinitionID": "mushroom-light",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "mycena-chlorophos-weapon",
+            "Amount": 1,
+            "Quality": 0
+          }
+        ]
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "mycena-chlorophos",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      },
+      {
+        "ComponentType": "AIDefinitionDTO",
+        "EntityDefinitionID": "mycena-chlorophos",
+        "LeashDistance": 10,
+        "AggroRadius": 6,
+        "ThinkInterval": 0.25,
+        "IsAIControlled": true,
+        "EquippedItemDefinitionID": "mycena-chlorophos-weapon",
+        "AttackRange": 3
+      }
+    ]
+  },
+  {
+    "Id": "pink-oyster",
+    "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.pink-oyster.name",
+        "DescriptionKey": "entity.pink-oyster.description"
+      },
+      "IconID": "pink-oyster"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "pink-oyster",
+        "CollisionRole": 1,
+        "ShapeType": 1,
+        "Width": 0.9,
+        "Height": 0.9,
+        "Radius": 0,
+        "IsBlocking": true,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "CharacteristicDefinitionDTO",
+        "EntityDefinitionID": "pink-oyster",
+        "AttributeValues": [
+          {
+            "Type": 0,
+            "BaseValue": 120,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 1,
+            "BaseValue": 80,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 11,
+            "BaseValue": 18,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 12,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 13,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 14,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 15,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 16,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 17,
+            "BaseValue": 3.2,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 18,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 19,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 20,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 21,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 22,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 23,
+            "BaseValue": 0.10,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 24,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 25,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 26,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 27,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 28,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 29,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 30,
+            "BaseValue": 0.98,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 31,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 32,
+            "BaseValue": 0.80,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 33,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 34,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ComponentType": "InventoryDefinitionDTO",
+        "EntityDefinitionID": "pink-oyster",
+        "SlotCount": 2,
+        "DefaultItems": [
+          {
+            "DefinitionID": "mushroom-earth",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "pink-oyster-weapon",
+            "Amount": 1,
+            "Quality": 0
+          }
+        ]
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "pink-oyster",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      },
+      {
+        "ComponentType": "AIDefinitionDTO",
+        "EntityDefinitionID": "pink-oyster",
+        "LeashDistance": 7,
+        "AggroRadius": 5,
+        "ThinkInterval": 0.3,
+        "IsAIControlled": true,
+        "EquippedItemDefinitionID": "pink-oyster-weapon",
+        "AttackRange": 2
       }
     ]
   }

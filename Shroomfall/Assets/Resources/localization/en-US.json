@@ -381,6 +381,10 @@
       "value": "You have been banned!"
     },
     {
+      "key": "gallery-view.gallery-header",
+      "value": "Mushroom gallery"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Currency shop"
     },

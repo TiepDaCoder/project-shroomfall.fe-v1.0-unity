@@ -381,6 +381,10 @@
       "value": "Bạn đã bị ban!"
     },
     {
+      "key": "gallery-view.gallery-header",
+      "value": "Bộ sưu tập nấm"
+    },
+    {
       "key": "currency-shop-view.currency-shop-header",
       "value": "Nạp tiền"
     },

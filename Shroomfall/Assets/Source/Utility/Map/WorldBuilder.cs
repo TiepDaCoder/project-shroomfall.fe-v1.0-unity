@@ -174,7 +174,8 @@ namespace Assets.Source.Utility.Map
                     MinY = minYGrid,
                     MaxY = maxYGrid,
                     MinCount = marker.MinCount,
-                    MaxCount = marker.MaxCount
+                    MaxCount = marker.MaxCount,
+                    FromRoomDefinitionID = string.IsNullOrWhiteSpace(marker.FromRoomDefinitionID) ? null : marker.FromRoomDefinitionID.Trim()
                 });
             }
         }
@@ -257,6 +258,7 @@ namespace Assets.Source.Utility.Map
                 marker.RuleType = rule.Type;
                 marker.MinCount = rule.MinCount;
                 marker.MaxCount = rule.MaxCount;
+                marker.FromRoomDefinitionID = rule.FromRoomDefinitionID;
 
                 BoxCollider2D collider = areaObj.AddComponent<BoxCollider2D>();
                 if (collider != null)

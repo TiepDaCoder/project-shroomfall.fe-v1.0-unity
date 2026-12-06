@@ -9,10 +9,12 @@ namespace Assets.Source.Gameplay.Component.Visual
     public class YSortView : MonoBehaviour
     {
         #region Attributes
+        [SerializeField] private int layer;
         private SortingGroup group;
         private SpriteRenderer spriteRenderer;
         private const float SORT_STEP = 0.5f;
         private const int SORT_MULTIPLIER = 10;
+        private const int LAYER_MULTIPLIER = 10000;
         #endregion
 
         #region Unity Lifecycle
@@ -32,7 +34,7 @@ namespace Assets.Source.Gameplay.Component.Visual
             // Round to nearest 0.5 unit
             float snappedBottomY = Mathf.Round(bottomY / SORT_STEP) * SORT_STEP;
 
-            group.sortingOrder = Mathf.RoundToInt(-snappedBottomY * SORT_MULTIPLIER);
+            group.sortingOrder = layer * LAYER_MULTIPLIER + Mathf.RoundToInt(-snappedBottomY * SORT_MULTIPLIER);
         }
         #endregion
     }

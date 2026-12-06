@@ -334,5 +334,37 @@
     "Value": 18.0,
     "Duration": null,
     "Interval": null
+  },
+  {
+    "Id": "amanita-muscaria-effect",
+    "Type": 0,
+    "AttributeType": 9,
+    "Value": 15.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "marasmius-haematocephalus-effect",
+    "Type": 0,
+    "AttributeType": 6,
+    "Value": 20.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "mycena-chlorophos-effect",
+    "Type": 0,
+    "AttributeType": 10,
+    "Value": 15.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "pink-oyster-effect",
+    "Type": 0,
+    "AttributeType": 8,
+    "Value": 18.0,
+    "Duration": null,
+    "Interval": null
   }
 ]

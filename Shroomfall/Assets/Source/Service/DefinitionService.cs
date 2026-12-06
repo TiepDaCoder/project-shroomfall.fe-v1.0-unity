@@ -4,6 +4,7 @@ using Assets.Source.Utility;
 using Contract.DTO.Definition.EntityDomain.Component;
 using Contract.DTO.Definition.MetaDomain;
 using Contract.DTO.Feature.Design.Response;
+using Contract.Enum.EntityDomain;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -166,6 +167,12 @@ namespace Assets.Source.Service
             entityCache.TryGetValue(id, out var definition);
             return definition;
         }
+
+        public List<EntityDefinitionDTO> GetEntityDefinitions(
+            EntityType type)
+        {
+            return entityCache.Values.Where(x => x.Type == type).ToList();
+        }
         #endregion
 
         #region Senders
@@ -188,6 +195,18 @@ namespace Assets.Source.Service
 
             BuildCache();
             OnChanged?.Invoke();
+        }
+
+        public void OnDefinitionUpdated(
+            UpdateDefinitionNotificationDTO dto)
+        {
+            CoroutineRunner.Instance.Schedule(() =>
+            {
+                if (dto == null || dto.Version <= Version)
+                    return;
+
+                AsyncHelper.Run(RefreshDefinitions);
+            });
         }
         #endregion
         #endregion

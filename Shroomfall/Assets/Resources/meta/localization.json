@@ -564,6 +564,186 @@
                 "Key": "item.stone-furnace.description",
                 "Value": "Used for smelting ores into bars.",
                 "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.fire-shroom.name",
+                "Value": "Fire Shroom",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.fire-shroom.description",
+                "Value": "A hot-headed shroom that hurls fireballs at intruders.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.ice-shroom.name",
+                "Value": "Ice Shroom",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.ice-shroom.description",
+                "Value": "A chilly shroom that pelts foes with shards of frost.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.earth-shroom.name",
+                "Value": "Earth Shroom",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.earth-shroom.description",
+                "Value": "A sturdy shroom that flings clumps of hard soil.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.dark-shroom.name",
+                "Value": "Dark Shroom",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.dark-shroom.description",
+                "Value": "Lurks in the shadows and strikes with dark spores.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.light-shroom.name",
+                "Value": "Light Shroom",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.light-shroom.description",
+                "Value": "Glows brightly and fires beams of radiant light.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.amanita-muscaria.name",
+                "Value": "Fly Agaric",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.amanita-muscaria.description",
+                "Value": "Its red cap with white spots looks cute, but its spores are toxic.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.marasmius-haematocephalus.name",
+                "Value": "Blood Pinwheel",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.marasmius-haematocephalus.description",
+                "Value": "A tiny blood-red shroom that spins out burning embers.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.mycena-chlorophos.name",
+                "Value": "Glowing Mycena",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.mycena-chlorophos.description",
+                "Value": "Shines green in the dark and blinds foes with its glow.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.pink-oyster.name",
+                "Value": "Pink Oyster",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.pink-oyster.description",
+                "Value": "A frilly pink shroom that hurls chunks of earth.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.fire-shroom-weapon.name",
+                "Value": "Fire Shroom Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.fire-shroom-weapon.description",
+                "Value": "Shoots fireballs that burn on impact.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.ice-shroom-weapon.name",
+                "Value": "Ice Shroom Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.ice-shroom-weapon.description",
+                "Value": "Shoots shards of frost.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.earth-shroom-weapon.name",
+                "Value": "Earth Shroom Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.earth-shroom-weapon.description",
+                "Value": "Hurls clumps of hard soil.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.dark-shroom-weapon.name",
+                "Value": "Dark Shroom Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.dark-shroom-weapon.description",
+                "Value": "Fires bolts of dark spores.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.light-shroom-weapon.name",
+                "Value": "Light Shroom Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.light-shroom-weapon.description",
+                "Value": "Fires beams of radiant light.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.amanita-muscaria-weapon.name",
+                "Value": "Fly Agaric Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.amanita-muscaria-weapon.description",
+                "Value": "Fires toxic dark spores.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.marasmius-haematocephalus-weapon.name",
+                "Value": "Blood Pinwheel Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.marasmius-haematocephalus-weapon.description",
+                "Value": "Spins out burning embers.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mycena-chlorophos-weapon.name",
+                "Value": "Glowing Mycena Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mycena-chlorophos-weapon.description",
+                "Value": "Fires blinding green light.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.pink-oyster-weapon.name",
+                "Value": "Pink Oyster Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.pink-oyster-weapon.description",
+                "Value": "Hurls chunks of earth.",
+                "LocaleCode": "en-US"
             }
         ]
     },
@@ -1131,6 +1311,186 @@
             {
                 "Key": "item.stone-furnace.description",
                 "Value": "Dùng để nung quặng thành thỏi kim loại.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.fire-shroom.name",
+                "Value": "Nấm Lửa",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.fire-shroom.description",
+                "Value": "Cây nấm nóng tính, ném cầu lửa vào kẻ xâm nhập.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.ice-shroom.name",
+                "Value": "Nấm Băng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.ice-shroom.description",
+                "Value": "Cây nấm lạnh lùng, bắn mảnh băng vào kẻ thù.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.earth-shroom.name",
+                "Value": "Nấm Đất",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.earth-shroom.description",
+                "Value": "Cây nấm vững chãi, ném những cục đất cứng.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.dark-shroom.name",
+                "Value": "Nấm Bóng Tối",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.dark-shroom.description",
+                "Value": "Ẩn mình trong bóng tối và tấn công bằng bào tử bóng tối.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.light-shroom.name",
+                "Value": "Nấm Ánh Sáng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.light-shroom.description",
+                "Value": "Phát sáng rực rỡ và bắn ra tia sáng chói lóa.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.amanita-muscaria.name",
+                "Value": "Nấm Tán Đỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.amanita-muscaria.description",
+                "Value": "Mũ đỏ chấm trắng trông dễ thương, nhưng bào tử của nó rất độc.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.marasmius-haematocephalus.name",
+                "Value": "Nấm Chong Chóng Đỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.marasmius-haematocephalus.description",
+                "Value": "Cây nấm nhỏ đỏ như máu, xoay tít bắn ra tàn lửa.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.mycena-chlorophos.name",
+                "Value": "Nấm Phát Quang",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.mycena-chlorophos.description",
+                "Value": "Phát sáng xanh trong đêm và làm lóa mắt kẻ thù.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.pink-oyster.name",
+                "Value": "Nấm Sò Hồng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.pink-oyster.description",
+                "Value": "Cây nấm hồng diềm xếp nếp, ném những tảng đất.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.fire-shroom-weapon.name",
+                "Value": "Gậy Nấm Lửa",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.fire-shroom-weapon.description",
+                "Value": "Bắn cầu lửa thiêu đốt khi trúng đích.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.ice-shroom-weapon.name",
+                "Value": "Gậy Nấm Băng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.ice-shroom-weapon.description",
+                "Value": "Bắn ra những mảnh băng giá.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.earth-shroom-weapon.name",
+                "Value": "Gậy Nấm Đất",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.earth-shroom-weapon.description",
+                "Value": "Ném ra những cục đất cứng.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.dark-shroom-weapon.name",
+                "Value": "Gậy Nấm Bóng Tối",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.dark-shroom-weapon.description",
+                "Value": "Bắn ra luồng bào tử bóng tối.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.light-shroom-weapon.name",
+                "Value": "Gậy Nấm Ánh Sáng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.light-shroom-weapon.description",
+                "Value": "Bắn ra tia sáng chói lóa.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.amanita-muscaria-weapon.name",
+                "Value": "Gậy Nấm Tán Đỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.amanita-muscaria-weapon.description",
+                "Value": "Bắn ra bào tử bóng tối độc hại.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.marasmius-haematocephalus-weapon.name",
+                "Value": "Gậy Nấm Chong Chóng Đỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.marasmius-haematocephalus-weapon.description",
+                "Value": "Xoay tít bắn ra tàn lửa.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mycena-chlorophos-weapon.name",
+                "Value": "Gậy Nấm Phát Quang",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mycena-chlorophos-weapon.description",
+                "Value": "Bắn ra ánh sáng xanh chói mắt.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.pink-oyster-weapon.name",
+                "Value": "Gậy Nấm Sò Hồng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.pink-oyster-weapon.description",
+                "Value": "Ném ra những tảng đất.",
                 "LocaleCode": "vi-VN"
             }
         ]

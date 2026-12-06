@@ -19,9 +19,18 @@ MonoBehaviour:
   - id: witch-house
     icon: {fileID: 3137622165845021295, guid: 1312181b2c9b950489cb7612ad68f850, type: 3}
     roomPrefab: {fileID: 5221842360051744863, guid: f9ed32ad5bcc43445b3e638a191961b3, type: 3}
-  - id: village
-    icon: {fileID: 0}
-    roomPrefab: {fileID: 5221842360051744863, guid: 6036acd18ee9a284c812848d2cea490f, type: 3}
   - id: forest
     icon: {fileID: 0}
     roomPrefab: {fileID: 6056241005994587341, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+  - id: village
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 5221842360051744863, guid: 6036acd18ee9a284c812848d2cea490f, type: 3}
+  - id: grocery
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 1162714515473309222, guid: 0cf47a2a8518eb241a0c7f2ddd76f6a4, type: 3}
+  - id: guild
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 2507450054868275398, guid: 959697629fbe5234da3a4ad864b10716, type: 3}
+  - id: tarvern
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 7326537660610598808, guid: 24802727c16fa0d489f8269bb9d555c6, type: 3}

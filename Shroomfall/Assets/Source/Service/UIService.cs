@@ -39,6 +39,7 @@ namespace Assets.Source.Service
         public event Action OnChatRequested;
         public event Action OnNotificationRequested;
         public event Action OnBannedRequested;
+        public event Action OnGalleryRequested;
         public event Action OnCloseAllPopupsRequested;
         public event Action<bool> OnGlobalInteractableChanged;
         public event Action<CursorType> OnCursorChanged;
@@ -143,6 +144,11 @@ namespace Assets.Source.Service
         public void ShowBanned()
         {
             OnBannedRequested?.Invoke();
+        }
+
+        public void ShowGallery()
+        {
+            OnGalleryRequested?.Invoke();
         }
 
         public void CloseAllPopups()

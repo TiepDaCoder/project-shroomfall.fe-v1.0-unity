@@ -15,6 +15,8 @@ namespace Assets.Source.Utility.Map
         public int MinCount = 1;
         public int MaxCount = 1;
         public float Weight = 1;
+        [Tooltip("Player rules only: room definition ID the player arrives from. Empty = default spawn.")]
+        public string FromRoomDefinitionID;
 
         [Header("Visual")]
         [SerializeField]
@@ -123,7 +125,7 @@ namespace Assets.Source.Utility.Map
                 1f);
 
             // Label
-            label.text = EntityID;
+            label.text = string.IsNullOrWhiteSpace(FromRoomDefinitionID) ? EntityID : $"{EntityID}\nfrom {FromRoomDefinitionID}";
             label.color = textColor;
             label.fontSize = textSize;
             label.alignment = TextAlignmentOptions.Center;

@@ -3,6 +3,7 @@ using Assets.Source.Utility;
 using Contract;
 using Contract.DTO.Feature.Admin.Command;
 using Contract.DTO.Feature.Connection.Response;
+using Contract.DTO.Feature.Design.Response;
 using Contract.DTO.Feature.Game.Command;
 using Contract.DTO.Feature.Game.Response;
 using Contract.DTO.Runtime.EntityDomain.Component;
@@ -179,6 +180,11 @@ namespace Assets.Source.Service
             connection.On<NotificationDTO>(
                 NetworkMethod.OnNotificationPushed,
                 dto => { Core.ServiceProvider.Get<NotificationService>().OnNotificationPushed(dto); });
+
+            // --- Definition Service ---
+            connection.On<UpdateDefinitionNotificationDTO>(
+                NetworkMethod.OnDefinitionUpdated,
+                dto => { Core.ServiceProvider.Get<DefinitionService>().OnDefinitionUpdated(dto); });
 
             // --- Session Service ---
             connection.On<SaveGameDTO>(

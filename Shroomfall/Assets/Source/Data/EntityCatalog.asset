@@ -19,6 +19,18 @@ MonoBehaviour:
   - id: ice-shroom
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: eb923dc9fa8e18f41b47a2548a01b2d6, type: 2}
+  - id: amanita-muscaria
+    icon: {fileID: 21300000, guid: e2924e35e0a4eef46bf98fbdd32a26d1, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 1fcf7a82467b49f4c85f7b8e600f8b97, type: 2}
+  - id: marasmius-haematocephalus
+    icon: {fileID: 21300000, guid: 2eddc07b24190e5409a60706a1a1f5a6, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 4fa39b9b98f6c4f459281e059e66cbe5, type: 2}
+  - id: mycena-chlorophos
+    icon: {fileID: 21300000, guid: 00135281842580a49af9fb40f3c1c75b, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 7c9dfab61cbafb14493174a7c78e3a43, type: 2}
+  - id: pink-oyster
+    icon: {fileID: 21300000, guid: 140fc32950122c244b200e57b8709cda, type: 3}
+    animatorOverride: {fileID: 22100000, guid: dec976724427f66439e841b5e0652364, type: 2}
   - id: archer
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 49815628907d727499e4944415fc8cdb, type: 2}
@@ -52,21 +64,33 @@ MonoBehaviour:
   - id: wooden-table
     icon: {fileID: 3121697171005943431, guid: 15c50db7636ff4c4dba52370bbf203d9, type: 3}
     animatorOverride: {fileID: 22100000, guid: 66bc6c37731c9074388fe919b80814ec, type: 2}
-  - id: earth-shroom-projectile
-    icon: {fileID: 0}
-    animatorOverride: {fileID: 22100000, guid: e5de39befe076f845a61fdbef6353630, type: 2}
-  - id: ice-shroom-projectile
-    icon: {fileID: 0}
-    animatorOverride: {fileID: 22100000, guid: ef404218933066a4fb862a19606831f0, type: 2}
   - id: fire-shroom-projectile
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: f7171075ddd3eff43bc7e9ba03242332, type: 2}
+  - id: ice-shroom-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: ef404218933066a4fb862a19606831f0, type: 2}
+  - id: earth-shroom-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: e5de39befe076f845a61fdbef6353630, type: 2}
   - id: dark-shroom-projectile
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 6ac9b69f8684bcd4a9fc0fcd81188627, type: 2}
   - id: light-shroom-projectile
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 1bb3542d15f2725489284c96084f3055, type: 2}
+  - id: amanita-muscaria-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: d8ee6ea07e09b484c8c7601fd32ad1f1, type: 2}
+  - id: marasmius-haematocephalus-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 454dcdc2d61e1bf4d8878be822be01b8, type: 2}
+  - id: mycena-chlorophos-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 4c18ce9abfd519348a12360c47f00afc, type: 2}
+  - id: pink-oyster-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 4611b4aee60594c4db34515db46b3c27, type: 2}
   - id: default_item
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 211f3295b903c17419a70ccfd7583efe, type: 2}
