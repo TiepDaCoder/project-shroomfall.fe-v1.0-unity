@@ -744,6 +744,66 @@
                 "Key": "item.pink-oyster-weapon.description",
                 "Value": "Hurls chunks of earth.",
                 "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.witch-house.name",
+                "Value": "Witch House",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.witch-house.description",
+                "Value": "A cozy cottage tucked away in the woods. Your home, your rules.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village.name",
+                "Value": "Village",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village.description",
+                "Value": "The heart of the land, where mushroom folk gather and trade.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.forest.name",
+                "Value": "Forest",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.forest.description",
+                "Value": "Dense woods full of wild shrooms. Watch your step.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.grocery.name",
+                "Value": "Grocery",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.grocery.description",
+                "Value": "Fresh produce and everyday supplies for the journey ahead.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.guild.name",
+                "Value": "Guild",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.guild.description",
+                "Value": "Where adventurers take on quests and share their tales.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.tarvern.name",
+                "Value": "Tavern",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.tarvern.description",
+                "Value": "A warm, noisy spot to rest, have a drink, and hear the latest rumors.",
+                "LocaleCode": "en-US"
             }
         ]
     },
@@ -1491,6 +1551,66 @@
             {
                 "Key": "item.pink-oyster-weapon.description",
                 "Value": "Ném ra những tảng đất.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.witch-house.name",
+                "Value": "Nhà Phù Thủy",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.witch-house.description",
+                "Value": "Căn nhà ấm cúng nép mình trong rừng. Nhà của bạn, luật của bạn.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village.name",
+                "Value": "Ngôi Làng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village.description",
+                "Value": "Trái tim của vùng đất, nơi dân nấm tụ họp và trao đổi.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.forest.name",
+                "Value": "Khu Rừng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.forest.description",
+                "Value": "Rừng rậm đầy nấm hoang dã. Hãy cẩn thận từng bước.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.grocery.name",
+                "Value": "Tiệm Tạp Hóa",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.grocery.description",
+                "Value": "Nông sản tươi và vật dụng thiết yếu cho hành trình phía trước.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.guild.name",
+                "Value": "Hội Quán",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.guild.description",
+                "Value": "Nơi các nhà thám hiểm nhận nhiệm vụ và kể chuyện phiêu lưu.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.tarvern.name",
+                "Value": "Quán Rượu",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.tarvern.description",
+                "Value": "Góc ấm áp, náo nhiệt để nghỉ chân, uống một ly và nghe tin đồn mới nhất.",
                 "LocaleCode": "vi-VN"
             }
         ]

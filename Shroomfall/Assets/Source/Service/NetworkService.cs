@@ -55,7 +55,7 @@ namespace Assets.Source.Service
             connection = new HubConnectionBuilder()
                 .WithUrl(Configuration.HUB_URL, options => { options.AccessTokenProvider = () => authService.GetValidAccessToken(); })
                 .AddNewtonsoftJsonProtocol(options => { options.PayloadSerializerSettings = settings; })
-                .WithAutomaticReconnect()
+                .WithAutomaticReconnect(Array.ConvertAll(Constraint.RECONNECT_RETRY_SECONDS, s => TimeSpan.FromSeconds(s)))
                 .Build();
 
             BindServerEvents();

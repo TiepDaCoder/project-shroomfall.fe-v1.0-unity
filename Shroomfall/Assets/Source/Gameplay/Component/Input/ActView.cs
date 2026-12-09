@@ -59,6 +59,12 @@ namespace Assets.Source.Gameplay.Component.Input
 
         private void Update()
         {
+            if (uiService.IsTransitioning)
+            {
+                StopMovement();
+                return;
+            }
+
             if (IsTyping())
                 return;
 

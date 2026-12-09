@@ -25,16 +25,16 @@ namespace Assets.Source.Gameplay.Component.Input
             uiService = ServiceProvider.Get<UIService>();
         }
 
-        public async void Interact()
+        public void Interact()
         {
             switch (type)
             {
                 case TriggerPlateType.BackHome:
-                    await sessionService.BackHomeAsync();
+                    uiService.TransitionRoom(() => sessionService.BackHomeAsync());
                     break;
 
                 case TriggerPlateType.EnterHub:
-                    await sessionService.EnterHubAsync(hubRoomSpatialId);
+                    uiService.TransitionRoom(() => sessionService.EnterHubAsync(hubRoomSpatialId));
                     break;
 
                 case TriggerPlateType.TravelBoard:

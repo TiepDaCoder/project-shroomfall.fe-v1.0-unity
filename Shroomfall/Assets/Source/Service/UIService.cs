@@ -25,11 +25,13 @@ namespace Assets.Source.Service
         public CursorType CurrentCursor { get; private set; }
         public bool IsBackpackOpen { get; private set; }
         public bool IsReportCapturing { get; set; }
+        public bool IsTransitioning { get; set; }
 
         public event Action<UIService> OnUIStateChanged;
         public event Action OnBackpackToggle;
         public event Action<(ToastType type, string message)> OnToastRequested;
         public event Action<bool> OnLoadingRequested;
+        public event Action<Func<Task>> OnRoomTransitionRequested;
         public event Action OnSettingRequested;
         public event Action OnTravelBoardRequested;
         public event Action OnShopRequested;
@@ -99,6 +101,12 @@ namespace Assets.Source.Service
             bool isShown)
         {
             OnLoadingRequested?.Invoke(isShown);
+        }
+
+        public void TransitionRoom(
+            Func<Task> changeRoom)
+        {
+            OnRoomTransitionRequested?.Invoke(changeRoom);
         }
 
         public void ShowSetting()

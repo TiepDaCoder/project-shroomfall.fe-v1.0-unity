@@ -5,6 +5,7 @@ using Assets.Source.Utility;
 using Contract;
 using Contract.DTO.Definition.MetaDomain;
 using Contract.DTO.Runtime.MetaDomain;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
@@ -27,6 +28,9 @@ namespace Assets.Source.UI.Feature.Common
         [Header("References")]
         [SerializeField] private Transform content;
         [SerializeField] private TradingItem tradingItemPrefab;
+
+        [Header("Search")]
+        [SerializeField] private TMP_InputField searchTextField;
 
         [Header("Description")]
         [SerializeField] private TMP_Text descriptionText;
@@ -62,6 +66,9 @@ namespace Assets.Source.UI.Feature.Common
             buyTabButton.onClick.AddListener(ShowBuy);
             sellTabButton.onClick.AddListener(ShowSell);
 
+            // Search
+            searchTextField.onValueChanged.AddListener(OnSearchChanged);
+
             canvas.SetActive(false);
         }
 
@@ -79,11 +86,16 @@ namespace Assets.Source.UI.Feature.Common
             buyTabButton.onClick.RemoveAllListeners();
             sellTabButton.onClick.RemoveAllListeners();
 
+            // Search
+            searchTextField.onValueChanged.RemoveListener(OnSearchChanged);
+
             ClearTradingItems();
         }
 
         public void Open()
         {
+            // Cleared while the canvas is still hidden, so it doesn't trigger an extra render
+            searchTextField.text = string.Empty;
             canvas.SetActive(true);
             ShowBuy();
         }
@@ -123,6 +135,26 @@ namespace Assets.Source.UI.Feature.Common
             // The active tab is disabled so it reads as selected
             buyTabButton.interactable = isInteractable && isSellMode;
             sellTabButton.interactable = isInteractable && !isSellMode;
+        }
+        #endregion
+
+        #region Search
+        private void OnSearchChanged(
+            string searchText)
+        {
+            Render();
+        }
+
+        private bool MatchesSearch(
+            ItemDefinitionDTO definition)
+        {
+            string searchText = searchTextField.text.Trim();
+            if (string.IsNullOrEmpty(searchText))
+                return true;
+
+            // Matches the name the player sees, same as the crafting search
+            string localizedName = definitionService.GetLocalizedText(definition.Presentation.LocalizedText.NameKey);
+            return localizedName.IndexOf(searchText, StringComparison.OrdinalIgnoreCase) >= 0;
         }
         #endregion
 
@@ -187,8 +219,11 @@ namespace Assets.Source.UI.Feature.Common
         private void AddTradingItem(
             ItemDefinitionDTO definition,
             int price,
-            System.Action onTrade)
+            Action onTrade)
         {
+            if (!MatchesSearch(definition))
+                return;
+
             TradingItem tradingItem = Instantiate(tradingItemPrefab, content);
             tradingItem.Render(definition, price, isSellMode, onTrade);
             tradingItem.SetInteractable(isInteractable);

@@ -4,8 +4,8 @@
     "Type": 1,
     "Presentation": {
       "LocalizedText": {
-        "NameKey": "",
-        "DescriptionKey": ""
+        "NameKey": "room.tarvern.name",
+        "DescriptionKey": "room.tarvern.description"
       },
       "IconID": ""
     }

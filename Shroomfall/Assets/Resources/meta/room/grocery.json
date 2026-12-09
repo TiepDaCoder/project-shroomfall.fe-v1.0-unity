@@ -4,8 +4,8 @@
     "Type": 1,
     "Presentation": {
       "LocalizedText": {
-        "NameKey": "",
-        "DescriptionKey": ""
+        "NameKey": "room.grocery.name",
+        "DescriptionKey": "room.grocery.description"
       },
       "IconID": ""
     }

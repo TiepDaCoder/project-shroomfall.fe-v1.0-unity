@@ -1,6 +1,5 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Service;
-using Assets.Source.Utility;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -72,10 +71,8 @@ namespace Assets.Source.UI.Feature.Common
 
         private void TravelToForest()
         {
-            AsyncHelper.Run(uiService, async () =>
-            {
-                await sessionService.EnterHubAsync("forest");
-            });
+            Close();
+            uiService.TransitionRoom(() => sessionService.EnterHubAsync("forest"));
         }
         #endregion
     }

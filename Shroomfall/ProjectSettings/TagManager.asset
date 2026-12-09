@@ -47,6 +47,9 @@ TagManager:
   - name: Overlay
     uniqueID: 1319655831
     locked: 0
+  - name: Fader
+    uniqueID: 1206192527
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

@@ -4,8 +4,8 @@
     "Type": 1,
     "Presentation": {
       "LocalizedText": {
-        "NameKey": "",
-        "DescriptionKey": ""
+        "NameKey": "room.guild.name",
+        "DescriptionKey": "room.guild.description"
       },
       "IconID": ""
     }
