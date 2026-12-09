@@ -1,5 +1,6 @@
 using Assets.Source.Core;
 using Assets.Source.Service;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -11,10 +12,14 @@ namespace Assets.Source.UI.Feature.Common
         [Header("Root")]
         [SerializeField] private GameObject canvas;
 
+        [Header("Reason")]
+        [SerializeField] private TMP_Text reasonText;
+
         [Header("Buttons")]
         [SerializeField] private Button closeButton;
 
         private UIService uiService;
+        private string defaultReasonText;
         #endregion
 
         #region Properties
@@ -24,6 +29,7 @@ namespace Assets.Source.UI.Feature.Common
         private void Awake()
         {
             uiService = ServiceProvider.Get<UIService>();
+            defaultReasonText = reasonText != null ? reasonText.text : null;
 
             // Services
             uiService.OnBannedRequested += Open;
@@ -45,8 +51,13 @@ namespace Assets.Source.UI.Feature.Common
             closeButton.onClick.RemoveAllListeners();
         }
 
-        public void Open()
+        public void Open(
+            string reason)
         {
+            // The moderator's note when there is one, otherwise the default text from the prefab
+            if (reasonText != null)
+                reasonText.text = string.IsNullOrWhiteSpace(reason) ? defaultReasonText : reason;
+
             canvas.SetActive(true);
         }
 

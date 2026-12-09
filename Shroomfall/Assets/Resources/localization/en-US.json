@@ -419,6 +419,946 @@
     {
       "key": "cursor-message.not-enough-energy",
       "value": "Not enough energy"
+    },
+    {
+      "key": "customize-view.update-success-toast",
+      "value": "Character updated successfully!"
+    },
+    {
+      "key": "create-session-view.create-success-toast",
+      "value": "Session created successfully!"
+    },
+    {
+      "key": "api.claim-reader.claim-missing-user-id",
+      "value": "Your sign-in session is invalid. Please sign in again."
+    },
+    {
+      "key": "api.global-exception-handler.claim-missing-user-id",
+      "value": "An unexpected error occurred. Please try again later."
+    },
+    {
+      "key": "application.admin-handler.push-notification-message-invalid",
+      "value": "The notification message is invalid."
+    },
+    {
+      "key": "application.admin-handler.push-notification-objective-invalid",
+      "value": "The notification target is invalid."
+    },
+    {
+      "key": "application.component-discovery-registry.dto-missing-attribute",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.connection-handler.load-session-unauthorized-player",
+      "value": "You are not allowed to join this session."
+    },
+    {
+      "key": "application.connection-handler.unload-session-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.connection-handler.unload-session-transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-component-factory.component-dto-mapping-failed",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.ai-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.appearance-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.characteristic-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.collision-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.inventory-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.lifetime-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.projectile-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.definition-runtime-factory.triggered-effect-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.design-handler.currency-bundle-definition-not-found",
+      "value": "Currency bundle not found."
+    },
+    {
+      "key": "application.design-handler.effect-file-invalid-json",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.effect-file-payload-empty",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.effect-file-schema-parse-failed",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.entity-definition-not-found",
+      "value": "Entity definition not found."
+    },
+    {
+      "key": "application.design-handler.entity-file-invalid-json",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.entity-file-payload-empty",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.entity-file-schema-parse-failed",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.item-file-invalid-json",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.item-file-payload-empty",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.item-file-schema-parse-failed",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.localization-entry-not-found",
+      "value": "Localization entry not found."
+    },
+    {
+      "key": "application.design-handler.localization-file-invalid-json",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.localization-file-payload-empty",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.localization-file-schema-parse-failed",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.room-file-invalid-json",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.room-file-payload-empty",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.room-file-schema-parse-failed",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.entity-definition-service.mandatory-schema-elements-missing",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.entity-instance-factory.entity-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.entity-instance-factory.entity-type-not-supported",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.entity-instance-factory.invalid-item-context-type",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.entity-instance-factory.invalid-player-context-type",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.entity-instance-factory.invalid-projectile-context-type",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.entity-spawn-service.activate-transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.entity-spawn-service.no-spawn-cell-found",
+      "value": "There is no free space here."
+    },
+    {
+      "key": "application.entity-spawn-service.spawn-entity-creation-failed",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.entity-spawn-service.transition-transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.back-home-ownership-instance-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.back-home-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.back-home-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.buy-item-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.buy-item-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.chat-message-invalid",
+      "value": "Your message is invalid."
+    },
+    {
+      "key": "application.game-handler.chat-ownership-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.chat-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.chat-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.chat-too-frequent",
+      "value": "You are sending messages too fast. Please slow down."
+    },
+    {
+      "key": "application.game-handler.craft-item-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.craft-item-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.drop-item-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.drop-item-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.drop-item-transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.enter-hub-invalid-hub-room",
+      "value": "This area cannot be entered."
+    },
+    {
+      "key": "application.game-handler.enter-hub-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.enter-hub-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.move-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.move-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.move-transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.sell-item-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.sell-item-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.update-appearance-component-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.update-appearance-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.update-appearance-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.update-appearance-transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.update-ownership-component-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.update-ownership-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.update-ownership-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.update-ownership-transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.use-item-action-component-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.use-item-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.use-item-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.identity-handler.gooogle-auth-payload-missing",
+      "value": "Google sign-in failed. Please try again."
+    },
+    {
+      "key": "application.identity-handler.gooogle-id-token-missing",
+      "value": "Google sign-in failed. Please try again."
+    },
+    {
+      "key": "application.identity-handler.login-email-required",
+      "value": "Please enter your email."
+    },
+    {
+      "key": "application.identity-handler.login-invalid-credentials",
+      "value": "Incorrect email or password."
+    },
+    {
+      "key": "application.identity-handler.login-password-required",
+      "value": "Please enter your password."
+    },
+    {
+      "key": "application.identity-handler.refresh-token-user-not-found",
+      "value": "Your session has expired. Please sign in again."
+    },
+    {
+      "key": "application.identity-handler.register-email-already-exists",
+      "value": "This email is already registered."
+    },
+    {
+      "key": "application.identity-handler.register-email-required",
+      "value": "Please enter your email."
+    },
+    {
+      "key": "application.identity-handler.update-profile-user-not-found",
+      "value": "Your account could not be found."
+    },
+    {
+      "key": "application.initialization-service.collision-component-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.initialization-service.room-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.initialization-service.transform-component-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.inventory-service.drop-item-equipped",
+      "value": "Unequip this item before dropping it."
+    },
+    {
+      "key": "application.inventory-service.drop-item-not-found",
+      "value": "This item is no longer in your inventory."
+    },
+    {
+      "key": "application.inventory-service.drop-source-inventory-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.inventory-service.remove-target-inventory-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-duplicated",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-id",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-quantity",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-self-crafted",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.item-category-config-conflict",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.item-category-config-missing",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-service.buy-missing-transform",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.buy-not-enough-money",
+      "value": "Not enough money."
+    },
+    {
+      "key": "application.item-service.craft-item-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.craft-item-not-craftable",
+      "value": "This item cannot be crafted."
+    },
+    {
+      "key": "application.item-service.craft-missing-inventory",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.craft-missing-transform",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.craft-not-enough-materials",
+      "value": "Not enough materials."
+    },
+    {
+      "key": "application.item-service.melee-missing-transform",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.placeable-missing-transform",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.ranged-missing-transform",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.sell-item-equipped",
+      "value": "Unequip this item before selling it."
+    },
+    {
+      "key": "application.item-service.sell-item-not-found",
+      "value": "This item is no longer in your inventory."
+    },
+    {
+      "key": "application.item-service.sell-missing-inventory",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.trade-item-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.trade-item-not-tradable",
+      "value": "This item cannot be traded."
+    },
+    {
+      "key": "application.item-service.trade-missing-economic",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-amount-invalid",
+      "value": "The currency amount is invalid."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-economic-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.payment-handler.currency-bundle-expired",
+      "value": "This bundle has expired."
+    },
+    {
+      "key": "application.payment-handler.currency-bundle-not-found",
+      "value": "This bundle is not available."
+    },
+    {
+      "key": "application.quest-handler.can-not-accept-quest",
+      "value": "This quest cannot be accepted."
+    },
+    {
+      "key": "application.quest-handler.can-not-receive-reward",
+      "value": "You cannot receive this reward."
+    },
+    {
+      "key": "application.quest-handler.can-not-submit-quest",
+      "value": "This quest cannot be submitted yet."
+    },
+    {
+      "key": "application.quest-handler.player-instance-id-not-found-accept-quest",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.quest-handler.player-instance-id-not-found-gacha",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.quest-handler.player-instance-id-not-found-submit",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.quest-handler.player-instance-not-found-accept-quest",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.quest-handler.player-instance-not-found-gacha",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.quest-handler.player-instance-not-found-submit",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.report-handler.image-missing",
+      "value": "Please attach an image to your report."
+    },
+    {
+      "key": "application.report-handler.image-too-large",
+      "value": "The image is too large."
+    },
+    {
+      "key": "application.report-handler.image-type-invalid",
+      "value": "This image type is not supported."
+    },
+    {
+      "key": "application.report-handler.player-instance-id-missing",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.report-handler.report-not-found",
+      "value": "Report not found."
+    },
+    {
+      "key": "application.report-handler.reporter-not-found",
+      "value": "Your account could not be found."
+    },
+    {
+      "key": "application.report-handler.target-is-reporter",
+      "value": "You cannot report yourself."
+    },
+    {
+      "key": "application.report-handler.target-player-not-found",
+      "value": "The reported player could not be found."
+    },
+    {
+      "key": "application.report-handler.target-user-not-found",
+      "value": "The reported player could not be found."
+    },
+    {
+      "key": "application.report-handler.too-many-pending-reports",
+      "value": "You have too many pending reports. Please wait for them to be reviewed."
+    },
+    {
+      "key": "application.residency-service.player-not-found-in-system",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.residency-service.room-instance-not-found-in-persistence",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.residency-service.room-spatial-not-found-in-runtime",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.room-migration-service.player-spawn-rule-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.room-migration-service.room-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.room-migration-service.spawn-cell-not-found",
+      "value": "There is no free space in that area."
+    },
+    {
+      "key": "application.room-migration-service.transform-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.room-spatial-factory.create-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.room-spatial-factory.rehydrate-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.ai-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.characteristic-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.collision-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.inventory-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.item-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.lifetime-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.projectile-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.snapshot-type-not-supported",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.triggered-effect-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "domain.characteristic-instance.not-a-core-attribute",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "domain.characteristic-instance.not-a-vital-attribute",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "domain.collision-definition.box-height-missing",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.collision-definition.box-width-missing",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.collision-definition.circle-radius-missing",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.collision-definition.height-negative",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.collision-definition.radius-negative",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.collision-definition.unsupported-shape-type",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.collision-definition.width-negative",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.collision-shape-mapper.invalid-shape-type",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.currency-bundle-definition.amount-invalid",
+      "value": "Invalid bundle amount."
+    },
+    {
+      "key": "domain.currency-bundle-definition.expiry-invalid",
+      "value": "Invalid bundle expiry date."
+    },
+    {
+      "key": "domain.currency-bundle-definition.price-negative",
+      "value": "Bundle price cannot be negative."
+    },
+    {
+      "key": "domain.effect-definition.core-domain-interval-not-supported",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.effect-definition.direct-targeting-forbidden",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.effect-definition.duration-negative",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.effect-definition.instant-effect-interval-not-supported",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.effect-definition.interval-invalid",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "domain.locale.can-not-disable-default",
+      "value": "The default language cannot be disabled."
+    },
+    {
+      "key": "domain.ownership-instance.birth-date-invalid",
+      "value": "Invalid date of birth."
+    },
+    {
+      "key": "domain.ownership-instance.gender-invalid",
+      "value": "Invalid gender."
+    },
+    {
+      "key": "domain.ownership-instance.name-invalid",
+      "value": "Invalid name."
+    },
+    {
+      "key": "domain.password.password-required",
+      "value": "Please enter a password."
+    },
+    {
+      "key": "domain.player-report.already-resolved",
+      "value": "This report has already been resolved."
+    },
+    {
+      "key": "domain.player-report.invalid-description",
+      "value": "Please enter a valid report description."
+    },
+    {
+      "key": "domain.player-report.invalid-note",
+      "value": "Invalid note."
+    },
+    {
+      "key": "domain.player-report.invalid-user-id",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "domain.user-transaction.invalid-bundle-id",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "domain.user-transaction.invalid-status-transition",
+      "value": "This transaction cannot be updated."
+    },
+    {
+      "key": "domain.user-transaction.invalid-user-id",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "domain.user-transaction.paid-amount-mismatch",
+      "value": "The paid amount does not match the bundle price."
+    },
+    {
+      "key": "domain.user.account-deactivated",
+      "value": "This account has been deactivated."
+    },
+    {
+      "key": "domain.user.expired-refresh-token",
+      "value": "Your session has expired. Please sign in again."
+    },
+    {
+      "key": "domain.user.invalid-credentials",
+      "value": "Incorrect email or password."
+    },
+    {
+      "key": "domain.user.invalid-deactivation-reason",
+      "value": "Invalid deactivation reason."
+    },
+    {
+      "key": "domain.user.invalid-dob",
+      "value": "Invalid date of birth."
+    },
+    {
+      "key": "domain.user.invalid-gender",
+      "value": "Invalid gender."
+    },
+    {
+      "key": "domain.user.invalid-id",
+      "value": "Invalid account."
+    },
+    {
+      "key": "domain.user.invalid-name",
+      "value": "Invalid name."
+    },
+    {
+      "key": "domain.user.invalid-refresh-token",
+      "value": "Your session has expired. Please sign in again."
+    },
+    {
+      "key": "domain.user.missing-auth",
+      "value": "Please sign in with email/password or Google."
+    },
+    {
+      "key": "domain.user.password-not-set",
+      "value": "This account has no password. Please sign in with Google."
+    },
+    {
+      "key": "domain.world.entity-instance-not-found-on-moved",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "domain.world.entity-instance-not-found-on-room-changed",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "domain.world.room-spatial-not-found-on-entity-added",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "domain.world.room-spatial-not-found-on-entity-moved",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.ai-cache.duplicate-ai-component",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.appearance-cache.duplicate-appearance-component",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.cache-provider.load-all-failed",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.characteristic-cache.duplicate-characteristic-component",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.collision-cache.duplicate-collision-component",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.currency-grpc-client.credit-failed",
+      "value": "Could not add currency to your account. Please contact support."
+    },
+    {
+      "key": "infrastructure.discord-report-bot.channel-not-found",
+      "value": "Could not send the report. Please try again later."
+    },
+    {
+      "key": "infrastructure.discord-report-bot.not-ready",
+      "value": "Could not send the report. Please try again later."
+    },
+    {
+      "key": "infrastructure.discord-report-bot.post-failed",
+      "value": "Could not send the report. Please try again later."
+    },
+    {
+      "key": "infrastructure.email-service.invalid-recipient",
+      "value": "Invalid email address."
+    },
+    {
+      "key": "infrastructure.email-service.send-failed",
+      "value": "Could not send the email. Please try again later."
+    },
+    {
+      "key": "infrastructure.google-token-validator.google-validation-failed",
+      "value": "Google sign-in failed. Please try again."
+    },
+    {
+      "key": "infrastructure.hub-context-validator.connection-id-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "infrastructure.hub-context-validator.user-id-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "infrastructure.inventory-cache.duplicate-inventory-component",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.lifetime-cache.duplicate-lifetime-component",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.locale-cache.no-default-locale",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.payment-service.amount-not-whole-number",
+      "value": "Invalid payment amount."
+    },
+    {
+      "key": "infrastructure.payment-service.create-payment-link-failed",
+      "value": "Could not create the payment. Please try again later."
+    },
+    {
+      "key": "infrastructure.payment-service.webhook-verification-failed",
+      "value": "Payment verification failed."
+    },
+    {
+      "key": "infrastructure.player-grpc-client.kick-failed",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "infrastructure.player-grpc-client.lookup-failed",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "infrastructure.projectile-cache.duplicate-projectile-component",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.relational-uow.commit-failed",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "infrastructure.relational-uow.no-transaction-created",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "infrastructure.relational-uow.save-changes-failed",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "infrastructure.triggered-effect-cache.duplicate-triggered-effect-component",
+      "value": "Game data error. Please try again later."
     }
   ]
 }

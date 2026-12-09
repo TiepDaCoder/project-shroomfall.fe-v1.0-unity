@@ -29,7 +29,15 @@ namespace Assets.Source.Core
         {
             foreach (var service in services.Values)
             {
-                await service.ShutdownAsync();
+                // One failing service (server unreachable, expired login) must not stop the rest or block quitting
+                try
+                {
+                    await service.ShutdownAsync();
+                }
+                catch (Exception ex)
+                {
+                    UnityEngine.Debug.LogWarning($"{service.GetType().Name} shutdown failed: {ex.Message}");
+                }
             }
 
             services.Clear();

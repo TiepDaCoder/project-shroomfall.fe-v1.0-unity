@@ -31,6 +31,7 @@ namespace Assets.Source.Service
         public EntityInstanceDTO Runtime { get; private set; }
 
         public event Action OnCharacteristicSync;
+        public event Action OnEffectSync;
         public event Action OnEconomicSync;
         public event Action<bool> OnQuestProgressSync;
         #endregion
@@ -60,6 +61,7 @@ namespace Assets.Source.Service
             Runtime = runtime;
             inventoryService.SyncInventory();
             OnCharacteristicSync?.Invoke();
+            OnEffectSync?.Invoke();
             OnEconomicSync?.Invoke();
             OnQuestProgressSync?.Invoke(false);
         }
@@ -157,6 +159,22 @@ namespace Assets.Source.Service
                 }
 
                 OnCharacteristicSync?.Invoke();
+            });
+        }
+
+        public void OnPlayerEffectSync(
+            EffectContainerInstanceDTO dto)
+        {
+            CoroutineRunner.Instance.Schedule(() =>
+            {
+                if (Runtime?.Components == null || dto == null)
+                    return;
+
+                // Server sends the whole container, so replace it
+                Runtime.Components.RemoveAll(c => c is EffectContainerInstanceDTO);
+                Runtime.Components.Add(dto);
+
+                OnEffectSync?.Invoke();
             });
         }
 
@@ -270,12 +288,13 @@ namespace Assets.Source.Service
             });
         }
 
-        public void OnPlayerBanned()
+        public void OnPlayerBanned(
+            string reason)
         {
             CoroutineRunner.Instance.Schedule(() =>
             {
                 uiService.SetState(UIState.MainMenu);
-                uiService.ShowBanned();
+                uiService.ShowBanned(reason);
                 gameService.End();
             });
         }

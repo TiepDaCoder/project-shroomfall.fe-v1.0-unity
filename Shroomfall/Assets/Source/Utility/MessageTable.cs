@@ -1,29 +1,23 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Service;
-using Contract;
-using System.Collections.Generic;
 
 namespace Assets.Source.Utility
 {
     public static class MessageTable
     {
-        private static Dictionary<string, Dictionary<string, string>> table = new();
+        // Backend's default code for unhandled errors; shown when a code has no translation
+        private const string UNEXPECTED_ERROR_KEY = "api.global-exception-handler.claim-missing-user-id";
 
         #region Methods
         public static string Get(
             string key)
         {
-            if (table.TryGetValue(key, out var localized))
-            {
-                var localizeService = ServiceProvider.Get<LocalizeService>();
-                if (localizeService != null && localized.TryGetValue(localizeService.CurrentLocale, out var value))
-                    return value;
+            var localizeService = ServiceProvider.Get<LocalizeService>();
+            if (localizeService == null)
+                return key;
 
-                if (localized.TryGetValue(Constraint.DEFAULT_LOCALE, out var fallback))
-                    return fallback;
-            }
-
-            return key;
+            var value = localizeService.Get(key);
+            return value != key ? value : localizeService.Get(UNEXPECTED_ERROR_KEY);
         }
         #endregion
     }

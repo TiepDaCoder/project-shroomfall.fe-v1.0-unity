@@ -94,3 +94,6 @@ MonoBehaviour:
   - id: default_item
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 211f3295b903c17419a70ccfd7583efe, type: 2}
+  - id: sword-iron-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: bc8f407877068934f9b09788c525e89f, type: 2}

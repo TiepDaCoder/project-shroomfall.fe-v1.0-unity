@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5186a3696ef9d24bb7ecf8575f13a93, type: 3}
+  m_Name: EffectCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Data.EffectCatalogSO
+  effects:
+  - EffectID: sick
+    Icon: {fileID: -7217433598873114101, guid: b615450ae20200346abf672f0b467463, type: 3}
+  - EffectID: burn
+    Icon: {fileID: 6453187332081532952, guid: b615450ae20200346abf672f0b467463, type: 3}
+  - EffectID: haste
+    Icon: {fileID: 2359360783374536557, guid: b615450ae20200346abf672f0b467463, type: 3}
+  - EffectID: speed
+    Icon: {fileID: 5525550438901705981, guid: b615450ae20200346abf672f0b467463, type: 3}
+  - EffectID: health-regenerate
+    Icon: {fileID: -2059566790503159022, guid: b615450ae20200346abf672f0b467463, type: 3}
+  - EffectID: energy-regenerate
+    Icon: {fileID: 4156184783061075061, guid: b615450ae20200346abf672f0b467463, type: 3}
+  - EffectID: vampire
+    Icon: {fileID: -7397655832407173306, guid: b615450ae20200346abf672f0b467463, type: 3}

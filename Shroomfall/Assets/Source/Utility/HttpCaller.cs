@@ -1,5 +1,6 @@
 ﻿using Contract.DTO.Abstraction;
 using Newtonsoft.Json;
+using ResponseCode;
 using Newtonsoft.Json.Serialization;
 using System;
 using System.Net.Http;
@@ -92,7 +93,12 @@ namespace Assets.Source.Utility
                     // Deserialize the structured API Error payload
                     var error = JsonConvert.DeserializeObject<ApiErrorDTO>(body);
 
-                    if (error != null && !string.IsNullOrWhiteSpace(error.Code))
+                    // A deactivated account's message carries the user id to give the moderator, so show it as sent
+                    if (error != null && error.Code == DomainCode.UserCode.AccountDeactivated && !string.IsNullOrWhiteSpace(error.Message))
+                    {
+                        displayMessage = error.Message;
+                    }
+                    else if (error != null && !string.IsNullOrWhiteSpace(error.Code))
                     {
                         // Try to pass the unique code key into our message localization map
                         displayMessage = MessageTable.Get(error.Code);

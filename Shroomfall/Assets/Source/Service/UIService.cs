@@ -38,7 +38,7 @@ namespace Assets.Source.Service
         public event Action OnCurrencyShopRequested;
         public event Action OnChatRequested;
         public event Action OnNotificationRequested;
-        public event Action OnBannedRequested;
+        public event Action<string> OnBannedRequested;
         public event Action OnGalleryRequested;
         public event Action OnCloseAllPopupsRequested;
         public event Action<bool> OnGlobalInteractableChanged;
@@ -141,9 +141,10 @@ namespace Assets.Source.Service
             OnNotificationRequested?.Invoke();
         }
 
-        public void ShowBanned()
+        public void ShowBanned(
+            string reason = null)
         {
-            OnBannedRequested?.Invoke();
+            OnBannedRequested?.Invoke(reason);
         }
 
         public void ShowGallery()

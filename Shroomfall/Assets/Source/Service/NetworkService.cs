@@ -151,6 +151,10 @@ namespace Assets.Source.Service
                 NetworkMethod.OnPlayerCharacteristicSync,
                 dto => { Core.ServiceProvider.Get<PlayerService>().OnPlayerCharacteristicSync(dto); });
 
+            connection.On<EffectContainerInstanceDTO>(
+                NetworkMethod.OnPlayerEffectSync,
+                dto => { Core.ServiceProvider.Get<PlayerService>().OnPlayerEffectSync(dto); });
+
             connection.On<InventoryItemChangedDTO>(
                 NetworkMethod.OnInventoryItemChanged,
                 dto => { Core.ServiceProvider.Get<PlayerService>().OnInventoryItemChanged(dto); });
@@ -167,9 +171,9 @@ namespace Assets.Source.Service
                 NetworkMethod.OnQuestProgressUpdated,
                 dto => { Core.ServiceProvider.Get<PlayerService>().OnQuestProgressUpdated(dto); });
 
-            connection.On<object>(
+            connection.On<string>(
                 NetworkMethod.OnPlayerBanned,
-                _ => { Core.ServiceProvider.Get<PlayerService>().OnPlayerBanned(); });
+                reason => { Core.ServiceProvider.Get<PlayerService>().OnPlayerBanned(reason); });
 
             // --- Chat Service ---
             connection.On<ChatDTO>(

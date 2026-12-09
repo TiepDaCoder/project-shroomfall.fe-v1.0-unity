@@ -682,7 +682,7 @@
     },
     "ConsumableConfig": {
       "EffectDefinitionIDs": [
-        "raw-chicken-effect"
+        "sick"
       ]
     },
     "EquippableConfig": null,
@@ -1339,7 +1339,7 @@
     "EquippableConfig": {
       "Slot": 1,
       "EffectDefinitionIDs": [
-        "copper-chest-effect"
+        "copper-chestplate-effect"
       ]
     },
     "PlaceableConfig": null,
@@ -1495,7 +1495,7 @@
     "EquippableConfig": {
       "Slot": 1,
       "EffectDefinitionIDs": [
-        "iron-chest-effect"
+        "iron-chestplate-effect"
       ]
     },
     "PlaceableConfig": null,
@@ -1612,7 +1612,8 @@
     "EquippableConfig": {
       "Slot": 0,
       "EffectDefinitionIDs": [
-        "gold-head-effect"
+        "gold-head-effect",
+        "haste"
       ]
     },
     "PlaceableConfig": null,
@@ -1651,7 +1652,8 @@
     "EquippableConfig": {
       "Slot": 1,
       "EffectDefinitionIDs": [
-        "gold-chestplate-effect"
+        "gold-chestplate-effect",
+        "health-regenerate"
       ]
     },
     "PlaceableConfig": null,
@@ -1729,7 +1731,8 @@
     "EquippableConfig": {
       "Slot": 3,
       "EffectDefinitionIDs": [
-        "gold-shoe-effect"
+        "gold-shoe-effect",
+        "speed"
       ]
     },
     "PlaceableConfig": null,
@@ -1768,7 +1771,8 @@
     "EquippableConfig": {
       "Slot": 0,
       "EffectDefinitionIDs": [
-        "crystal-head-effect"
+        "crystal-head-effect",
+        "energy-regenerate"
       ]
     },
     "PlaceableConfig": null,
@@ -1807,7 +1811,8 @@
     "EquippableConfig": {
       "Slot": 1,
       "EffectDefinitionIDs": [
-        "crystal-chest-effect"
+        "crystal-chestplate-effect",
+        "vampire"
       ]
     },
     "PlaceableConfig": null,
@@ -1963,7 +1968,7 @@
     "EquippableConfig": {
       "Slot": 1,
       "EffectDefinitionIDs": [
-        "diamond-chest-effect"
+        "diamond-chestplate-effect"
       ]
     },
     "PlaceableConfig": null,

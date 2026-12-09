@@ -366,5 +366,61 @@
     "Value": 18.0,
     "Duration": null,
     "Interval": null
+  },
+  {
+    "Id": "sick",
+    "Type": 0,
+    "AttributeType": 5,
+    "Value": 3.0,
+    "Duration": 5.0,
+    "Interval": 1.0
+  },
+  {
+    "Id": "burn",
+    "Type": 0,
+    "AttributeType": 6,
+    "Value": 4.0,
+    "Duration": 6.0,
+    "Interval": 1.5
+  },
+  {
+    "Id": "haste",
+    "Type": 0,
+    "AttributeType": 30,
+    "Value": 0.1,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "speed",
+    "Type": 0,
+    "AttributeType": 17,
+    "Value": 1.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "health-regenerate",
+    "Type": 0,
+    "AttributeType": 4,
+    "Value": 2.0,
+    "Duration": null,
+    "Interval": 2.0
+  },
+  {
+    "Id": "energy-regenerate",
+    "Type": 0,
+    "AttributeType": 2,
+    "Value": 2.0,
+    "Duration": null,
+    "Interval": 2.0
+  },
+  {
+    "Id": "vampire",
+    "Type": 0,
+    "AttributeType": 32,
+    "Value": 0.1,
+    "Duration": null,
+    "Interval": null
   }
 ]

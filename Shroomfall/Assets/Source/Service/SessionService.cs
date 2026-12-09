@@ -10,6 +10,7 @@ namespace Assets.Source.Service
     {
         #region Attributes
         private GameService gameService;
+        private AuthService authService;
         #endregion
 
         #region Properties
@@ -22,6 +23,7 @@ namespace Assets.Source.Service
         public Task InitializeAsync()
         {
             gameService = ServiceProvider.Get<GameService>();
+            authService = ServiceProvider.Get<AuthService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -29,6 +31,10 @@ namespace Assets.Source.Service
 
         public async Task ShutdownAsync()
         {
+            // Not logged in: there is no server session to unload
+            if (authService?.Token == null)
+                return;
+
             await UnloadSession();
         }
 

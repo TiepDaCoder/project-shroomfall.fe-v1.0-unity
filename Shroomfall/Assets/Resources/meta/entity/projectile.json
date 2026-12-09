@@ -117,7 +117,7 @@
             {
                 "ComponentType": "ProjectileDefinitionDTO",
                 "EntityDefinitionID": "sword-iron-projectile",
-                "Velocity": 0,
+                "Velocity": 20,
                 "OnImpactSpawnEntityDefinitionID": null
             },
             {
@@ -130,7 +130,7 @@
             {
                 "ComponentType": "LifetimeDefinitionDTO",
                 "EntityDefinitionID": "sword-iron-projectile",
-                "Duration": 0.15
+                "Duration": 0.4
             }
         ]
     },
@@ -754,7 +754,8 @@
                 "ComponentType": "TriggeredEffectDefinitionDTO",
                 "EntityDefinitionID": "amanita-muscaria-projectile",
                 "EffectDefinitionIDs": [
-                    "amanita-muscaria-effect"
+                    "amanita-muscaria-effect",
+                    "burn"
                 ]
             },
             {

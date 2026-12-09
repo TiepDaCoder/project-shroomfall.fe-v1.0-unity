@@ -1,5 +1,7 @@
 using Assets.Source.Core;
+using Assets.Source.Data;
 using Assets.Source.Service;
+using Assets.Source.UI.Component.Effect;
 using Assets.Source.UI.Model;
 using Contract.DTO.Definition.EntityDomain.Component;
 using Contract.DTO.Runtime.EntityDomain.Component;
@@ -29,10 +31,24 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private Image energyBar;
         [SerializeField] private TMP_Text energyText;
 
+        [Header("Delta")]
+        [SerializeField] private FloatingDeltaText deltaPrefab;
+        [SerializeField] private RectTransform healthDeltaAnchor;
+        [SerializeField] private RectTransform energyDeltaAnchor;
+
+        [Header("Effects")]
+        [SerializeField] private EffectCatalogSO effectCatalog;
+        [SerializeField] private Transform effectContent;
+        [SerializeField] private Image effectPrefab;
+
         private PlayerService playerService;
         private DefinitionService definitionService;
 
         private readonly Dictionary<AttributeType, TMP_Text> bindingMap = new();
+        private readonly Dictionary<AttributeType, float> lastBarValues = new();
+
+        // Remaining time counted down locally between server syncs; permanent effects aren't listed
+        private readonly List<(TMP_Text text, float remaining)> effectTimers = new();
         #endregion
 
         #region Properties
@@ -46,12 +62,14 @@ namespace Assets.Source.UI.Feature.HUD
 
             // Player Service
             playerService.OnCharacteristicSync += CharacteristicSync;
+            playerService.OnEffectSync += EffectSync;
 
             // Definition Service
             definitionService.OnChanged += CharacteristicSync;
 
             InitializeBindingMap();
             CharacteristicSync();
+            EffectSync();
 
             root.SetActive(false);
         }
@@ -60,10 +78,24 @@ namespace Assets.Source.UI.Feature.HUD
         {
             // Player Service
             playerService.OnCharacteristicSync -= CharacteristicSync;
+            playerService.OnEffectSync -= EffectSync;
 
             // Definition Service
             definitionService.OnChanged -= CharacteristicSync;
 
+        }
+
+        private void Update()
+        {
+            for (int i = 0; i < effectTimers.Count; i++)
+            {
+                var (text, remaining) = effectTimers[i];
+                remaining = Mathf.Max(0f, remaining - Time.deltaTime);
+                effectTimers[i] = (text, remaining);
+
+                if (text != null)
+                    text.text = FormatRemaining(remaining);
+            }
         }
 
         #region HUD Action
@@ -144,8 +176,45 @@ namespace Assets.Source.UI.Feature.HUD
                 .ToDictionary(g => g.Key, g => g.First().Max) ?? new Dictionary<AttributeType, float>();
 
             // Update health and energy.
-            UpdateBar(AttributeType.Health, currentValues, maxValues, healthBar, healthText);
-            UpdateBar(AttributeType.Energy, currentValues, maxValues, energyBar, energyText);
+            UpdateBar(AttributeType.Health, currentValues, maxValues, healthBar, healthText, healthDeltaAnchor);
+            UpdateBar(AttributeType.Energy, currentValues, maxValues, energyBar, energyText, energyDeltaAnchor);
+        }
+
+        private void EffectSync()
+        {
+            if (effectContent == null || effectPrefab == null || effectCatalog == null)
+                return;
+
+            foreach (Transform child in effectContent)
+                Destroy(child.gameObject);
+            effectTimers.Clear();
+
+            var effectContainer = playerService?.Runtime?.Components?.OfType<EffectContainerInstanceDTO>().FirstOrDefault();
+            if (effectContainer?.TrackingEffects == null)
+                return;
+
+            foreach (var effect in effectContainer.TrackingEffects)
+            {
+                // Effects without an icon in the catalog are not shown
+                if (effect == null || !effectCatalog.TryGet(effect.DefinitionID, out var icon))
+                    continue;
+
+                var entry = Instantiate(effectPrefab, effectContent);
+                entry.sprite = icon;
+
+                // Optional timer text inside the entry prefab; permanent effects (no remaining time) show none
+                var timerText = entry.GetComponentInChildren<TMP_Text>(true);
+                if (timerText == null)
+                    continue;
+
+                bool timed = effect.RemainingTime.HasValue;
+                timerText.gameObject.SetActive(timed);
+                if (!timed)
+                    continue;
+
+                timerText.text = FormatRemaining(effect.RemainingTime.Value);
+                effectTimers.Add((timerText, effect.RemainingTime.Value));
+            }
         }
 
         private void UpdateBar(
@@ -153,17 +222,47 @@ namespace Assets.Source.UI.Feature.HUD
             Dictionary<AttributeType, float> currentValues,
             Dictionary<AttributeType, float> maxValues,
             Image bar,
-            TMP_Text valueText)
+            TMP_Text valueText,
+            RectTransform deltaAnchor)
         {
             if (bar == null)
                 return;
 
             float current = currentValues.TryGetValue(type, out var value) ? value : 0f;
+            ShowDelta(type, current, deltaAnchor);
+
             float max = maxValues.TryGetValue(type, out var maximum) ? maximum : 0f;
             bar.fillAmount = max > 0f ? Mathf.Clamp01(current / max) : 0f;
 
             if (valueText != null)
                 valueText.text = $"{current:0.##} / {max:0.##}";
+        }
+
+        private static string FormatRemaining(
+            float seconds)
+        {
+            // Tenths under 10s so short effects visibly tick, whole seconds above
+            return seconds < 10f ? $"{seconds:0.0}s" : $"{Mathf.CeilToInt(seconds)}s";
+        }
+
+        private void ShowDelta(
+            AttributeType type,
+            float current,
+            RectTransform anchor)
+        {
+            // The first value seen is the baseline, not a change
+            bool hadPrevious = lastBarValues.TryGetValue(type, out var previous);
+            lastBarValues[type] = current;
+
+            // Hidden HUD would stack frozen numbers until shown again
+            if (!hadPrevious || deltaPrefab == null || anchor == null || !anchor.gameObject.activeInHierarchy)
+                return;
+
+            float delta = current - previous;
+            if (Mathf.Abs(delta) < 0.01f)
+                return;
+
+            Instantiate(deltaPrefab, anchor).Play(delta);
         }
         #endregion
     }

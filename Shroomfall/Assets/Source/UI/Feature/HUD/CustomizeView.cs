@@ -188,7 +188,7 @@ namespace Assets.Source.UI.Feature.HUD
                 Task updateAppearanceTask = playerService.UpdateAppearanceAsync(currentAppearance.SkinID, currentAppearance.SkinColor);
                 await Task.WhenAll(updateOwnershipTask, updateAppearanceTask);
                 RefreshGenderButtons();
-                uiService.ShowToast(ToastType.Information, "Character updated successfully!");
+                uiService.ShowToast(ToastType.Information, ServiceProvider.Get<LocalizeService>().Get("customize-view.update-success-toast"));
             });
         }
 

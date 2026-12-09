@@ -134,7 +134,7 @@ namespace Assets.Source.UI.Feature
             AsyncHelper.Run(uiService, async () =>
             {
                 await sessionService.CreateSession(id);
-                uiService.ShowToast(ToastType.Information, "Session created successfully!");
+                uiService.ShowToast(ToastType.Information, ServiceProvider.Get<LocalizeService>().Get("create-session-view.create-success-toast"));
             });
         }
         #endregion

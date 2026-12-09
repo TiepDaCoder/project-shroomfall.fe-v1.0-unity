@@ -419,6 +419,946 @@
     {
       "key": "cursor-message.not-enough-energy",
       "value": "Không đủ năng lượng"
+    },
+    {
+      "key": "customize-view.update-success-toast",
+      "value": "Cập nhật nhân vật thành công!"
+    },
+    {
+      "key": "create-session-view.create-success-toast",
+      "value": "Tạo phiên chơi thành công!"
+    },
+    {
+      "key": "api.claim-reader.claim-missing-user-id",
+      "value": "Phiên đăng nhập không hợp lệ. Vui lòng đăng nhập lại."
+    },
+    {
+      "key": "api.global-exception-handler.claim-missing-user-id",
+      "value": "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.admin-handler.push-notification-message-invalid",
+      "value": "Nội dung thông báo không hợp lệ."
+    },
+    {
+      "key": "application.admin-handler.push-notification-objective-invalid",
+      "value": "Đối tượng nhận thông báo không hợp lệ."
+    },
+    {
+      "key": "application.component-discovery-registry.dto-missing-attribute",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.connection-handler.load-session-unauthorized-player",
+      "value": "Bạn không có quyền tham gia phiên chơi này."
+    },
+    {
+      "key": "application.connection-handler.unload-session-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.connection-handler.unload-session-transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-component-factory.component-dto-mapping-failed",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.ai-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.appearance-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.characteristic-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.collision-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.inventory-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.lifetime-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.projectile-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.definition-runtime-factory.triggered-effect-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.design-handler.currency-bundle-definition-not-found",
+      "value": "Không tìm thấy gói tiền tệ."
+    },
+    {
+      "key": "application.design-handler.effect-file-invalid-json",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.effect-file-payload-empty",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.effect-file-schema-parse-failed",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.entity-definition-not-found",
+      "value": "Không tìm thấy định nghĩa thực thể."
+    },
+    {
+      "key": "application.design-handler.entity-file-invalid-json",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.entity-file-payload-empty",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.entity-file-schema-parse-failed",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.item-file-invalid-json",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.item-file-payload-empty",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.item-file-schema-parse-failed",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.localization-entry-not-found",
+      "value": "Không tìm thấy mục bản địa hóa."
+    },
+    {
+      "key": "application.design-handler.localization-file-invalid-json",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.localization-file-payload-empty",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.localization-file-schema-parse-failed",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.room-file-invalid-json",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.room-file-payload-empty",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.room-file-schema-parse-failed",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.entity-definition-service.mandatory-schema-elements-missing",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.entity-instance-factory.entity-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.entity-instance-factory.entity-type-not-supported",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.entity-instance-factory.invalid-item-context-type",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.entity-instance-factory.invalid-player-context-type",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.entity-instance-factory.invalid-projectile-context-type",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.entity-spawn-service.activate-transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.entity-spawn-service.no-spawn-cell-found",
+      "value": "Không còn chỗ trống ở đây."
+    },
+    {
+      "key": "application.entity-spawn-service.spawn-entity-creation-failed",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.entity-spawn-service.transition-transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.back-home-ownership-instance-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.back-home-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.back-home-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.buy-item-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.buy-item-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.chat-message-invalid",
+      "value": "Tin nhắn không hợp lệ."
+    },
+    {
+      "key": "application.game-handler.chat-ownership-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.chat-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.chat-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.chat-too-frequent",
+      "value": "Bạn gửi tin nhắn quá nhanh. Vui lòng chậm lại."
+    },
+    {
+      "key": "application.game-handler.craft-item-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.craft-item-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.drop-item-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.drop-item-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.drop-item-transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.enter-hub-invalid-hub-room",
+      "value": "Không thể vào khu vực này."
+    },
+    {
+      "key": "application.game-handler.enter-hub-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.enter-hub-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.move-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.move-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.move-transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.sell-item-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.sell-item-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.update-appearance-component-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.update-appearance-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.update-appearance-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.update-appearance-transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.update-ownership-component-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.update-ownership-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.update-ownership-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.update-ownership-transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.use-item-action-component-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.use-item-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.use-item-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.identity-handler.gooogle-auth-payload-missing",
+      "value": "Đăng nhập Google thất bại. Vui lòng thử lại."
+    },
+    {
+      "key": "application.identity-handler.gooogle-id-token-missing",
+      "value": "Đăng nhập Google thất bại. Vui lòng thử lại."
+    },
+    {
+      "key": "application.identity-handler.login-email-required",
+      "value": "Vui lòng nhập email."
+    },
+    {
+      "key": "application.identity-handler.login-invalid-credentials",
+      "value": "Email hoặc mật khẩu không đúng."
+    },
+    {
+      "key": "application.identity-handler.login-password-required",
+      "value": "Vui lòng nhập mật khẩu."
+    },
+    {
+      "key": "application.identity-handler.refresh-token-user-not-found",
+      "value": "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại."
+    },
+    {
+      "key": "application.identity-handler.register-email-already-exists",
+      "value": "Email này đã được đăng ký."
+    },
+    {
+      "key": "application.identity-handler.register-email-required",
+      "value": "Vui lòng nhập email."
+    },
+    {
+      "key": "application.identity-handler.update-profile-user-not-found",
+      "value": "Không tìm thấy tài khoản của bạn."
+    },
+    {
+      "key": "application.initialization-service.collision-component-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.initialization-service.room-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.initialization-service.transform-component-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.inventory-service.drop-item-equipped",
+      "value": "Hãy tháo vật phẩm này trước khi vứt bỏ."
+    },
+    {
+      "key": "application.inventory-service.drop-item-not-found",
+      "value": "Vật phẩm này không còn trong túi đồ."
+    },
+    {
+      "key": "application.inventory-service.drop-source-inventory-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.inventory-service.remove-target-inventory-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-duplicated",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-id",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-quantity",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.invalid-required-materials-self-crafted",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.item-category-config-conflict",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.item-category-config-missing",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-service.buy-missing-transform",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.buy-not-enough-money",
+      "value": "Không đủ tiền."
+    },
+    {
+      "key": "application.item-service.craft-item-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.craft-item-not-craftable",
+      "value": "Vật phẩm này không thể chế tạo."
+    },
+    {
+      "key": "application.item-service.craft-missing-inventory",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.craft-missing-transform",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.craft-not-enough-materials",
+      "value": "Không đủ nguyên liệu."
+    },
+    {
+      "key": "application.item-service.melee-missing-transform",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.placeable-missing-transform",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.ranged-missing-transform",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.sell-item-equipped",
+      "value": "Hãy tháo vật phẩm này trước khi bán."
+    },
+    {
+      "key": "application.item-service.sell-item-not-found",
+      "value": "Vật phẩm này không còn trong túi đồ."
+    },
+    {
+      "key": "application.item-service.sell-missing-inventory",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.trade-item-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.trade-item-not-tradable",
+      "value": "Vật phẩm này không thể giao dịch."
+    },
+    {
+      "key": "application.item-service.trade-missing-economic",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-amount-invalid",
+      "value": "Số lượng tiền tệ không hợp lệ."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-economic-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.payment-handler.credit-currency-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.payment-handler.currency-bundle-expired",
+      "value": "Gói này đã hết hạn."
+    },
+    {
+      "key": "application.payment-handler.currency-bundle-not-found",
+      "value": "Gói này hiện không khả dụng."
+    },
+    {
+      "key": "application.quest-handler.can-not-accept-quest",
+      "value": "Không thể nhận nhiệm vụ này."
+    },
+    {
+      "key": "application.quest-handler.can-not-receive-reward",
+      "value": "Bạn không thể nhận phần thưởng này."
+    },
+    {
+      "key": "application.quest-handler.can-not-submit-quest",
+      "value": "Chưa thể nộp nhiệm vụ này."
+    },
+    {
+      "key": "application.quest-handler.player-instance-id-not-found-accept-quest",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.quest-handler.player-instance-id-not-found-gacha",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.quest-handler.player-instance-id-not-found-submit",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.quest-handler.player-instance-not-found-accept-quest",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.quest-handler.player-instance-not-found-gacha",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.quest-handler.player-instance-not-found-submit",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.report-handler.image-missing",
+      "value": "Vui lòng đính kèm hình ảnh vào báo cáo."
+    },
+    {
+      "key": "application.report-handler.image-too-large",
+      "value": "Hình ảnh quá lớn."
+    },
+    {
+      "key": "application.report-handler.image-type-invalid",
+      "value": "Định dạng hình ảnh không được hỗ trợ."
+    },
+    {
+      "key": "application.report-handler.player-instance-id-missing",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.report-handler.report-not-found",
+      "value": "Không tìm thấy báo cáo."
+    },
+    {
+      "key": "application.report-handler.reporter-not-found",
+      "value": "Không tìm thấy tài khoản của bạn."
+    },
+    {
+      "key": "application.report-handler.target-is-reporter",
+      "value": "Bạn không thể tự báo cáo chính mình."
+    },
+    {
+      "key": "application.report-handler.target-player-not-found",
+      "value": "Không tìm thấy người chơi bị báo cáo."
+    },
+    {
+      "key": "application.report-handler.target-user-not-found",
+      "value": "Không tìm thấy người chơi bị báo cáo."
+    },
+    {
+      "key": "application.report-handler.too-many-pending-reports",
+      "value": "Bạn có quá nhiều báo cáo đang chờ xử lý. Vui lòng chờ được xem xét."
+    },
+    {
+      "key": "application.residency-service.player-not-found-in-system",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.residency-service.room-instance-not-found-in-persistence",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.residency-service.room-spatial-not-found-in-runtime",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.room-migration-service.player-spawn-rule-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.room-migration-service.room-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.room-migration-service.spawn-cell-not-found",
+      "value": "Khu vực đó không còn chỗ trống."
+    },
+    {
+      "key": "application.room-migration-service.transform-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.room-spatial-factory.create-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.room-spatial-factory.rehydrate-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.ai-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.characteristic-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.collision-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.inventory-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.item-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.lifetime-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.projectile-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.snapshot-type-not-supported",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.snapshot-runtime-factory.triggered-effect-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.characteristic-instance.not-a-core-attribute",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.characteristic-instance.not-a-vital-attribute",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.collision-definition.box-height-missing",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.collision-definition.box-width-missing",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.collision-definition.circle-radius-missing",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.collision-definition.height-negative",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.collision-definition.radius-negative",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.collision-definition.unsupported-shape-type",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.collision-definition.width-negative",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.collision-shape-mapper.invalid-shape-type",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.currency-bundle-definition.amount-invalid",
+      "value": "Số lượng của gói không hợp lệ."
+    },
+    {
+      "key": "domain.currency-bundle-definition.expiry-invalid",
+      "value": "Ngày hết hạn của gói không hợp lệ."
+    },
+    {
+      "key": "domain.currency-bundle-definition.price-negative",
+      "value": "Giá gói không được âm."
+    },
+    {
+      "key": "domain.effect-definition.core-domain-interval-not-supported",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.effect-definition.direct-targeting-forbidden",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.effect-definition.duration-negative",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.effect-definition.instant-effect-interval-not-supported",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.effect-definition.interval-invalid",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "domain.locale.can-not-disable-default",
+      "value": "Không thể tắt ngôn ngữ mặc định."
+    },
+    {
+      "key": "domain.ownership-instance.birth-date-invalid",
+      "value": "Ngày sinh không hợp lệ."
+    },
+    {
+      "key": "domain.ownership-instance.gender-invalid",
+      "value": "Giới tính không hợp lệ."
+    },
+    {
+      "key": "domain.ownership-instance.name-invalid",
+      "value": "Tên không hợp lệ."
+    },
+    {
+      "key": "domain.password.password-required",
+      "value": "Vui lòng nhập mật khẩu."
+    },
+    {
+      "key": "domain.player-report.already-resolved",
+      "value": "Báo cáo này đã được xử lý."
+    },
+    {
+      "key": "domain.player-report.invalid-description",
+      "value": "Vui lòng nhập mô tả báo cáo hợp lệ."
+    },
+    {
+      "key": "domain.player-report.invalid-note",
+      "value": "Ghi chú không hợp lệ."
+    },
+    {
+      "key": "domain.player-report.invalid-user-id",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.user-transaction.invalid-bundle-id",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.user-transaction.invalid-status-transition",
+      "value": "Không thể cập nhật giao dịch này."
+    },
+    {
+      "key": "domain.user-transaction.invalid-user-id",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.user-transaction.paid-amount-mismatch",
+      "value": "Số tiền thanh toán không khớp với giá gói."
+    },
+    {
+      "key": "domain.user.account-deactivated",
+      "value": "Tài khoản này đã bị vô hiệu hóa."
+    },
+    {
+      "key": "domain.user.expired-refresh-token",
+      "value": "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại."
+    },
+    {
+      "key": "domain.user.invalid-credentials",
+      "value": "Email hoặc mật khẩu không đúng."
+    },
+    {
+      "key": "domain.user.invalid-deactivation-reason",
+      "value": "Lý do vô hiệu hóa không hợp lệ."
+    },
+    {
+      "key": "domain.user.invalid-dob",
+      "value": "Ngày sinh không hợp lệ."
+    },
+    {
+      "key": "domain.user.invalid-gender",
+      "value": "Giới tính không hợp lệ."
+    },
+    {
+      "key": "domain.user.invalid-id",
+      "value": "Tài khoản không hợp lệ."
+    },
+    {
+      "key": "domain.user.invalid-name",
+      "value": "Tên không hợp lệ."
+    },
+    {
+      "key": "domain.user.invalid-refresh-token",
+      "value": "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại."
+    },
+    {
+      "key": "domain.user.missing-auth",
+      "value": "Vui lòng đăng nhập bằng email/mật khẩu hoặc Google."
+    },
+    {
+      "key": "domain.user.password-not-set",
+      "value": "Tài khoản này chưa có mật khẩu. Vui lòng đăng nhập bằng Google."
+    },
+    {
+      "key": "domain.world.entity-instance-not-found-on-moved",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.world.entity-instance-not-found-on-room-changed",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.world.room-spatial-not-found-on-entity-added",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.world.room-spatial-not-found-on-entity-moved",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.ai-cache.duplicate-ai-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.appearance-cache.duplicate-appearance-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.cache-provider.load-all-failed",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.characteristic-cache.duplicate-characteristic-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.collision-cache.duplicate-collision-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.currency-grpc-client.credit-failed",
+      "value": "Không thể cộng tiền vào tài khoản. Vui lòng liên hệ hỗ trợ."
+    },
+    {
+      "key": "infrastructure.discord-report-bot.channel-not-found",
+      "value": "Không thể gửi báo cáo. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.discord-report-bot.not-ready",
+      "value": "Không thể gửi báo cáo. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.discord-report-bot.post-failed",
+      "value": "Không thể gửi báo cáo. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.email-service.invalid-recipient",
+      "value": "Địa chỉ email không hợp lệ."
+    },
+    {
+      "key": "infrastructure.email-service.send-failed",
+      "value": "Không thể gửi email. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.google-token-validator.google-validation-failed",
+      "value": "Đăng nhập Google thất bại. Vui lòng thử lại."
+    },
+    {
+      "key": "infrastructure.hub-context-validator.connection-id-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "infrastructure.hub-context-validator.user-id-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "infrastructure.inventory-cache.duplicate-inventory-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.lifetime-cache.duplicate-lifetime-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.locale-cache.no-default-locale",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.payment-service.amount-not-whole-number",
+      "value": "Số tiền thanh toán không hợp lệ."
+    },
+    {
+      "key": "infrastructure.payment-service.create-payment-link-failed",
+      "value": "Không thể tạo thanh toán. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.payment-service.webhook-verification-failed",
+      "value": "Xác minh thanh toán thất bại."
+    },
+    {
+      "key": "infrastructure.player-grpc-client.kick-failed",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.player-grpc-client.lookup-failed",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.projectile-cache.duplicate-projectile-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.relational-uow.commit-failed",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.relational-uow.no-transaction-created",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.relational-uow.save-changes-failed",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.triggered-effect-cache.duplicate-triggered-effect-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     }
   ]
 }

@@ -19,6 +19,7 @@ namespace Assets.Source.UI.Feature.Common
 
         [Header("Buttons")]
         [SerializeField] private Button okButton;
+        [SerializeField] private Button copyButton;
 
         [Header("Text Fields")]
         [SerializeField] private TMP_Text text;
@@ -52,6 +53,17 @@ namespace Assets.Source.UI.Feature.Common
 
             // Buttons
             okButton.onClick.AddListener(Hide);
+            if (copyButton != null)
+                copyButton.onClick.AddListener(CopyMessage);
+        }
+
+        private void CopyMessage()
+        {
+            // Lets players paste the exact message (e.g. their user id) to a dev or moderator
+            GUIUtility.systemCopyBuffer = text.text;
+
+            // Copying means they want it: keep the toast up a little longer
+            RestartAutoHide();
         }
 
         private void OnToastRequested(
