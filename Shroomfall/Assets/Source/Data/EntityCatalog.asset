@@ -97,3 +97,30 @@ MonoBehaviour:
   - id: sword-iron-projectile
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: bc8f407877068934f9b09788c525e89f, type: 2}
+  - id: coprinus-comatus
+    icon: {fileID: 21300000, guid: 454a63e79b5c80149903f2a0f82d864a, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 85f3bc6b8ba70cf48a5201517e01ee8e, type: 2}
+  - id: mushroom-wood
+    icon: {fileID: 7692498220709826635, guid: 72f72a0c08b5dfa4ebbc8acb57592f52, type: 3}
+    animatorOverride: {fileID: 22100000, guid: bbe255876815360448e2cd86ad3d3bb9, type: 2}
+  - id: red-flower
+    icon: {fileID: -818931805575367060, guid: 67c754fe2f8833243b5562b80f63a059, type: 3}
+    animatorOverride: {fileID: 22100000, guid: c413388e486721c4db332f8282ea5ee4, type: 2}
+  - id: rose
+    icon: {fileID: -4889563618086588368, guid: ddaf4fb6d6831e141ac243b52a9b70cd, type: 3}
+    animatorOverride: {fileID: 22100000, guid: d1c6504f94c6bae4e98d42359d316fb3, type: 2}
+  - id: small-white-flower
+    icon: {fileID: 1806532719071459295, guid: 2467f69b92fdb594498680dbd2b5c7e9, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 9b6319abe70e9f2439ba256422985072, type: 2}
+  - id: sun-flower
+    icon: {fileID: -98779900864001601, guid: 32b3c400a0b41744b8c1c31983deb643, type: 3}
+    animatorOverride: {fileID: 22100000, guid: f511cf31a129cfa4fac71bc9638a67cb, type: 2}
+  - id: white-flower
+    icon: {fileID: 5831986202065934053, guid: 7ee59dfb2708f284d91b038d049801dc, type: 3}
+    animatorOverride: {fileID: 22100000, guid: e925575400090d148b1bb3f0d45f93be, type: 2}
+  - id: yellow-flower
+    icon: {fileID: -4212846841875369760, guid: 46b705dcb18ef544f870b760580a19b3, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 2a90bc28f882ff8408f5091e7643c386, type: 2}
+  - id: coprinus-comatus-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 6d7058c287de53b4ebf52e3325d05fa0, type: 2}

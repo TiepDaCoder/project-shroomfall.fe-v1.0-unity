@@ -422,5 +422,13 @@
     "Value": 0.1,
     "Duration": null,
     "Interval": null
+  },
+  {
+    "Id": "coprinus-comatus-effect",
+    "Type": 0,
+    "AttributeType": 9,
+    "Value": 15.0,
+    "Duration": null,
+    "Interval": null
   }
 ]

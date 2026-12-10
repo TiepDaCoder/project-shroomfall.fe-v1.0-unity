@@ -2318,5 +2318,251 @@
         "Quantity": 5
       }
     ]
+  },
+  {
+    "Id": "coprinus-comatus-weapon",
+    "Type": 3,
+    "Category": 4,
+    "MaxStack": 1,
+    "MaxDurability": 100,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.coprinus-comatus-weapon.name",
+        "DescriptionKey": "item.coprinus-comatus-weapon.description"
+      },
+      "IconID": "coprinus-comatus-weapon"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "coprinus-comatus-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 50
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "coprinus-comatus-weapon",
+        "MaterialItemDefinitionID": "mushroom-dark",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "mushroom-wood",
+    "Type": 2,
+    "Category": 3,
+    "MaxStack": 99,
+    "MaxDurability": null,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.mushroom-wood.name",
+        "DescriptionKey": "item.mushroom-wood.description"
+      },
+      "IconID": "mushroom-wood"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": {
+      "EntityDefinitionID": "mushroom-wood"
+    },
+    "RangedConfig": null,
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "carpenter",
+      "Price": 10
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
+  },
+  {
+    "Id": "rose-seed",
+    "Type": 2,
+    "Category": 3,
+    "MaxStack": 99,
+    "MaxDurability": null,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.rose-seed.name",
+        "DescriptionKey": "item.rose-seed.description"
+      },
+      "IconID": "rose-seed"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": {
+      "EntityDefinitionID": "rose"
+    },
+    "RangedConfig": null,
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 5
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
+  },
+  {
+    "Id": "red-flower-seed",
+    "Type": 2,
+    "Category": 3,
+    "MaxStack": 99,
+    "MaxDurability": null,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.red-flower-seed.name",
+        "DescriptionKey": "item.red-flower-seed.description"
+      },
+      "IconID": "red-flower-seed"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": {
+      "EntityDefinitionID": "red-flower"
+    },
+    "RangedConfig": null,
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 5
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
+  },
+  {
+    "Id": "white-flower-seed",
+    "Type": 2,
+    "Category": 3,
+    "MaxStack": 99,
+    "MaxDurability": null,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.white-flower-seed.name",
+        "DescriptionKey": "item.white-flower-seed.description"
+      },
+      "IconID": "white-flower-seed"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": {
+      "EntityDefinitionID": "white-flower"
+    },
+    "RangedConfig": null,
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 5
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
+  },
+  {
+    "Id": "small-white-flower-seed",
+    "Type": 2,
+    "Category": 3,
+    "MaxStack": 99,
+    "MaxDurability": null,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.small-white-flower-seed.name",
+        "DescriptionKey": "item.small-white-flower-seed.description"
+      },
+      "IconID": "small-white-flower-seed"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": {
+      "EntityDefinitionID": "small-white-flower"
+    },
+    "RangedConfig": null,
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 5
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
+  },
+  {
+    "Id": "sun-flower-seed",
+    "Type": 2,
+    "Category": 3,
+    "MaxStack": 99,
+    "MaxDurability": null,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.sun-flower-seed.name",
+        "DescriptionKey": "item.sun-flower-seed.description"
+      },
+      "IconID": "sun-flower-seed"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": {
+      "EntityDefinitionID": "sun-flower"
+    },
+    "RangedConfig": null,
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 5
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
+  },
+  {
+    "Id": "yellow-flower-seed",
+    "Type": 2,
+    "Category": 3,
+    "MaxStack": 99,
+    "MaxDurability": null,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.yellow-flower-seed.name",
+        "DescriptionKey": "item.yellow-flower-seed.description"
+      },
+      "IconID": "yellow-flower-seed"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": {
+      "EntityDefinitionID": "yellow-flower"
+    },
+    "RangedConfig": null,
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "NPCSellerID": "merchant",
+      "Price": 5
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
   }
 ]

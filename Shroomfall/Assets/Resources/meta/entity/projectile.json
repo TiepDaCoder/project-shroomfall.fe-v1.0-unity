@@ -899,5 +899,50 @@
                 "Duration": 3.0
             }
         ]
+    },
+    {
+        "Id": "coprinus-comatus-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "coprinus-comatus-projectile",
+                "CollisionRole": 3,
+                "ShapeType": 1,
+                "Width": 0.5,
+                "Height": 0.5,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "coprinus-comatus-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "coprinus-comatus-projectile",
+                "Velocity": 10,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "coprinus-comatus-projectile",
+                "EffectDefinitionIDs": [
+                    "coprinus-comatus-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "coprinus-comatus-projectile",
+                "Duration": 3.0
+            }
+        ]
     }
 ]

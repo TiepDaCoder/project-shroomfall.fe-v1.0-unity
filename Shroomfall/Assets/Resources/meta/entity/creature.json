@@ -3409,5 +3409,384 @@
         "AttackRange": 2
       }
     ]
+  },
+  {
+    "Id": "coprinus-comatus",
+    "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.coprinus-comatus.name",
+        "DescriptionKey": "entity.coprinus-comatus.description"
+      },
+      "IconID": "coprinus-comatus"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "coprinus-comatus",
+        "CollisionRole": 1,
+        "ShapeType": 1,
+        "Width": 0.9,
+        "Height": 0.9,
+        "Radius": 0,
+        "IsBlocking": true,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "CharacteristicDefinitionDTO",
+        "EntityDefinitionID": "coprinus-comatus",
+        "AttributeValues": [
+          {
+            "Type": 0,
+            "BaseValue": 120,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 1,
+            "BaseValue": 80,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 11,
+            "BaseValue": 18,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 12,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 13,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 14,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 15,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 16,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 17,
+            "BaseValue": 3.2,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 18,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 19,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 20,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 21,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 22,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 23,
+            "BaseValue": 0.10,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 24,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 25,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 26,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 27,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 28,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 29,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 30,
+            "BaseValue": 0.98,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 31,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 32,
+            "BaseValue": 0.80,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 33,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 34,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ComponentType": "InventoryDefinitionDTO",
+        "EntityDefinitionID": "coprinus-comatus",
+        "SlotCount": 2,
+        "DefaultItems": [
+          {
+            "DefinitionID": "mushroom-dark",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "coprinus-comatus-weapon",
+            "Amount": 1,
+            "Quality": 0
+          }
+        ]
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "coprinus-comatus",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      },
+      {
+        "ComponentType": "AIDefinitionDTO",
+        "EntityDefinitionID": "coprinus-comatus",
+        "LeashDistance": 7,
+        "AggroRadius": 5,
+        "ThinkInterval": 0.3,
+        "IsAIControlled": true,
+        "EquippedItemDefinitionID": "coprinus-comatus-weapon",
+        "AttackRange": 2
+      }
+    ]
   }
 ]

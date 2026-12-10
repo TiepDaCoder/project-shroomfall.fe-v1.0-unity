@@ -4,8 +4,8 @@
     "Type": 1,
     "Presentation": {
       "LocalizedText": {
-        "NameKey": "room.forest.name",
-        "DescriptionKey": "room.forest.description"
+        "NameKey": "",
+        "DescriptionKey": ""
       },
       "IconID": ""
     }
@@ -114702,7 +114702,7 @@
   ],
   "entitySpawnRules": [
     {
-      "ID": "612969e5-ff19-4962-8cc4-284ca6a5b4e3",
+      "ID": "900c6fef-a8ed-4300-bde5-c1a16ab07a76",
       "Type": 0,
       "MinX": -25,
       "MinY": -35,
@@ -114715,7 +114715,7 @@
       "FromRoomDefinitionID": "village"
     },
     {
-      "ID": "ee0ff769-b5c3-468d-9b43-fb1df96edcee",
+      "ID": "04533454-15a7-4857-aded-dbd56ee2af22",
       "Type": 1,
       "MinX": -11,
       "MinY": -9,
@@ -114728,7 +114728,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "f2573ba9-70c0-4000-be18-094c3694cb7b",
+      "ID": "ad56bf87-790b-499c-bd0b-23b640c2b776",
       "Type": 1,
       "MinX": -5,
       "MinY": -4,
@@ -114741,7 +114741,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "bbc27f1c-fa4f-4c97-a7c5-923885180d97",
+      "ID": "37eb9341-8759-4d13-a702-318d1a7eb95f",
       "Type": 1,
       "MinX": 3,
       "MinY": 1,
@@ -114754,7 +114754,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "83bd651f-108e-45ff-8fff-8783914dd855",
+      "ID": "a7576305-2c63-449d-8575-10e7661cb609",
       "Type": 1,
       "MinX": 15,
       "MinY": 6,
@@ -114767,7 +114767,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "3e81405d-c9ae-4f26-96d2-c4740e28394b",
+      "ID": "87b2b288-6a54-4512-8309-76eb3a317680",
       "Type": 1,
       "MinX": 46,
       "MinY": 2,
@@ -114780,7 +114780,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "1af0b480-c0a0-4653-9029-1d42e6b0612a",
+      "ID": "6c7b1197-7ac2-4e94-9d88-0cea09e792c2",
       "Type": 1,
       "MinX": 47,
       "MinY": -8,
@@ -114793,7 +114793,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "34df5a4d-2672-4a2b-9c45-6aab796491c1",
+      "ID": "5da7e6c6-2543-4e79-94fc-004690b6457c",
       "Type": 1,
       "MinX": 45,
       "MinY": -16,
@@ -114806,7 +114806,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "51fa00be-1c82-40a9-b4cd-53f721f4b0c7",
+      "ID": "e5bb4ff4-d17c-4fb8-a52c-26ecb0bde703",
       "Type": 1,
       "MinX": 46,
       "MinY": -26,
@@ -114819,7 +114819,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "f66ff126-752e-4f19-956f-680edc1cdfbc",
+      "ID": "85229a3c-0510-486c-81c6-d96942e01079",
       "Type": 1,
       "MinX": 49,
       "MinY": -32,
@@ -114832,7 +114832,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "fb3de1e6-fc86-4c01-b597-5e2157a2907b",
+      "ID": "a80eeb67-9b02-4a9a-bff3-b7cc8505e85e",
       "Type": 1,
       "MinX": 58,
       "MinY": -38,
@@ -114845,7 +114845,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "a8ed5a63-9f4c-4da2-8a4f-72e7ad520d06",
+      "ID": "18db2c9b-4d7a-4cbe-98b9-9aa978891848",
       "Type": 1,
       "MinX": 76,
       "MinY": -38,
@@ -114858,7 +114858,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "ce853e09-f5c7-41e5-aed8-fd0fd6ce00cb",
+      "ID": "274b5c9c-7cd0-4fd7-8250-d0aa2da72faf",
       "Type": 1,
       "MinX": 84,
       "MinY": -31,
@@ -114871,7 +114871,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "3332d6f0-71ac-47b0-a105-08768c9c7077",
+      "ID": "e0f8df1c-7d66-4bfd-a69a-e020c8c94e8a",
       "Type": 1,
       "MinX": 86,
       "MinY": -20,
@@ -114884,7 +114884,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "9ff79619-b32b-435c-8098-b016e594a3c5",
+      "ID": "6db81832-41a6-496f-ad5e-6fe22c767fec",
       "Type": 1,
       "MinX": 80,
       "MinY": -6,
@@ -114897,7 +114897,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "11808bfd-0503-424d-a2cf-7b6e6e100589",
+      "ID": "c6907646-3e24-4781-9616-7a8f10369f20",
       "Type": 1,
       "MinX": 72,
       "MinY": 1,
@@ -114910,7 +114910,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "c2b3fcd3-58fd-4537-ac1a-4ca5174111be",
+      "ID": "7cf395db-668a-470e-8b79-fc7af5345366",
       "Type": 1,
       "MinX": -18,
       "MinY": 49,
@@ -114923,7 +114923,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "d6ac094e-a4fe-405a-865f-43760f63ca95",
+      "ID": "c49551a1-40b7-40c0-822d-8f8c13e7a16b",
       "Type": 1,
       "MinX": 3,
       "MinY": 51,
@@ -114936,7 +114936,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "cc19bbe0-f101-4598-ae8f-05d8a34f6ef9",
+      "ID": "7feb22ba-2ea7-4e05-8cdd-1de199944704",
       "Type": 1,
       "MinX": 17,
       "MinY": 46,
@@ -114949,7 +114949,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "b17e6aaa-8f03-46ce-9c17-67d47e798d74",
+      "ID": "7fdb237d-7a19-4194-b101-4d6cd0d9910b",
       "Type": 1,
       "MinX": 29,
       "MinY": 46,
@@ -114962,7 +114962,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "0416bbe8-452b-434f-976a-e2c1bb74abf2",
+      "ID": "af6d5742-6359-4b40-9b63-06edad3d5bce",
       "Type": 1,
       "MinX": 39,
       "MinY": 46,
@@ -114975,7 +114975,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "6f31f47d-fe1b-48b1-8d5d-5a51f357f2b6",
+      "ID": "2f923aa7-819a-4279-a90b-9c3cd771408a",
       "Type": 1,
       "MinX": 48,
       "MinY": 47,
@@ -114988,7 +114988,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "ca46c419-4caf-41d5-88d1-aecd537f3769",
+      "ID": "e98a865a-ec1d-4268-b1cb-c82537300cb4",
       "Type": 1,
       "MinX": 60,
       "MinY": 48,
@@ -115001,7 +115001,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "1329e7e9-ba66-456c-afd0-114ef4f68c08",
+      "ID": "88acd523-fb1d-4def-a8c0-eba91f834c4e",
       "Type": 1,
       "MinX": 67,
       "MinY": 49,
@@ -115011,6 +115011,58 @@
       "MaxCount": 2,
       "RoomDefinitionID": "forest",
       "EntityDefinitionID": "pink-oyster",
+      "FromRoomDefinitionID": null
+    },
+    {
+      "ID": "e56331a9-a790-4ce5-a3fc-163e0c99d808",
+      "Type": 1,
+      "MinX": 32,
+      "MinY": 26,
+      "MaxX": 35,
+      "MaxY": 29,
+      "MinCount": 4,
+      "MaxCount": 4,
+      "RoomDefinitionID": "forest",
+      "EntityDefinitionID": "coprinus-comatus",
+      "FromRoomDefinitionID": null
+    },
+    {
+      "ID": "794d3c00-95b9-40d1-9e02-b18b0528176a",
+      "Type": 1,
+      "MinX": 59,
+      "MinY": 35,
+      "MaxX": 61,
+      "MaxY": 37,
+      "MinCount": 4,
+      "MaxCount": 4,
+      "RoomDefinitionID": "forest",
+      "EntityDefinitionID": "coprinus-comatus",
+      "FromRoomDefinitionID": null
+    },
+    {
+      "ID": "7d16c18b-49e2-4b4a-95d8-8138c370f249",
+      "Type": 1,
+      "MinX": 72,
+      "MinY": 31,
+      "MaxX": 74,
+      "MaxY": 34,
+      "MinCount": 4,
+      "MaxCount": 4,
+      "RoomDefinitionID": "forest",
+      "EntityDefinitionID": "coprinus-comatus",
+      "FromRoomDefinitionID": null
+    },
+    {
+      "ID": "b02281df-f8c2-4ccc-99a3-a0d9c4c90d84",
+      "Type": 1,
+      "MinX": -17,
+      "MinY": 34,
+      "MaxX": -14,
+      "MaxY": 37,
+      "MinCount": 4,
+      "MaxCount": 4,
+      "RoomDefinitionID": "forest",
+      "EntityDefinitionID": "coprinus-comatus",
       "FromRoomDefinitionID": null
     }
   ]

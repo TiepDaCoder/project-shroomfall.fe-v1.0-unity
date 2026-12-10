@@ -804,6 +804,166 @@
                 "Key": "room.tarvern.description",
                 "Value": "A warm, noisy spot to rest, have a drink, and hear the latest rumors.",
                 "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.coprinus-comatus.name",
+                "Value": "Shaggy Ink Cap",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.coprinus-comatus.description",
+                "Value": "A tall shaggy shroom that melts into black ink and splashes it at foes.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.mushroom-wood.name",
+                "Value": "Mushroom Wood",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.mushroom-wood.description",
+                "Value": "A sturdy block carved from a giant mushroom stem.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.rose.name",
+                "Value": "Rose",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.rose.description",
+                "Value": "A lovely red rose with sharp thorns.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.red-flower.name",
+                "Value": "Red Flower",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.red-flower.description",
+                "Value": "A bright red wildflower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.white-flower.name",
+                "Value": "White Flower",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.white-flower.description",
+                "Value": "A pure white wildflower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.small-white-flower.name",
+                "Value": "Small White Flower",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.small-white-flower.description",
+                "Value": "A tiny white flower growing in clusters.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.sun-flower.name",
+                "Value": "Sunflower",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.sun-flower.description",
+                "Value": "A tall flower that always faces the sun.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.yellow-flower.name",
+                "Value": "Yellow Flower",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.yellow-flower.description",
+                "Value": "A cheerful yellow wildflower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.coprinus-comatus-weapon.name",
+                "Value": "Shaggy Ink Cap Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.coprinus-comatus-weapon.description",
+                "Value": "Splashes blobs of black ink.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mushroom-wood.name",
+                "Value": "Mushroom Wood",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mushroom-wood.description",
+                "Value": "A sturdy block carved from a giant mushroom stem.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.rose-seed.name",
+                "Value": "Rose Seed",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.rose-seed.description",
+                "Value": "Plant it to grow a rose.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.red-flower-seed.name",
+                "Value": "Red Flower Seed",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.red-flower-seed.description",
+                "Value": "Plant it to grow a red flower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.white-flower-seed.name",
+                "Value": "White Flower Seed",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.white-flower-seed.description",
+                "Value": "Plant it to grow a white flower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.small-white-flower-seed.name",
+                "Value": "Small White Flower Seed",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.small-white-flower-seed.description",
+                "Value": "Plant it to grow a small white flower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.sun-flower-seed.name",
+                "Value": "Sunflower Seed",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.sun-flower-seed.description",
+                "Value": "Plant it to grow a sunflower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.yellow-flower-seed.name",
+                "Value": "Yellow Flower Seed",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.yellow-flower-seed.description",
+                "Value": "Plant it to grow a yellow flower.",
+                "LocaleCode": "en-US"
             }
         ]
     },
@@ -1611,6 +1771,166 @@
             {
                 "Key": "room.tarvern.description",
                 "Value": "Góc ấm áp, náo nhiệt để nghỉ chân, uống một ly và nghe tin đồn mới nhất.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.coprinus-comatus.name",
+                "Value": "Nấm Mực",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.coprinus-comatus.description",
+                "Value": "Cây nấm cao xù xì tự tan thành mực đen và vẩy mực vào kẻ thù.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.mushroom-wood.name",
+                "Value": "Gỗ Nấm",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.mushroom-wood.description",
+                "Value": "Khối gỗ chắc chắn đẽo từ thân nấm khổng lồ.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.rose.name",
+                "Value": "Hoa Hồng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.rose.description",
+                "Value": "Một bông hồng đỏ xinh đẹp có gai nhọn.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.red-flower.name",
+                "Value": "Hoa Đỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.red-flower.description",
+                "Value": "Một bông hoa dại màu đỏ rực.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.white-flower.name",
+                "Value": "Hoa Trắng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.white-flower.description",
+                "Value": "Một bông hoa dại trắng tinh.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.small-white-flower.name",
+                "Value": "Hoa Trắng Nhỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.small-white-flower.description",
+                "Value": "Những bông hoa trắng nhỏ mọc thành chùm.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.sun-flower.name",
+                "Value": "Hoa Hướng Dương",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.sun-flower.description",
+                "Value": "Loài hoa cao luôn hướng về phía mặt trời.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.yellow-flower.name",
+                "Value": "Hoa Vàng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.yellow-flower.description",
+                "Value": "Một bông hoa dại màu vàng tươi.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.coprinus-comatus-weapon.name",
+                "Value": "Gậy Nấm Mực",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.coprinus-comatus-weapon.description",
+                "Value": "Bắn ra những giọt mực đen.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mushroom-wood.name",
+                "Value": "Gỗ Nấm",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mushroom-wood.description",
+                "Value": "Khối gỗ chắc chắn đẽo từ thân nấm khổng lồ.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.rose-seed.name",
+                "Value": "Hạt Hoa Hồng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.rose-seed.description",
+                "Value": "Gieo xuống để trồng hoa hồng.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.red-flower-seed.name",
+                "Value": "Hạt Hoa Đỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.red-flower-seed.description",
+                "Value": "Gieo xuống để trồng hoa đỏ.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.white-flower-seed.name",
+                "Value": "Hạt Hoa Trắng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.white-flower-seed.description",
+                "Value": "Gieo xuống để trồng hoa trắng.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.small-white-flower-seed.name",
+                "Value": "Hạt Hoa Trắng Nhỏ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.small-white-flower-seed.description",
+                "Value": "Gieo xuống để trồng hoa trắng nhỏ.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.sun-flower-seed.name",
+                "Value": "Hạt Hoa Hướng Dương",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.sun-flower-seed.description",
+                "Value": "Gieo xuống để trồng hoa hướng dương.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.yellow-flower-seed.name",
+                "Value": "Hạt Hoa Vàng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.yellow-flower-seed.description",
+                "Value": "Gieo xuống để trồng hoa vàng.",
                 "LocaleCode": "vi-VN"
             }
         ]

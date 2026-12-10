@@ -208,3 +208,27 @@ MonoBehaviour:
   - id: pink-oyster-weapon
     icon: {fileID: -6958834608127911907, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
     animatorOverride: {fileID: 0}
+  - id: coprinus-comatus-weapon
+    icon: {fileID: -8332056835343902550, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    animatorOverride: {fileID: 0}
+  - id: sun-flower-seed
+    icon: {fileID: -3281383027709484866, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: f511cf31a129cfa4fac71bc9638a67cb, type: 2}
+  - id: white-flower-seed
+    icon: {fileID: -868484194046883437, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: e925575400090d148b1bb3f0d45f93be, type: 2}
+  - id: rose-seed
+    icon: {fileID: -415638004844511406, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: d1c6504f94c6bae4e98d42359d316fb3, type: 2}
+  - id: small-white-flower-seed
+    icon: {fileID: -376277864055868439, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 9b6319abe70e9f2439ba256422985072, type: 2}
+  - id: yellow-flower-seed
+    icon: {fileID: -1052132538980128240, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 2a90bc28f882ff8408f5091e7643c386, type: 2}
+  - id: red-flower-seed
+    icon: {fileID: 1503513877323146691, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: c413388e486721c4db332f8282ea5ee4, type: 2}
+  - id: mushroom-wood
+    icon: {fileID: 7101269483551054176, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: bbe255876815360448e2cd86ad3d3bb9, type: 2}

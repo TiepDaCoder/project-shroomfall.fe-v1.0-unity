@@ -23,7 +23,8 @@ namespace Assets.Source.Gameplay.Component.Input
         [Header("Placement")]
         [SerializeField] private EntityCatalogSO entityCatalog;
         [SerializeField] private SpriteRenderer placementPreviewRenderer;
-        [SerializeField] private float pixelsPerUnit = 16f;
+
+        private const float PLACEMENT_GRID_SIZE = 0.5f;
 
         private DefinitionService definitionService;
         private PlayerService playerService;
@@ -106,6 +107,8 @@ namespace Assets.Source.Gameplay.Component.Input
                     Vector2 snappedPosition = placementPreviewRenderer.transform.position;
                     OnItemUsed(snappedPosition);
                     CancelPlacement();
+                    // Consume the click: falling through would send a second, unsnapped use
+                    return;
                 }
             }
 
@@ -249,7 +252,9 @@ namespace Assets.Source.Gameplay.Component.Input
             if (definition == null || definition.Type != ItemType.Placeable)
                 return;
 
-            if (!entityCatalog.TryGet(definitionID, out var asset))
+            // Preview what gets placed (seed -> flower), not the item itself
+            var placedEntityID = definition.PlaceableConfig?.EntityDefinitionID;
+            if (string.IsNullOrEmpty(placedEntityID) || !entityCatalog.TryGet(placedEntityID, out var asset))
                 return;
 
             if (asset == null || asset.icon == null)
@@ -278,12 +283,10 @@ namespace Assets.Source.Gameplay.Component.Input
         private Vector2 GetSnappedPosition(
             Vector2 position)
         {
-            float cellSize = 16f / pixelsPerUnit;
-            float xOffset = cellSize * 0.5f;
-
+            // Must match the server's placement grid (ItemService.PLACEMENT_GRID_SIZE)
             return new Vector2(
-                Mathf.Round(position.x / cellSize) * cellSize - xOffset,
-                Mathf.Round(position.y / cellSize) * cellSize
+                Mathf.Round(position.x / PLACEMENT_GRID_SIZE) * PLACEMENT_GRID_SIZE,
+                Mathf.Round(position.y / PLACEMENT_GRID_SIZE) * PLACEMENT_GRID_SIZE
             );
         }
 

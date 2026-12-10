@@ -79,5 +79,243 @@
         }
       }
     ]
+  },
+  {
+    "Id": "mushroom-wood",
+    "Type": 1,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.mushroom-wood.name",
+        "DescriptionKey": "entity.mushroom-wood.description"
+      },
+      "IconID": "mushroom-wood"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "mushroom-wood",
+        "CollisionRole": 5,
+        "ShapeType": 1,
+        "Width": 1,
+        "Height": 1,
+        "Radius": 0,
+        "IsBlocking": true,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "mushroom-wood",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
+  },
+  {
+    "Id": "rose",
+    "Type": 1,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.rose.name",
+        "DescriptionKey": "entity.rose.description"
+      },
+      "IconID": "rose"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "rose",
+        "CollisionRole": 5,
+        "ShapeType": 1,
+        "Width": 1,
+        "Height": 1,
+        "Radius": 0,
+        "IsBlocking": false,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "rose",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
+  },
+  {
+    "Id": "red-flower",
+    "Type": 1,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.red-flower.name",
+        "DescriptionKey": "entity.red-flower.description"
+      },
+      "IconID": "red-flower"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "red-flower",
+        "CollisionRole": 5,
+        "ShapeType": 1,
+        "Width": 1,
+        "Height": 1,
+        "Radius": 0,
+        "IsBlocking": false,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "red-flower",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
+  },
+  {
+    "Id": "white-flower",
+    "Type": 1,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.white-flower.name",
+        "DescriptionKey": "entity.white-flower.description"
+      },
+      "IconID": "white-flower"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "white-flower",
+        "CollisionRole": 5,
+        "ShapeType": 1,
+        "Width": 1,
+        "Height": 1,
+        "Radius": 0,
+        "IsBlocking": false,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "white-flower",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
+  },
+  {
+    "Id": "small-white-flower",
+    "Type": 1,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.small-white-flower.name",
+        "DescriptionKey": "entity.small-white-flower.description"
+      },
+      "IconID": "small-white-flower"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "small-white-flower",
+        "CollisionRole": 5,
+        "ShapeType": 1,
+        "Width": 1,
+        "Height": 1,
+        "Radius": 0,
+        "IsBlocking": false,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "small-white-flower",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
+  },
+  {
+    "Id": "sun-flower",
+    "Type": 1,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.sun-flower.name",
+        "DescriptionKey": "entity.sun-flower.description"
+      },
+      "IconID": "sun-flower"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "sun-flower",
+        "CollisionRole": 5,
+        "ShapeType": 1,
+        "Width": 1,
+        "Height": 1,
+        "Radius": 0,
+        "IsBlocking": false,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "sun-flower",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
+  },
+  {
+    "Id": "yellow-flower",
+    "Type": 1,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.yellow-flower.name",
+        "DescriptionKey": "entity.yellow-flower.description"
+      },
+      "IconID": "yellow-flower"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "yellow-flower",
+        "CollisionRole": 5,
+        "ShapeType": 1,
+        "Width": 1,
+        "Height": 1,
+        "Radius": 0,
+        "IsBlocking": false,
+        "OffsetX": 0,
+        "OffsetY": 0
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "yellow-flower",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
   }
 ]
