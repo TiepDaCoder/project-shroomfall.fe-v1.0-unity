@@ -208,6 +208,16 @@ namespace Assets.Source.Service
                 $"{Configuration.GAME_CONTROLLER}sell-item", dto);
         }
 
+        public async Task DestroyWorldObject(
+            string entityInstanceId)
+        {
+            if (string.IsNullOrEmpty(entityInstanceId))
+                return;
+
+            await HttpCaller.PostAsync<object, VoidResponse>(
+                $"{Configuration.GAME_CONTROLLER}destroy-world-object/{entityInstanceId}", new { });
+        }
+
         public async Task DropItem(
             string itemInstanceId)
         {

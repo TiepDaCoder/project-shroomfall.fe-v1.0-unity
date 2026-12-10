@@ -91,7 +91,7 @@ namespace Assets.Source.UI.Feature.Common
                 return;
             }
 
-            if (mouse == null || !mouse.leftButton.wasPressedThisFrame || IsPointerOverControl(mouse.position.ReadValue()))
+            if (mouse == null || !mouse.leftButton.wasPressedThisFrame || uiService.IsPointerOverControl(mouse.position.ReadValue()))
                 return;
 
             Camera mainCamera = Camera.main;
@@ -107,24 +107,6 @@ namespace Assets.Source.UI.Feature.Common
                 return;
 
             StartCoroutine(Capture(id));
-        }
-
-        private static bool IsPointerOverControl(
-            Vector2 screenPosition)
-        {
-            if (EventSystem.current == null)
-                return false;
-
-            var results = new List<RaycastResult>();
-            EventSystem.current.RaycastAll(new PointerEventData(EventSystem.current) { position = screenPosition }, results);
-
-            foreach (RaycastResult result in results)
-            {
-                if (result.gameObject.GetComponentInParent<Selectable>() != null)
-                    return true;
-            }
-
-            return false;
         }
 
         public void Open()

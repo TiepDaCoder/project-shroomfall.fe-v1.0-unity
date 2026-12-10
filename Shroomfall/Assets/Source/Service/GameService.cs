@@ -26,6 +26,7 @@ namespace Assets.Source.Service
         #region Properties
         public bool IsInitialized { get; private set; } = false;
         public string CurrentRoomId { get; private set; }
+        public string CurrentRoomSpatialId { get; private set; }
         #endregion
 
         public GameService(
@@ -127,6 +128,7 @@ namespace Assets.Source.Service
             uiService.SetState(UIState.HUD);
 
             CurrentRoomId = saveGame.RoomData.Room.DefinitionID;
+            CurrentRoomSpatialId = saveGame.RoomData.Room.Id;
             worldBuilder.LoadRoom(CurrentRoomId);
         }
         #endregion

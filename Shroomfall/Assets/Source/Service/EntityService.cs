@@ -6,6 +6,7 @@ using Assets.Source.Utility;
 using Contract.DTO.Feature.Game.Response;
 using Contract.DTO.Runtime.EntityDomain;
 using Contract.DTO.Runtime.EntityDomain.Component;
+using Contract.Enum.EntityDomain;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -189,6 +190,24 @@ namespace Assets.Source.Service
                     continue;
 
                 if (entities.TryGetValue(id, out var entity) && entity.Components.OfType<OwnershipInstanceDTO>().Any())
+                    return id;
+            }
+
+            return null;
+        }
+
+        public string FindWorldObjectAt(
+            Vector2 worldPosition)
+        {
+            var definitionService = ServiceProvider.Get<DefinitionService>();
+
+            foreach (var (id, view) in entityViews)
+            {
+                if (view == null || !view.Contains(worldPosition))
+                    continue;
+
+                if (entities.TryGetValue(id, out var entity)
+                    && definitionService.GetEntityDefinition(entity.DefinitionID)?.Type == EntityType.WorldObject)
                     return id;
             }
 

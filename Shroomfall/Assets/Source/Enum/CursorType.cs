@@ -14,5 +14,8 @@
 
         // Report capture mode
         Camera,
+
+        // Hovering a placed world object that can be picked up
+        Destroy,
     }
 }

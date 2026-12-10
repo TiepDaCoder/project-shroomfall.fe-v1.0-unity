@@ -657,6 +657,26 @@
       "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
     },
     {
+      "key": "application.game-handler.destroy-world-object-not-personal-room",
+      "value": "Bạn chỉ có thể nhặt đồ vật trong phòng của mình."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-not-pickable",
+      "value": "Không thể nhặt đồ vật này."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-target-not-found",
+      "value": "Đồ vật này không còn tồn tại."
+    },
+    {
       "key": "application.game-handler.drop-item-player-instance-not-found",
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
@@ -746,6 +766,10 @@
     },
     {
       "key": "application.identity-handler.gooogle-auth-payload-missing",
+      "value": "Đăng nhập Google thất bại. Vui lòng thử lại."
+    },
+    {
+      "key": "application.identity-handler.gooogle-auth-validation-failed",
       "value": "Đăng nhập Google thất bại. Vui lòng thử lại."
     },
     {
@@ -897,6 +921,18 @@
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
+      "key": "application.party-service.player-already-in-run",
+      "value": "Bạn đã ở trong một lượt chơi."
+    },
+    {
+      "key": "application.party-service.player-already-registered",
+      "value": "Bạn đã đăng ký rồi."
+    },
+    {
+      "key": "application.party-service.run-already-registered",
+      "value": "Lượt chơi này đã được đăng ký."
+    },
+    {
       "key": "application.payment-handler.credit-currency-amount-invalid",
       "value": "Số lượng tiền tệ không hợp lệ."
     },
@@ -1005,8 +1041,16 @@
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
+      "key": "application.residency-service.room-snapshot-persistence-failed",
+      "value": "Không thể lưu phòng của bạn. Vui lòng thử lại sau."
+    },
+    {
       "key": "application.residency-service.room-spatial-not-found-in-runtime",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.residency-service.state-heartbeat-report",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
     },
     {
       "key": "application.room-migration-service.player-spawn-rule-missing",
@@ -1066,6 +1110,22 @@
     },
     {
       "key": "application.snapshot-runtime-factory.triggered-effect-definition-not-found",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.world-context.entity-room-changed",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.world-context.room-loaded",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.world-context.room-unloading",
+      "value": "Phòng này đang đóng. Vui lòng thử lại."
+    },
+    {
+      "key": "application.world-context.unload-target-missing",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
@@ -1265,12 +1325,36 @@
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
+      "key": "infrastructure.cache-provider.load-all-success",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
       "key": "infrastructure.characteristic-cache.duplicate-characteristic-component",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
       "key": "infrastructure.collision-cache.duplicate-collision-component",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-added",
+      "value": "Lỗi kết nối. Vui lòng vào lại."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-mismatch",
+      "value": "Lỗi kết nối. Vui lòng vào lại."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-not-found",
+      "value": "Lỗi kết nối. Vui lòng vào lại."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-removed",
+      "value": "Lỗi kết nối. Vui lòng vào lại."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-replaced",
+      "value": "Bạn đã đăng nhập từ thiết bị khác."
     },
     {
       "key": "infrastructure.currency-grpc-client.credit-failed",
@@ -1301,6 +1385,14 @@
       "value": "Đăng nhập Google thất bại. Vui lòng thử lại."
     },
     {
+      "key": "infrastructure.grpc-configuration.game-grpc-url-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.grpc-configuration.management-grpc-url-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
       "key": "infrastructure.hub-context-validator.connection-id-not-found",
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
@@ -1321,6 +1413,18 @@
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
+      "key": "infrastructure.messaging-configuration.rabbitmq-host-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.messaging-configuration.rabbitmq-password-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.messaging-configuration.rabbitmq-username-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
       "key": "infrastructure.payment-service.amount-not-whole-number",
       "value": "Số tiền thanh toán không hợp lệ."
     },
@@ -1331,6 +1435,18 @@
     {
       "key": "infrastructure.payment-service.webhook-verification-failed",
       "value": "Xác minh thanh toán thất bại."
+    },
+    {
+      "key": "infrastructure.persistence-configuration.mongo-connection-string-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.persistence-configuration.mongo-database-name-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.persistence-configuration.sql-connection-string-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
     },
     {
       "key": "infrastructure.player-grpc-client.kick-failed",
@@ -1357,8 +1473,88 @@
       "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
     },
     {
+      "key": "infrastructure.session-manager.session-created",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "infrastructure.session-manager.session-overwritten",
+      "value": "Bạn đã đăng nhập từ thiết bị khác."
+    },
+    {
+      "key": "infrastructure.session-manager.session-removed",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
       "key": "infrastructure.triggered-effect-cache.duplicate-triggered-effect-component",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.discord-bot-token-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.discord-guild-id-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.discord-report-channel-id-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-client-id-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-client-secret-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-refresh-token-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-sender-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.google-client-id-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.jwt-audience-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.jwt-issuer-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.jwt-key-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-api-key-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-cancel-url-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-checksum-key-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-client-id-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-return-url-missing",
+      "value": "Lỗi máy chủ. Vui lòng thử lại sau."
+    },
+    {
+      "key": "infrastructure.world-loop-service.unhandle-exception",
+      "value": "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại sau."
     }
   ]
 }

@@ -657,6 +657,26 @@
       "value": "Your game session could not be found. Please rejoin."
     },
     {
+      "key": "application.game-handler.destroy-world-object-not-personal-room",
+      "value": "You can only pick up objects in your own room."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-not-pickable",
+      "value": "This object can't be picked up."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-target-not-found",
+      "value": "This object no longer exists."
+    },
+    {
       "key": "application.game-handler.drop-item-player-instance-not-found",
       "value": "Your character could not be found. Please rejoin."
     },
@@ -746,6 +766,10 @@
     },
     {
       "key": "application.identity-handler.gooogle-auth-payload-missing",
+      "value": "Google sign-in failed. Please try again."
+    },
+    {
+      "key": "application.identity-handler.gooogle-auth-validation-failed",
       "value": "Google sign-in failed. Please try again."
     },
     {
@@ -897,6 +921,18 @@
       "value": "Game data error. Please try again later."
     },
     {
+      "key": "application.party-service.player-already-in-run",
+      "value": "You are already in a run."
+    },
+    {
+      "key": "application.party-service.player-already-registered",
+      "value": "You are already registered."
+    },
+    {
+      "key": "application.party-service.run-already-registered",
+      "value": "This run is already registered."
+    },
+    {
       "key": "application.payment-handler.credit-currency-amount-invalid",
       "value": "The currency amount is invalid."
     },
@@ -1005,8 +1041,16 @@
       "value": "Game data error. Please try again later."
     },
     {
+      "key": "application.residency-service.room-snapshot-persistence-failed",
+      "value": "Could not save your room. Please try again later."
+    },
+    {
       "key": "application.residency-service.room-spatial-not-found-in-runtime",
       "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.residency-service.state-heartbeat-report",
+      "value": "Server error. Please try again later."
     },
     {
       "key": "application.room-migration-service.player-spawn-rule-missing",
@@ -1066,6 +1110,22 @@
     },
     {
       "key": "application.snapshot-runtime-factory.triggered-effect-definition-not-found",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.world-context.entity-room-changed",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.world-context.room-loaded",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.world-context.room-unloading",
+      "value": "This room is closing. Please try again."
+    },
+    {
+      "key": "application.world-context.unload-target-missing",
       "value": "Game data error. Please try again later."
     },
     {
@@ -1265,12 +1325,36 @@
       "value": "Game data error. Please try again later."
     },
     {
+      "key": "infrastructure.cache-provider.load-all-success",
+      "value": "Game data error. Please try again later."
+    },
+    {
       "key": "infrastructure.characteristic-cache.duplicate-characteristic-component",
       "value": "Game data error. Please try again later."
     },
     {
       "key": "infrastructure.collision-cache.duplicate-collision-component",
       "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-added",
+      "value": "Connection error. Please rejoin."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-mismatch",
+      "value": "Connection error. Please rejoin."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-not-found",
+      "value": "Connection error. Please rejoin."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-removed",
+      "value": "Connection error. Please rejoin."
+    },
+    {
+      "key": "infrastructure.connection-manager.connection-replaced",
+      "value": "You signed in from another device."
     },
     {
       "key": "infrastructure.currency-grpc-client.credit-failed",
@@ -1301,6 +1385,14 @@
       "value": "Google sign-in failed. Please try again."
     },
     {
+      "key": "infrastructure.grpc-configuration.game-grpc-url-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.grpc-configuration.management-grpc-url-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
       "key": "infrastructure.hub-context-validator.connection-id-not-found",
       "value": "Your character could not be found. Please rejoin."
     },
@@ -1321,6 +1413,18 @@
       "value": "Game data error. Please try again later."
     },
     {
+      "key": "infrastructure.messaging-configuration.rabbitmq-host-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.messaging-configuration.rabbitmq-password-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.messaging-configuration.rabbitmq-username-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
       "key": "infrastructure.payment-service.amount-not-whole-number",
       "value": "Invalid payment amount."
     },
@@ -1331,6 +1435,18 @@
     {
       "key": "infrastructure.payment-service.webhook-verification-failed",
       "value": "Payment verification failed."
+    },
+    {
+      "key": "infrastructure.persistence-configuration.mongo-connection-string-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.persistence-configuration.mongo-database-name-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.persistence-configuration.sql-connection-string-missing",
+      "value": "Server error. Please try again later."
     },
     {
       "key": "infrastructure.player-grpc-client.kick-failed",
@@ -1357,8 +1473,88 @@
       "value": "Could not save your request. Please try again later."
     },
     {
+      "key": "infrastructure.session-manager.session-created",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "infrastructure.session-manager.session-overwritten",
+      "value": "You signed in from another device."
+    },
+    {
+      "key": "infrastructure.session-manager.session-removed",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
       "key": "infrastructure.triggered-effect-cache.duplicate-triggered-effect-component",
       "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.discord-bot-token-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.discord-guild-id-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.discord-report-channel-id-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-client-id-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-client-secret-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-refresh-token-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.gmail-sender-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.google-client-id-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.jwt-audience-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.jwt-issuer-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.jwt-key-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-api-key-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-cancel-url-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-checksum-key-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-client-id-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.utility-configuration.payos-return-url-missing",
+      "value": "Server error. Please try again later."
+    },
+    {
+      "key": "infrastructure.world-loop-service.unhandle-exception",
+      "value": "Something went wrong. Please try again later."
     }
   ]
 }

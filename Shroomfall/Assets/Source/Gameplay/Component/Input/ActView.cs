@@ -1,10 +1,13 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Data;
+using Assets.Source.Enum;
 using Assets.Source.Gameplay.Component.Visual;
 using Assets.Source.Service;
 using Assets.Source.Utility;
+using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.Enum.EntityDomain;
 using Contract.Enum.MetaDomain.Item;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -31,6 +34,9 @@ namespace Assets.Source.Gameplay.Component.Input
         private InventoryService inventoryService;
         private UIService uiService;
         private TutorialService tutorialService;
+        private EntityService entityService;
+        private GameService gameService;
+        private CursorService cursorService;
 
         private TriggerView currentTrigger;
         private float moveSendTimer = 0f;
@@ -38,6 +44,7 @@ namespace Assets.Source.Gameplay.Component.Input
         private Vector2 lastSentDir;
         private bool lastWasMoving = false;
         private bool isPlacementMode;
+        private string pendingPickupId;
         #endregion
 
         #region Properties
@@ -51,6 +58,9 @@ namespace Assets.Source.Gameplay.Component.Input
             inventoryService = ServiceProvider.Get<InventoryService>();
             uiService = ServiceProvider.Get<UIService>();
             tutorialService = ServiceProvider.Get<TutorialService>();
+            entityService = ServiceProvider.Get<EntityService>();
+            gameService = ServiceProvider.Get<GameService>();
+            cursorService = ServiceProvider.Get<CursorService>();
 
             // Inventory Service
             inventoryService.OnSelectedItemChanged += OnSelectedItemChanged;
@@ -89,6 +99,8 @@ namespace Assets.Source.Gameplay.Component.Input
                 StopMovement();
                 return;
             }
+
+            UpdateDestroyCursor(mouse);
 
             // ========================================================
             // PLACEMENT MODE
@@ -139,6 +151,19 @@ namespace Assets.Source.Gameplay.Component.Input
                 Vector3 screenMouse = mouse.position.ReadValue();
                 screenMouse.z = Mathf.Abs(mainCamera.transform.position.z);
                 Vector3 worldMouse = mainCamera.ScreenToWorldPoint(screenMouse);
+
+                // In the player's own room, clicking a placed object picks it back up instead of using the held item
+                if (IsInPersonalRoom())
+                {
+                    string worldObjectId = entityService.FindWorldObjectAt(worldMouse);
+                    if (!string.IsNullOrEmpty(worldObjectId))
+                    {
+                        if (worldObjectId != pendingPickupId)
+                            PickUpWorldObject(worldObjectId);
+                        return;
+                    }
+                }
+
                 OnItemUsed((Vector2)worldMouse);
                 return;
             }
@@ -318,6 +343,52 @@ namespace Assets.Source.Gameplay.Component.Input
             {
                 await inventoryService.UseItem(direction);
             });
+        }
+
+        private void PickUpWorldObject(
+            string entityInstanceId)
+        {
+            pendingPickupId = entityInstanceId;
+
+            AsyncHelper.Run(async () =>
+            {
+                try
+                {
+                    await inventoryService.DestroyWorldObject(entityInstanceId);
+                }
+                catch
+                {
+                    // Failed: let the player try this object again
+                    pendingPickupId = null;
+                    throw;
+                }
+            });
+        }
+
+        private void UpdateDestroyCursor(
+            Mouse mouse)
+        {
+            bool canPick = false;
+            Camera mainCamera = Camera.main;
+
+            if (mouse != null && mainCamera != null && !isPlacementMode && IsInPersonalRoom()
+                && !uiService.IsPointerOverControl(mouse.position.ReadValue()))
+            {
+                Vector3 screenMouse = mouse.position.ReadValue();
+                screenMouse.z = Mathf.Abs(mainCamera.transform.position.z);
+                canPick = !string.IsNullOrEmpty(entityService.FindWorldObjectAt(mainCamera.ScreenToWorldPoint(screenMouse)));
+            }
+
+            if (canPick)
+                cursorService.SetCursor(CursorType.Destroy);
+            else if (cursorService.CurrentCursor == CursorType.Destroy)
+                cursorService.SetCursor(CursorType.Default);
+        }
+
+        private bool IsInPersonalRoom()
+        {
+            var ownership = playerService.Runtime?.Components.OfType<OwnershipInstanceDTO>().FirstOrDefault();
+            return ownership != null && ownership.PersonalRoomID == gameService.CurrentRoomSpatialId;
         }
 
         private bool IsTyping()

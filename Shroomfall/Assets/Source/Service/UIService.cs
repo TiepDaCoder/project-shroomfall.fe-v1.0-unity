@@ -1,8 +1,11 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Enum;
 using System;
+using System.Collections.Generic;
 using System.Threading.Tasks;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 namespace Assets.Source.Service
 {
@@ -163,6 +166,24 @@ namespace Assets.Source.Service
         public void CloseAllPopups()
         {
             OnCloseAllPopupsRequested?.Invoke();
+        }
+
+        public bool IsPointerOverControl(
+            Vector2 screenPosition)
+        {
+            if (EventSystem.current == null)
+                return false;
+
+            var results = new List<RaycastResult>();
+            EventSystem.current.RaycastAll(new PointerEventData(EventSystem.current) { position = screenPosition }, results);
+
+            foreach (RaycastResult result in results)
+            {
+                if (result.gameObject.GetComponentInParent<Selectable>() != null)
+                    return true;
+            }
+
+            return false;
         }
 
         public void SetGlobalInteractable(
