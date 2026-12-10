@@ -59,6 +59,16 @@ namespace Assets.Source.UI.Feature.Common
             fader.alpha = 1f;
             fader.blocksRaycasts = false;
             toastHiddenPosition = toastPanel.anchoredPosition;
+
+            // GameScene is only entered from the introduction, which ends fully covered by the same wipe:
+            // start covered (reversed at progress 0) so the reveal below continues it seamlessly
+            wipeMaterial.SetFloat(ReverseId, 1f);
+            wipeMaterial.SetFloat(ProgressId, 0f);
+        }
+
+        private IEnumerator Start()
+        {
+            yield return Wipe(reveal: true);
         }
 
         private void OnDestroy()
