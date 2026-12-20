@@ -22,6 +22,8 @@ namespace Assets.Source.UI.Component.Button
         public string Id { get; private set; }
 
         public event Action<string> OnClicked;
+        // Id on enter, null on exit
+        public event Action<string> OnHovered;
         #endregion
 
         #region Methods
@@ -40,11 +42,13 @@ namespace Assets.Source.UI.Component.Button
                 return;
 
             hoverFX.Hover(true);
+            OnHovered?.Invoke(Id);
         }
 
         public void OnPointerExit(PointerEventData eventData)
         {
             hoverFX.Hover(false);
+            OnHovered?.Invoke(null);
         }
 
         public void OnPointerClick(PointerEventData eventData)

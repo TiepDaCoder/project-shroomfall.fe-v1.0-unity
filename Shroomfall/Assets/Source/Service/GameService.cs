@@ -89,6 +89,14 @@ namespace Assets.Source.Service
             });
         }
 
+        public async Task ReturnToSessionList()
+        {
+            DestructWorld();
+            await networkService.DisconnectAsync();
+            await networkService.ConnectAsync();
+            uiService.SetState(UIState.ListSession);
+        }
+
         public void End()
         {
             DestructWorld();

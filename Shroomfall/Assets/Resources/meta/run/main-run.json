@@ -1,0 +1,16 @@
+{
+  "Run": {
+    "Id": "main-run"
+  },
+  "Levels": [
+    { "RunDefinitionID": "main-run", "LevelNumber": 1, "RoomDefinitionID": "forest" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 2, "RoomDefinitionID": "forest-deepwood" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 3, "RoomDefinitionID": "forest-mossy-hollow" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 4, "RoomDefinitionID": "village-outskirts" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 5, "RoomDefinitionID": "village-market" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 6, "RoomDefinitionID": "village-mill" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 7, "RoomDefinitionID": "castle-gate" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 8, "RoomDefinitionID": "castle-courtyard" },
+    { "RunDefinitionID": "main-run", "LevelNumber": 9, "RoomDefinitionID": "castle-throne-hall" }
+  ]
+}

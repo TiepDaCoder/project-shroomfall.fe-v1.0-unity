@@ -1,440 +1,84 @@
 {
   "entries": [
     {
-      "key": "introduction-view.introduction-next-btn",
-      "value": "Tiếp tục"
-    },
-    {
-      "key": "introduction-view.introduction-description-txt",
-      "value": "Tựa game phát triển cho Đồ Án tại FPTU Ho Chi Minh"
-    },
-    {
-      "key": "customize-view.submit-btn",
-      "value": "Áp dụng"
-    },
-    {
-      "key": "customize-view.name-placeholder",
-      "value": "Tên"
-    },
-    {
-      "key": "customize-view.name-header",
-      "value": "Tên"
-    },
-    {
-      "key": "customize-view.dob-day-placeholder",
-      "value": "Ngày"
-    },
-    {
-      "key": "customize-view.dob-month-placeholder",
-      "value": "Tháng"
-    },
-    {
-      "key": "customize-view.dob-year-placeholder",
-      "value": "Năm"
-    },
-    {
-      "key": "customize-view.dob-header",
-      "value": "Sinh nhật"
-    },
-    {
-      "key": "characteristic-view.resistance-header",
-      "value": "Sức Kháng"
-    },
-    {
-      "key": "characteristic-view.light-resistance-tooltip",
-      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"light-element\">Ánh Sáng<sprite name=\"light-element\">."
-    },
-    {
-      "key": "characteristic-view.dark-resistance-tooltip",
-      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"dark-element\">Bóng Tối<sprite name=\"dark-element\">."
-    },
-    {
-      "key": "characteristic-view.fire-resistance-tooltip",
-      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"fire-element\">Lửa<sprite name=\"fire-element\">."
-    },
-    {
-      "key": "characteristic-view.earth-resistance-tooltip",
-      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"earth-element\">Đất<sprite name=\"earth-element\">."
-    },
-    {
-      "key": "characteristic-view.ice-resistance-tooltip",
-      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"ice-element\">Băng<sprite name=\"ice-element\">."
-    },
-    {
-      "key": "characteristic-view.physical-resistance-tooltip",
-      "value": "Giảm sát thương từ các đòn tấn công <sprite name=\"physical-element\">vật lý<sprite name=\"physical-element\">."
-    },
-    {
-      "key": "characteristic-view.power-header",
-      "value": "Sức Mạnh"
-    },
-    {
-      "key": "characteristic-view.light-power-tooltip",
-      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"light-element\">Ánh Sáng<sprite name=\"light-element\">."
-    },
-    {
-      "key": "characteristic-view.dark-power-tooltip",
-      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"dark-element\">Bóng Tối<sprite name=\"dark-element\">."
-    },
-    {
-      "key": "characteristic-view.fire-power-tooltip",
-      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"fire-element\">Lửa<sprite name=\"fire-element\">."
-    },
-    {
-      "key": "characteristic-view.earth-power-tooltip",
-      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"earth-element\">Đất<sprite name=\"earth-element\">."
-    },
-    {
-      "key": "characteristic-view.ice-power-tooltip",
-      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"ice-element\">Băng<sprite name=\"ice-element\">."
-    },
-    {
-      "key": "characteristic-view.physical-power-tooltip",
-      "value": "Tăng sát thương gây ra từ các đòn tấn công <sprite name=\"physical-element\">vật lý<sprite name=\"physical-element\">."
-    },
-    {
-      "key": "characteristic-view.penetration-header",
-      "value": "Xuyên Thấu"
-    },
-    {
-      "key": "characteristic-view.light-penetration-tooltip",
-      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"light-element\">Ánh Sáng<sprite name=\"light-element\"> của mục tiêu."
-    },
-    {
-      "key": "characteristic-view.dark-penetration-tooltip",
-      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"dark-element\">Bóng Tối<sprite name=\"dark-element\"> của mục tiêu."
-    },
-    {
-      "key": "characteristic-view.fire-penetration-tooltip",
-      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"fire-element\">Lửa<sprite name=\"fire-element\"> của mục tiêu."
-    },
-    {
-      "key": "characteristic-view.earth-penetration-tooltip",
-      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"earth-element\">Đất<sprite name=\"earth-element\"> của mục tiêu."
-    },
-    {
-      "key": "characteristic-view.ice-penetration-tooltip",
-      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"ice-element\">Băng<sprite name=\"ice-element\"> của mục tiêu."
-    },
-    {
-      "key": "characteristic-view.physical-penetration-tooltip",
-      "value": "Bỏ qua một phần Kháng <sprite name=\"physical-element\">vật lý<sprite name=\"physical-element\"> của mục tiêu."
-    },
-    {
-      "key": "characteristic-view.utility-header",
-      "value": "Chức Năng"
-    },
-    {
-      "key": "characteristic-view.life-steal-tooltip",
-      "value": "Hồi máu dựa trên sát thương gây ra."
-    },
-    {
-      "key": "characteristic-view.critical-chance-tooltip",
-      "value": "Tăng tỷ lệ gây sát thương chí mạng."
-    },
-    {
-      "key": "characteristic-view.move-speed-tooltip",
-      "value": "Tăng tốc độ di chuyển."
-    },
-    {
-      "key": "characteristic-view.cooldown-reduction-tooltip",
-      "value": "Giảm thời gian hồi chiêu kỹ năng."
-    },
-    {
-      "key": "characteristic-view.block-chance-tooltip",
-      "value": "Tăng tỷ lệ chặn các đòn tấn công."
-    },
-    {
-      "key": "characteristic-view.lucky-tooltip",
-      "value": "Tăng tỷ lệ nhận được kết quả có lợi từ các yếu tố ngẫu nhiên."
-    },
-    {
-      "key": "main-menu-view.tutorial-btn",
-      "value": "Chơi Thử"
-    },
-    {
-      "key": "main-menu-view.sign-in-btn",
-      "value": "Đăng Nhập"
-    },
-    {
-      "key": "main-menu-view.sign-up-btn",
-      "value": "Đăng Ký"
-    },
-    {
-      "key": "main-menu-view.setting-btn",
-      "value": "Cài Đặt"
-    },
-    {
-      "key": "main-menu-view.quit-btn",
-      "value": "Thoát"
-    },
-    {
-      "key": "main-menu-view.instagram-tooltip",
-      "value": "Theo dõi chúng tôi trên Instagram!"
-    },
-    {
-      "key": "main-menu-view.facebook-tooltip",
-      "value": "Theo dõi chúng tôi trên Facebook!"
-    },
-    {
-      "key": "main-menu-view.tiktok-tooltip",
-      "value": "Theo dõi chúng tôi trên Tiktok!"
-    },
-    {
-      "key": "main-menu-view.discord-tooltip",
-      "value": "Tham gia Discord của chúng tôi!"
-    },
-    {
-      "key": "main-menu-view.youtube-tooltip",
-      "value": "Đăng ký Youtube của chúng tôi!"
-    },
-    {
-      "key": "sign-in-view.sign-in-header",
-      "value": "Đăng Nhập"
-    },
-    {
-      "key": "sign-in-view.email-header",
-      "value": "Email"
-    },
-    {
-      "key": "sign-in-view.email-placeholder",
-      "value": "Nhập email"
-    },
-    {
-      "key": "sign-in-view.password-header",
-      "value": "Mật khẩu"
-    },
-    {
-      "key": "sign-in-view.password-placeholder",
-      "value": "Nhập mật khẩu"
-    },
-    {
-      "key": "sign-in-view.sign-in-btn",
-      "value": "Đăng nhập"
-    },
-    {
-      "key": "sign-in-view.google-auth-tooltip",
-      "value": "Đăng nhập với Google"
-    },
-    {
-      "key": "sign-up-view.sign-up-header",
-      "value": "Đăng Ký"
-    },
-    {
-      "key": "sign-up-view.email-header",
-      "value": "Email"
-    },
-    {
-      "key": "sign-up-view.email-placeholder",
-      "value": "Nhập email"
-    },
-    {
-      "key": "sign-up-view.password-header",
-      "value": "Mật khẩu"
-    },
-    {
-      "key": "sign-up-view.password-placeholder",
-      "value": "Nhập mật khẩu"
-    },
-    {
-      "key": "sign-up-view.name-header",
-      "value": "Tên"
-    },
-    {
-      "key": "sign-up-view.name-placeholder",
-      "value": "Nhập tên"
-    },
-    {
-      "key": "sign-up-view.sign-up-btn",
-      "value": "Đăng Ký"
-    },
-    {
-      "key": "list-session-view.list-session-header",
-      "value": "Tiến trình chơi"
-    },
-    {
-      "key": "list-session-view.create-session-btn",
-      "value": "Tạo mới"
-    },
-    {
-      "key": "create-session-view.create-session-header",
-      "value": "Tạo Tiến Trình Mới"
-    },
-    {
-      "key": "setting-view.locale-header",
-      "value": "Thay đổi ngôn ngữ"
-    },
-    {
-      "key": "setting-view.sound-header",
-      "value": "Điều chỉnh âm lượng"
-    },
-    {
-      "key": "setting-view.music-sound-tooltip",
-      "value": "Âm nhạc"
-    },
-    {
-      "key": "setting-view.ambient-sound-tooltip",
-      "value": "Môi trường"
-    },
-    {
-      "key": "setting-view.ui-sound-tooltip",
-      "value": "Giao diện"
-    },
-    {
-      "key": "setting-view.music-play-tooltip",
-      "value": "Bật/Mở nhạc"
-    },
-    {
-      "key": "setting-view.screen-header",
-      "value": "Điều chỉnh màn hình"
-    },
-    {
-      "key": "setting-view.screen-size-tooltip",
-      "value": "Kích cỡ"
-    },
-    {
-      "key": "setting-view.screen-size-opt-small",
-      "value": "Nhỏ"
-    },
-    {
-      "key": "setting-view.screen-size-opt-medium",
-      "value": "Trung bình"
-    },
-    {
-      "key": "setting-view.screen-size-opt-full",
-      "value": "Toàn màn hình"
-    },
-    {
-      "key": "setting-view.screen-effect-tooltip",
-      "value": "Hiệu ứng"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-leaf",
-      "value": "Lá cây"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-flower",
-      "value": "Hoa"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-mushroom",
-      "value": "Nấm"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-none",
-      "value": "Không"
-    },
-    {
-      "key": "setting-view.back-to-menu-header",
-      "value": "Quay lại Menu"
-    },
-    {
-      "key": "setting-view.back-to-menu-btn",
-      "value": "Về Menu"
-    },
-    {
-      "key": "crafting-view.search-placeholder",
-      "value": "Tìm kiếm công thức..."
-    },
-    {
-      "key": "quest-view.identification-btn",
-      "value": "Thử thách nhận diện"
-    },
-    {
-      "key": "quest-view.shooting-btn",
-      "value": "Thử thách tiêu diệt"
-    },
-    {
-      "key": "quest-view.category-btn",
-      "value": "Thử thách sắp xếp"
-    },
-    {
-      "key": "quest-view.quest-header",
-      "value": "Nhiệm vụ"
-    },
-    {
-      "key": "travel-board-view.travel-board-header",
-      "value": "Bản đồ"
-    },
-    {
-      "key": "chat-view.chat-header",
-      "value": "Trò chuyện"
-    },
-    {
-      "key": "notification-view.notification-header",
-      "value": "Thông báo"
-    },
-    {
-      "key": "report-view.report-header",
-      "value": "Tố cáo"
-    },
-    {
-      "key": "report-view.description-placeholder",
-      "value": "Điền mô tả chi tiết. . ."
-    },
-    {
-      "key": "report-view.send-btn",
-      "value": "Gửi"
-    },
-    {
-      "key": "banned-view.announcement-header",
-      "value": "Bạn đã bị ban!"
-    },
-    {
-      "key": "gallery-view.gallery-header",
-      "value": "Bộ sưu tập nấm"
-    },
-    {
-      "key": "currency-shop-view.currency-shop-header",
-      "value": "Nạp tiền"
-    },
-    {
-      "key": "quest-progress-item.reward-header",
-      "value": "Phần thưởng"
-    },
-    {
-      "key": "quest-item.reward-header",
-      "value": "Phần thưởng"
-    },
-    {
-      "key": "song.song-label",
-      "value": "Phát nhạc:"
-    },
-    {
-      "key": "song.song-1",
-      "value": "Hè <sprite name=\"summer-season\">"
-    },
-    {
-      "key": "song.song-2",
-      "value": "Xuân <sprite name=\"spring-season\">"
-    },
-    {
-      "key": "song.song-3",
-      "value": "Đông <sprite name=\"winter-season\">"
-    },
-    {
-      "key": "song.song-4",
-      "value": "Thu <sprite name=\"autumn-season\">"
-    },
-    {
-      "key": "cursor-message.not-enough-energy",
-      "value": "Không đủ năng lượng"
-    },
-    {
-      "key": "customize-view.update-success-toast",
-      "value": "Cập nhật nhân vật thành công!"
-    },
-    {
-      "key": "create-session-view.create-success-toast",
-      "value": "Tạo phiên chơi thành công!"
-    },
-    {
       "key": "api.claim-reader.claim-missing-user-id",
       "value": "Phiên đăng nhập không hợp lệ. Vui lòng đăng nhập lại."
     },
     {
       "key": "api.global-exception-handler.claim-missing-user-id",
       "value": "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại sau."
+    },
+    {
+      "key": "appearance.shoe-boot",
+      "value": "Ủng"
+    },
+    {
+      "key": "appearance.shoe-brown",
+      "value": "Giày Nâu"
+    },
+    {
+      "key": "appearance.shoe-gray",
+      "value": "Giày Xám"
+    },
+    {
+      "key": "appearance.shoe-white",
+      "value": "Giày Trắng"
+    },
+    {
+      "key": "appearance.pant-blue",
+      "value": "Quần Xanh Dương"
+    },
+    {
+      "key": "appearance.pant-brown",
+      "value": "Quần Nâu"
+    },
+    {
+      "key": "appearance.pant-gray",
+      "value": "Quần Xám"
+    },
+    {
+      "key": "appearance.shirt-blue",
+      "value": "Áo Xanh Dương"
+    },
+    {
+      "key": "appearance.shirt-gray",
+      "value": "Áo Xám"
+    },
+    {
+      "key": "appearance.shirt-green",
+      "value": "Áo Xanh Lá"
+    },
+    {
+      "key": "appearance.shirt-red",
+      "value": "Áo Đỏ"
+    },
+    {
+      "key": "appearance.accessory-belt",
+      "value": "Thắt Lưng"
+    },
+    {
+      "key": "appearance.accessory-cloak",
+      "value": "Áo Choàng"
+    },
+    {
+      "key": "appearance.accessory-scarf",
+      "value": "Khăn Quàng"
+    },
+    {
+      "key": "appearance.hair-bubble",
+      "value": "Tóc Búi"
+    },
+    {
+      "key": "appearance.hair-long",
+      "value": "Tóc Dài"
+    },
+    {
+      "key": "appearance.hair-short",
+      "value": "Tóc Ngắn"
+    },
+    {
+      "key": "appearance.hair-witch-hat",
+      "value": "Mũ Phù Thủy"
     },
     {
       "key": "application.admin-handler.push-notification-message-invalid",
@@ -459,6 +103,18 @@
     {
       "key": "application.connection-handler.unload-session-transform-missing",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.connection-handler.create-session-appearance-invalid",
+      "value": "Ngoại hình này không khả dụng. Vui lòng chọn cái khác."
+    },
+    {
+      "key": "application.connection-handler.create-session-room-invalid",
+      "value": "Khu vực bắt đầu hiện không khả dụng. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.connection-handler.resync-session-not-loaded",
+      "value": "Phiên chơi của bạn đã kết thúc. Vui lòng vào lại trò chơi."
     },
     {
       "key": "application.definition-component-factory.component-dto-mapping-failed",
@@ -567,6 +223,26 @@
     {
       "key": "application.design-handler.room-file-schema-parse-failed",
       "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.run-file-invalid-json",
+      "value": "Tệp màn chơi không phải JSON hợp lệ."
+    },
+    {
+      "key": "application.design-handler.run-file-payload-empty",
+      "value": "Tệp màn chơi bị trống."
+    },
+    {
+      "key": "application.design-handler.run-file-schema-parse-failed",
+      "value": "Tệp màn chơi không đúng định dạng."
+    },
+    {
+      "key": "application.design-handler.run-levels-invalid",
+      "value": "Các cấp độ màn chơi không hợp lệ."
+    },
+    {
+      "key": "application.design-handler.run-room-invalid",
+      "value": "Phòng của màn chơi không hợp lệ."
     },
     {
       "key": "application.entity-definition-service.mandatory-schema-elements-missing",
@@ -765,6 +441,18 @@
       "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
     },
     {
+      "key": "application.game-handler.update-appearance-layer-invalid",
+      "value": "Không thể lưu trang phục này. Vui lòng chọn món khác."
+    },
+    {
+      "key": "application.game-handler.upgrade-item-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.upgrade-item-session-not-found",
+      "value": "Phiên chơi của bạn đã kết thúc. Vui lòng vào lại trò chơi."
+    },
+    {
       "key": "application.identity-handler.gooogle-auth-payload-missing",
       "value": "Đăng nhập Google thất bại. Vui lòng thử lại."
     },
@@ -803,6 +491,18 @@
     {
       "key": "application.identity-handler.update-profile-user-not-found",
       "value": "Không tìm thấy tài khoản của bạn."
+    },
+    {
+      "key": "application.identity-handler.change-password-user-not-found",
+      "value": "Không tìm thấy tài khoản của bạn. Vui lòng đăng nhập lại."
+    },
+    {
+      "key": "application.identity-handler.manage-user-not-found",
+      "value": "Không tìm thấy người dùng."
+    },
+    {
+      "key": "application.identity-handler.manage-user-self-change",
+      "value": "Bạn không thể tự thay đổi tài khoản của mình tại đây."
     },
     {
       "key": "application.initialization-service.collision-component-missing",
@@ -854,6 +554,18 @@
     },
     {
       "key": "application.item-definition-service.item-category-config-missing",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.invalid-cooldown",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.invalid-energy-consume",
+      "value": "Dữ liệu định nghĩa không hợp lệ."
+    },
+    {
+      "key": "application.item-definition-service.invalid-upgrade-config",
       "value": "Dữ liệu định nghĩa không hợp lệ."
     },
     {
@@ -921,6 +633,34 @@
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
+      "key": "application.item-service.upgrade-item-equipped",
+      "value": "Hãy tháo vật phẩm ra trước khi nâng cấp."
+    },
+    {
+      "key": "application.item-service.upgrade-item-not-found",
+      "value": "Không tìm thấy vật phẩm."
+    },
+    {
+      "key": "application.item-service.upgrade-item-not-upgradable",
+      "value": "Vật phẩm này không thể nâng cấp thêm."
+    },
+    {
+      "key": "application.item-service.upgrade-missing-inventory",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.upgrade-missing-transform",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.upgrade-not-enough-materials",
+      "value": "Không đủ nguyên liệu."
+    },
+    {
+      "key": "application.item-service.upgrade-not-enough-money",
+      "value": "Không đủ tiền."
+    },
+    {
       "key": "application.party-service.player-already-in-run",
       "value": "Bạn đã ở trong một lượt chơi."
     },
@@ -931,6 +671,54 @@
     {
       "key": "application.party-service.run-already-registered",
       "value": "Lượt chơi này đã được đăng ký."
+    },
+    {
+      "key": "application.party-service.session-not-found",
+      "value": "Hãy chọn nhân vật trước."
+    },
+    {
+      "key": "application.party-service.player-already-in-party",
+      "value": "Bạn đã ở trong một nhóm."
+    },
+    {
+      "key": "application.party-service.player-not-in-party",
+      "value": "Bạn không ở trong nhóm nào."
+    },
+    {
+      "key": "application.party-service.party-not-found",
+      "value": "Không có nhóm nào với mã này."
+    },
+    {
+      "key": "application.party-service.party-not-pending",
+      "value": "Nhóm này đã bắt đầu."
+    },
+    {
+      "key": "application.party-service.party-full",
+      "value": "Nhóm đã đầy."
+    },
+    {
+      "key": "application.party-service.not-party-owner",
+      "value": "Chỉ trưởng nhóm mới làm được việc này."
+    },
+    {
+      "key": "application.party-service.level-too-low",
+      "value": "Cấp độ của bạn quá thấp cho nhóm này."
+    },
+    {
+      "key": "application.party-service.run-definition-not-found",
+      "value": "Chuyến đi này không tồn tại."
+    },
+    {
+      "key": "application.party-service.run-level-not-found",
+      "value": "Chuyến đi không có tầng này."
+    },
+    {
+      "key": "application.party-service.kick-target-invalid",
+      "value": "Không thể đuổi người chơi này."
+    },
+    {
+      "key": "application.party-service.tick-failed",
+      "value": "Đã có lỗi xảy ra trong chuyến đi."
     },
     {
       "key": "application.payment-handler.credit-currency-amount-invalid",
@@ -1129,6 +917,302 @@
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
+      "key": "banned-view.announcement-header",
+      "value": "Bạn đã bị ban!"
+    },
+    {
+      "key": "characteristic-view.resistance-header",
+      "value": "Sức Kháng"
+    },
+    {
+      "key": "characteristic-view.light-resistance-tooltip",
+      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"light-element\">Ánh Sáng<sprite name=\"light-element\">."
+    },
+    {
+      "key": "characteristic-view.dark-resistance-tooltip",
+      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"dark-element\">Bóng Tối<sprite name=\"dark-element\">."
+    },
+    {
+      "key": "characteristic-view.fire-resistance-tooltip",
+      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"fire-element\">Lửa<sprite name=\"fire-element\">."
+    },
+    {
+      "key": "characteristic-view.earth-resistance-tooltip",
+      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"earth-element\">Đất<sprite name=\"earth-element\">."
+    },
+    {
+      "key": "characteristic-view.ice-resistance-tooltip",
+      "value": "Giảm sát thương từ các đòn tấn công hệ <sprite name=\"ice-element\">Băng<sprite name=\"ice-element\">."
+    },
+    {
+      "key": "characteristic-view.physical-resistance-tooltip",
+      "value": "Giảm sát thương từ các đòn tấn công <sprite name=\"physical-element\">vật lý<sprite name=\"physical-element\">."
+    },
+    {
+      "key": "characteristic-view.power-header",
+      "value": "Sức Mạnh"
+    },
+    {
+      "key": "characteristic-view.light-power-tooltip",
+      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"light-element\">Ánh Sáng<sprite name=\"light-element\">."
+    },
+    {
+      "key": "characteristic-view.dark-power-tooltip",
+      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"dark-element\">Bóng Tối<sprite name=\"dark-element\">."
+    },
+    {
+      "key": "characteristic-view.fire-power-tooltip",
+      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"fire-element\">Lửa<sprite name=\"fire-element\">."
+    },
+    {
+      "key": "characteristic-view.earth-power-tooltip",
+      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"earth-element\">Đất<sprite name=\"earth-element\">."
+    },
+    {
+      "key": "characteristic-view.ice-power-tooltip",
+      "value": "Tăng sát thương gây ra từ các đòn tấn công hệ <sprite name=\"ice-element\">Băng<sprite name=\"ice-element\">."
+    },
+    {
+      "key": "characteristic-view.physical-power-tooltip",
+      "value": "Tăng sát thương gây ra từ các đòn tấn công <sprite name=\"physical-element\">vật lý<sprite name=\"physical-element\">."
+    },
+    {
+      "key": "characteristic-view.penetration-header",
+      "value": "Xuyên Thấu"
+    },
+    {
+      "key": "characteristic-view.light-penetration-tooltip",
+      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"light-element\">Ánh Sáng<sprite name=\"light-element\"> của mục tiêu."
+    },
+    {
+      "key": "characteristic-view.dark-penetration-tooltip",
+      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"dark-element\">Bóng Tối<sprite name=\"dark-element\"> của mục tiêu."
+    },
+    {
+      "key": "characteristic-view.fire-penetration-tooltip",
+      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"fire-element\">Lửa<sprite name=\"fire-element\"> của mục tiêu."
+    },
+    {
+      "key": "characteristic-view.earth-penetration-tooltip",
+      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"earth-element\">Đất<sprite name=\"earth-element\"> của mục tiêu."
+    },
+    {
+      "key": "characteristic-view.ice-penetration-tooltip",
+      "value": "Bỏ qua một phần Kháng hệ <sprite name=\"ice-element\">Băng<sprite name=\"ice-element\"> của mục tiêu."
+    },
+    {
+      "key": "characteristic-view.physical-penetration-tooltip",
+      "value": "Bỏ qua một phần Kháng <sprite name=\"physical-element\">vật lý<sprite name=\"physical-element\"> của mục tiêu."
+    },
+    {
+      "key": "characteristic-view.utility-header",
+      "value": "Chức Năng"
+    },
+    {
+      "key": "characteristic-view.life-steal-tooltip",
+      "value": "Hồi máu dựa trên sát thương gây ra."
+    },
+    {
+      "key": "characteristic-view.critical-chance-tooltip",
+      "value": "Tăng tỷ lệ gây sát thương chí mạng."
+    },
+    {
+      "key": "characteristic-view.move-speed-tooltip",
+      "value": "Tăng tốc độ di chuyển."
+    },
+    {
+      "key": "characteristic-view.cooldown-reduction-tooltip",
+      "value": "Giảm thời gian hồi chiêu kỹ năng."
+    },
+    {
+      "key": "characteristic-view.block-chance-tooltip",
+      "value": "Tăng tỷ lệ chặn các đòn tấn công."
+    },
+    {
+      "key": "characteristic-view.lucky-tooltip",
+      "value": "Tăng tỷ lệ nhận được kết quả có lợi từ các yếu tố ngẫu nhiên."
+    },
+    {
+      "key": "chat-view.chat-header",
+      "value": "Trò chuyện"
+    },
+    {
+      "key": "crafting-view.search-placeholder",
+      "value": "Tìm kiếm công thức..."
+    },
+    {
+      "key": "create-session-view.allowed-types-label",
+      "value": "Vật phẩm được dùng:"
+    },
+    {
+      "key": "create-session-view.create-session-header",
+      "value": "Tạo Tiến Trình Mới"
+    },
+    {
+      "key": "create-session-view.class-guidance-header",
+      "value": "Hãy chọn hệ nhân vật \ncủa bạn!"
+    },
+    {
+      "key": "create-session-view.class-guidance-subtitle",
+      "value": "Nếu lạc bước vào một vùng đất thời trung cổ, nơi những loài nấm đột biến đang gieo rắc hiểm họa, bạn sẽ chọn trở thành chiến binh như thế nào? Hãy chọn hệ nhân vật phù hợp với mình! (Di chuột qua từng lựa chọn để khám phá khả năng của họ)"
+    },
+    {
+      "key": "create-session-view.default-items-label",
+      "value": "Vật phẩm ban đầu:"
+    },
+    {
+      "key": "create-session-view.item-header",
+      "value": "Hành trang khởi đầu"
+    },
+    {
+      "key": "create-session-view.name-header",
+      "value": "Tên"
+    },
+    {
+      "key": "create-session-view.name-required-toast",
+      "value": "Hãy nhập tên cho nhân vật"
+    },
+    {
+      "key": "create-session-view.name-placeholder",
+      "value": "Tên nhân vật"
+    },
+    {
+      "key": "create-session-view.confirm-btn",
+      "value": "Tạo"
+    },
+    {
+      "key": "create-session-view.create-success-toast",
+      "value": "Tạo phiên chơi thành công!"
+    },
+    {
+      "key": "currency-shop-view.currency-shop-header",
+      "value": "Nạp tiền"
+    },
+    {
+      "key": "cursor-message.not-enough-energy",
+      "value": "Không đủ năng lượng"
+    },
+    {
+      "key": "customize-view.submit-btn",
+      "value": "Áp dụng"
+    },
+    {
+      "key": "customize-view.name-placeholder",
+      "value": "Tên"
+    },
+    {
+      "key": "customize-view.name-header",
+      "value": "Tên"
+    },
+    {
+      "key": "customize-view.dob-day-placeholder",
+      "value": "Ngày"
+    },
+    {
+      "key": "customize-view.dob-month-placeholder",
+      "value": "Tháng"
+    },
+    {
+      "key": "customize-view.dob-year-placeholder",
+      "value": "Năm"
+    },
+    {
+      "key": "customize-view.dob-header",
+      "value": "Sinh nhật"
+    },
+    {
+      "key": "customize-view.old-password-placeholder",
+      "value": "Mật khẩu hiện tại"
+    },
+    {
+      "key": "customize-view.old-password-header",
+      "value": "Mật khẩu hiện tại"
+    },
+    {
+      "key": "customize-view.new-password-header",
+      "value": "Mật khẩu mới"
+    },
+    {
+      "key": "customize-view.confirm-password-header",
+      "value": "Xác nhận mật khẩu mới"
+    },
+    {
+      "key": "customize-view.profile-tab",
+      "value": "Hồ sơ"
+    },
+    {
+      "key": "customize-view.appearance-tab",
+      "value": "Ngoại hình"
+    },
+    {
+      "key": "customize-view.password-tab",
+      "value": "Mật khẩu"
+    },
+    {
+      "key": "customize-view.gender-header",
+      "value": "Giới tính"
+    },
+    {
+      "key": "customize-view.skin-color-header",
+      "value": "Màu da"
+    },
+    {
+      "key": "customize-view.hair-header",
+      "value": "Tóc"
+    },
+    {
+      "key": "customize-view.shirt-header",
+      "value": "Áo"
+    },
+    {
+      "key": "customize-view.pant-header",
+      "value": "Quần"
+    },
+    {
+      "key": "customize-view.shoe-header",
+      "value": "Giày"
+    },
+    {
+      "key": "customize-view.accessory-header",
+      "value": "Phụ kiện"
+    },
+    {
+      "key": "customize-view.layer-none",
+      "value": "Không có"
+    },
+    {
+      "key": "customize-view.new-password-placeholder",
+      "value": "Mật khẩu mới"
+    },
+    {
+      "key": "customize-view.confirm-password-placeholder",
+      "value": "Xác nhận mật khẩu mới"
+    },
+    {
+      "key": "customize-view.profile-invalid-toast",
+      "value": "Vui lòng nhập tên và ngày sinh hợp lệ."
+    },
+    {
+      "key": "customize-view.profile-success-toast",
+      "value": "Cập nhật hồ sơ thành công!"
+    },
+    {
+      "key": "customize-view.appearance-success-toast",
+      "value": "Cập nhật ngoại hình thành công!"
+    },
+    {
+      "key": "customize-view.password-required-toast",
+      "value": "Vui lòng điền đầy đủ các ô mật khẩu."
+    },
+    {
+      "key": "customize-view.password-mismatch-toast",
+      "value": "Mật khẩu mới không khớp."
+    },
+    {
+      "key": "customize-view.password-success-toast",
+      "value": "Đổi mật khẩu thành công!"
+    },
+    {
       "key": "domain.characteristic-instance.not-a-core-attribute",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
@@ -1237,22 +1321,6 @@
       "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
     },
     {
-      "key": "domain.user-transaction.invalid-bundle-id",
-      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
-    },
-    {
-      "key": "domain.user-transaction.invalid-status-transition",
-      "value": "Không thể cập nhật giao dịch này."
-    },
-    {
-      "key": "domain.user-transaction.invalid-user-id",
-      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
-    },
-    {
-      "key": "domain.user-transaction.paid-amount-mismatch",
-      "value": "Số tiền thanh toán không khớp với giá gói."
-    },
-    {
       "key": "domain.user.account-deactivated",
       "value": "Tài khoản này đã bị vô hiệu hóa."
     },
@@ -1297,6 +1365,34 @@
       "value": "Tài khoản này chưa có mật khẩu. Vui lòng đăng nhập bằng Google."
     },
     {
+      "key": "domain.user.wrong-current-password",
+      "value": "Mật khẩu hiện tại không đúng."
+    },
+    {
+      "key": "domain.user.same-password",
+      "value": "Mật khẩu mới phải khác mật khẩu hiện tại."
+    },
+    {
+      "key": "domain.user.role-invalid",
+      "value": "Vai trò không hợp lệ."
+    },
+    {
+      "key": "domain.user-transaction.invalid-bundle-id",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.user-transaction.invalid-status-transition",
+      "value": "Không thể cập nhật giao dịch này."
+    },
+    {
+      "key": "domain.user-transaction.invalid-user-id",
+      "value": "Không thể lưu yêu cầu. Vui lòng thử lại sau."
+    },
+    {
+      "key": "domain.user-transaction.paid-amount-mismatch",
+      "value": "Số tiền thanh toán không khớp với giá gói."
+    },
+    {
       "key": "domain.world.entity-instance-not-found-on-moved",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
@@ -1311,6 +1407,10 @@
     {
       "key": "domain.world.room-spatial-not-found-on-entity-moved",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "gallery-view.gallery-header",
+      "value": "Bộ sưu tập nấm"
     },
     {
       "key": "infrastructure.ai-cache.duplicate-ai-component",
@@ -1555,6 +1655,414 @@
     {
       "key": "infrastructure.world-loop-service.unhandle-exception",
       "value": "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại sau."
+    },
+    {
+      "key": "introduction-view.next-btn",
+      "value": "Tiếp tục"
+    },
+    {
+      "key": "introduction-view.description-txt",
+      "value": "Tựa game phát triển dành cho khóa luận tốt nghiệp tại trường Đại học FPT cơ sở Hồ Chí Minh"
+    },
+    {
+      "key": "introduction-view.copyright-header-txt",
+      "value": "Bản quyền 2026 Blue Cat Studio. Bảo lưu mọi quyền."
+    },
+    {
+      "key": "introduction-view.copyright-description-txt",
+      "value": "Phát triển bởi Nhóm GFA26SE50."
+    },
+    {
+      "key": "introduction-view.disclaimer-txt",
+      "value": "Nấm trong game được lấy cảm hứng và biến tấu từ nấm ngoài đời thực, thông tin có thể không hoàn toàn chính xác."
+    },
+    {
+      "key": "item-type.Material",
+      "value": "Nguyên liệu"
+    },
+    {
+      "key": "item-type.Consumable",
+      "value": "Thực phẩm"
+    },
+    {
+      "key": "item-type.Placeable",
+      "value": "Đồ trang trí"
+    },
+    {
+      "key": "item-type.RangedWeapon",
+      "value": "Vũ khí tầm xa"
+    },
+    {
+      "key": "item-type.MeleeWeapon",
+      "value": "Vũ khí cận chiến"
+    },
+    {
+      "key": "item-type.ThrowableWeapon",
+      "value": "Vũ khí ném"
+    },
+    {
+      "key": "item-type.HeavyWeapon",
+      "value": "Vũ khí hạng nặng"
+    },
+    {
+      "key": "item-type.MagicWeapon",
+      "value": "Trượng phép thuật"
+    },
+    {
+      "key": "item-type.Equippable",
+      "value": "Giáp trang bị"
+    },
+    {
+      "key": "list-session-view.list-session-header",
+      "value": "Tiến trình chơi"
+    },
+    {
+      "key": "list-session-view.create-session-btn",
+      "value": "Tạo mới"
+    },
+    {
+      "key": "main-menu-view.sessions-btn",
+      "value": "Phiên Của Tôi"
+    },
+    {
+      "key": "main-menu-view.sign-in-btn",
+      "value": "Đăng Nhập"
+    },
+    {
+      "key": "main-menu-view.sign-up-btn",
+      "value": "Đăng Ký"
+    },
+    {
+      "key": "main-menu-view.setting-btn",
+      "value": "Cài Đặt"
+    },
+    {
+      "key": "main-menu-view.quit-btn",
+      "value": "Thoát"
+    },
+    {
+      "key": "main-menu-view.instagram-tooltip",
+      "value": "Theo dõi chúng tôi trên Instagram!"
+    },
+    {
+      "key": "main-menu-view.facebook-tooltip",
+      "value": "Theo dõi chúng tôi trên Facebook!"
+    },
+    {
+      "key": "main-menu-view.tiktok-tooltip",
+      "value": "Theo dõi chúng tôi trên Tiktok!"
+    },
+    {
+      "key": "main-menu-view.discord-tooltip",
+      "value": "Tham gia Discord của chúng tôi!"
+    },
+    {
+      "key": "main-menu-view.youtube-tooltip",
+      "value": "Đăng ký Youtube của chúng tôi!"
+    },
+    {
+      "key": "notification-view.notification-header",
+      "value": "Thông báo"
+    },
+    {
+      "key": "party.removed.left",
+      "value": "Bạn đã rời nhóm."
+    },
+    {
+      "key": "party.removed.kicked",
+      "value": "Bạn đã bị đuổi khỏi nhóm."
+    },
+    {
+      "key": "party.removed.wiped",
+      "value": "Cả nhóm đã gục ngã."
+    },
+    {
+      "key": "party.removed.cleared",
+      "value": "Hoàn thành chuyến đi!"
+    },
+    {
+      "key": "party.removed.disbanded",
+      "value": "Nhóm đã giải tán."
+    },
+    {
+      "key": "player.level-up",
+      "value": "Lên cấp! Bạn đạt cấp {0}."
+    },
+    {
+      "key": "quest-item.reward-header",
+      "value": "Phần thưởng"
+    },
+    {
+      "key": "quest-progress-item.reward-header",
+      "value": "Phần thưởng"
+    },
+    {
+      "key": "quest-view.identification-btn",
+      "value": "Thử thách nhận diện"
+    },
+    {
+      "key": "quest-view.shooting-btn",
+      "value": "Thử thách tiêu diệt"
+    },
+    {
+      "key": "quest-view.category-btn",
+      "value": "Thử thách sắp xếp"
+    },
+    {
+      "key": "quest-view.quest-header",
+      "value": "Nhiệm vụ"
+    },
+    {
+      "key": "report-view.report-header",
+      "value": "Tố cáo"
+    },
+    {
+      "key": "report-view.description-placeholder",
+      "value": "Điền mô tả chi tiết. . ."
+    },
+    {
+      "key": "report-view.send-btn",
+      "value": "Gửi"
+    },
+    {
+      "key": "run-hud.level",
+      "value": "Tầng {0}/{1}"
+    },
+    {
+      "key": "run-hud.bosses",
+      "value": "Trùm còn lại: {0}"
+    },
+    {
+      "key": "run-hud.exit-open",
+      "value": "Lối ra đã mở"
+    },
+    {
+      "key": "run-hud.exit-countdown",
+      "value": "Rời đi sau {0:0.0}s"
+    },
+    {
+      "key": "run-hud.downed",
+      "value": "Bạn đã gục. Chờ đồng đội hồi sinh."
+    },
+    {
+      "key": "run-hud.revive",
+      "value": "Đang hồi sinh: {0:0.0}s"
+    },
+    {
+      "key": "session-entry.class-label",
+      "value": "Hệ:"
+    },
+    {
+      "key": "session-entry.created",
+      "value": "Ngày tạo:"
+    },
+    {
+      "key": "session-entry.saved",
+      "value": "Lưu lần cuối:"
+    },
+    {
+      "key": "session-entry.new-badge",
+      "value": "MỚI"
+    },
+    {
+      "key": "setting-view.locale-header",
+      "value": "Thay đổi ngôn ngữ"
+    },
+    {
+      "key": "setting-view.sound-header",
+      "value": "Điều chỉnh âm lượng"
+    },
+    {
+      "key": "setting-view.music-sound-tooltip",
+      "value": "Âm nhạc"
+    },
+    {
+      "key": "setting-view.ambient-sound-tooltip",
+      "value": "Môi trường"
+    },
+    {
+      "key": "setting-view.ui-sound-tooltip",
+      "value": "Giao diện"
+    },
+    {
+      "key": "setting-view.music-play-tooltip",
+      "value": "Bật/Mở nhạc"
+    },
+    {
+      "key": "setting-view.screen-header",
+      "value": "Điều chỉnh màn hình"
+    },
+    {
+      "key": "setting-view.screen-size-tooltip",
+      "value": "Kích cỡ"
+    },
+    {
+      "key": "setting-view.screen-size-opt-small",
+      "value": "Nhỏ"
+    },
+    {
+      "key": "setting-view.screen-size-opt-medium",
+      "value": "Trung bình"
+    },
+    {
+      "key": "setting-view.screen-size-opt-full",
+      "value": "Toàn màn hình"
+    },
+    {
+      "key": "setting-view.screen-effect-tooltip",
+      "value": "Hiệu ứng"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-leaf",
+      "value": "Lá cây"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-flower",
+      "value": "Hoa"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-mushroom",
+      "value": "Nấm"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-none",
+      "value": "Không"
+    },
+    {
+      "key": "setting-view.back-to-menu-header",
+      "value": "Quay lại Menu"
+    },
+    {
+      "key": "setting-view.back-to-menu-btn",
+      "value": "Về Menu"
+    },
+    {
+      "key": "sign-in-view.sign-in-header",
+      "value": "Đăng Nhập"
+    },
+    {
+      "key": "sign-in-view.email-header",
+      "value": "Email"
+    },
+    {
+      "key": "sign-in-view.email-placeholder",
+      "value": "Nhập email"
+    },
+    {
+      "key": "sign-in-view.password-header",
+      "value": "Mật khẩu"
+    },
+    {
+      "key": "sign-in-view.password-placeholder",
+      "value": "Nhập mật khẩu"
+    },
+    {
+      "key": "sign-in-view.sign-in-btn",
+      "value": "Đăng nhập"
+    },
+    {
+      "key": "sign-in-view.google-auth-tooltip",
+      "value": "Đăng nhập với Google"
+    },
+    {
+      "key": "sign-up-view.sign-up-header",
+      "value": "Đăng Ký"
+    },
+    {
+      "key": "sign-up-view.email-header",
+      "value": "Email"
+    },
+    {
+      "key": "sign-up-view.email-placeholder",
+      "value": "Nhập email"
+    },
+    {
+      "key": "sign-up-view.password-header",
+      "value": "Mật khẩu"
+    },
+    {
+      "key": "sign-up-view.password-placeholder",
+      "value": "Nhập mật khẩu"
+    },
+    {
+      "key": "sign-up-view.name-header",
+      "value": "Tên"
+    },
+    {
+      "key": "sign-up-view.name-placeholder",
+      "value": "Nhập tên"
+    },
+    {
+      "key": "sign-up-view.sign-up-btn",
+      "value": "Đăng Ký"
+    },
+    {
+      "key": "song.song-label",
+      "value": "Phát nhạc:"
+    },
+    {
+      "key": "song.song-1",
+      "value": "Hè <sprite name=\"summer-season\">"
+    },
+    {
+      "key": "song.song-2",
+      "value": "Xuân <sprite name=\"spring-season\">"
+    },
+    {
+      "key": "song.song-3",
+      "value": "Đông <sprite name=\"winter-season\">"
+    },
+    {
+      "key": "song.song-4",
+      "value": "Thu <sprite name=\"autumn-season\">"
+    },
+    {
+      "key": "travel-board-view.travel-board-header",
+      "value": "Bản đồ"
+    },
+    {
+      "key": "travel-board-view.create-party-btn",
+      "value": "Tạo nhóm"
+    },
+    {
+      "key": "travel-board-view.join-party-btn",
+      "value": "Tham gia"
+    },
+    {
+      "key": "travel-board-view.leave-party-btn",
+      "value": "Rời nhóm"
+    },
+    {
+      "key": "travel-board-view.start-run-btn",
+      "value": "Bắt đầu"
+    },
+    {
+      "key": "travel-board-view.kick-btn",
+      "value": "Đuổi"
+    },
+    {
+      "key": "travel-board-view.code-placeholder",
+      "value": "Mã 6 chữ số"
+    },
+    {
+      "key": "travel-board-view.party-summary",
+      "value": "{0} · tầng {1}/{2} · {3}/{4} người"
+    },
+    {
+      "key": "travel-board-view.member-line",
+      "value": "Cấp {0}{1}{2}"
+    },
+    {
+      "key": "travel-board-view.member-owner",
+      "value": " (trưởng nhóm)"
+    },
+    {
+      "key": "travel-board-view.member-offline",
+      "value": " · ngoại tuyến"
+    },
+    {
+      "key": "version-label.label",
+      "value": "Phiên bản"
     }
   ]
 }

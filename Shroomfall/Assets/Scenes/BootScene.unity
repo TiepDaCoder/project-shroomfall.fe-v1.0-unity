@@ -895,6 +895,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
   collisionLayer: {fileID: 0}
   collisionMetaTile: {fileID: 0}
+  exitLayer: {fileID: 0}
+  exitMetaTile: {fileID: 0}
   spawnContainer: {fileID: 0}
   catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
 --- !u!4 &1141282034
@@ -1361,6 +1363,7 @@ MonoBehaviour:
   cursorCatalog: {fileID: 11400000, guid: 282043d2d72c67a418897d8eaf6ef897, type: 2}
   entityCatalog: {fileID: 11400000, guid: 42fb7dadfea18c04d8a501a473a21e6b, type: 2}
   itemCatalog: {fileID: 11400000, guid: 937b59bd9c3268e4fad0c940466c5be4, type: 2}
+  appearanceLayerCatalog: {fileID: 11400000, guid: 28909b899da24d4f978d80b78ac5ec68, type: 2}
   localPrefab: {fileID: 151331620836275759, guid: 9c2b1d6e98e735c4fae6b1d143f66092, type: 3}
   entityPrefab: {fileID: 559715377679675204, guid: 5148ae5335d17c94ca90e667e406dc71, type: 3}
   musicPlayer: {fileID: 1940505112}

@@ -1,5 +1,8 @@
 ﻿using Assets.Source.Core;
+using Assets.Source.Enum;
+using Assets.Source.UI.Model;
 using Assets.Source.Utility;
+using Contract.DTO.Feature.Game.Command;
 using Contract.DTO.Feature.Connection.Command;
 using Contract.DTO.Feature.Connection.Response;
 using System.Threading.Tasks;
@@ -11,6 +14,7 @@ namespace Assets.Source.Service
         #region Attributes
         private GameService gameService;
         private AuthService authService;
+        private PartyService partyService;
         #endregion
 
         #region Properties
@@ -24,6 +28,7 @@ namespace Assets.Source.Service
         {
             gameService = ServiceProvider.Get<GameService>();
             authService = ServiceProvider.Get<AuthService>();
+            partyService = ServiceProvider.Get<PartyService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -80,14 +85,41 @@ namespace Assets.Source.Service
                 $"{Configuration.CONNECTION_CONTROLLER}session/load", dto);
 
             gameService.ConstructWorld(data);
+
+            // Rejoining a run (or a pending party) after a reconnect: pick the party state back up
+            AsyncHelper.Run(() => partyService.RefreshMyParty());
+        }
+
+        // After an automatic reconnect: rebuild the current room, every broadcast during the drop was missed
+        public async Task ResyncSession()
+        {
+            var data = await HttpCaller.PostAsync<object, SaveGameDTO>(
+                $"{Configuration.CONNECTION_CONTROLLER}session/resync", new { });
+
+            gameService.ConstructWorld(data);
+            AsyncHelper.Run(() => partyService.RefreshMyParty());
         }
 
         public async Task CreateSession(
-            string roomDefinitionId)
+            string roomDefinitionId,
+            string playerName,
+            CharacterAppearanceModel appearance)
         {
+            string Layer(AppearanceLayer layer) => appearance.LayerIDs[(int)layer] ?? string.Empty;
+
             var dto = new CreateSessionDTO
             {
-                RoomDefinitionID = roomDefinitionId
+                RoomDefinitionID = roomDefinitionId,
+                PlayerName = playerName?.Trim() ?? string.Empty,
+                Appearance = new UpdatePlayerAppearanceDTO
+                {
+                    SkinColor = ColorHelper.ToHSV(appearance.SkinColor),
+                    HairID = Layer(AppearanceLayer.Hair),
+                    ShirtID = Layer(AppearanceLayer.Shirt),
+                    PantID = Layer(AppearanceLayer.Pant),
+                    ShoeID = Layer(AppearanceLayer.Shoe),
+                    AccessoryID = Layer(AppearanceLayer.Accessory),
+                }
             };
 
             await HttpCaller.PostAsync<object, CreateSessionDTO>(

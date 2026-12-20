@@ -3,6 +3,7 @@ using Assets.Source.Enum;
 using Assets.Source.Service;
 using Assets.Source.Utility;
 using UnityEngine;
+using UnityEngine.Serialization;
 using UnityEngine.UI;
 
 namespace Assets.Source.UI.Feature
@@ -14,7 +15,8 @@ namespace Assets.Source.UI.Feature
         [SerializeField] private GameObject canvas;
 
         [Header("Buttons")]
-        [SerializeField] private Button tutorialButton;
+        [FormerlySerializedAs("tutorialButton")]
+        [SerializeField] private Button sessionsButton;
         [SerializeField] private Button signInButton;
         [SerializeField] private Button signUpButton;
         [SerializeField] private Button settingButton;
@@ -27,6 +29,8 @@ namespace Assets.Source.UI.Feature
 
         private UIService uiService;
         private GameService gameService;
+        private AuthService authService;
+        private NetworkService networkService;
         #endregion
 
         #region Properties
@@ -37,13 +41,15 @@ namespace Assets.Source.UI.Feature
         {
             uiService = ServiceProvider.Get<UIService>();
             gameService = ServiceProvider.Get<GameService>();
+            authService = ServiceProvider.Get<AuthService>();
+            networkService = ServiceProvider.Get<NetworkService>();
 
             // UI Service
             uiService.OnUIStateChanged += OnUIStateChanged;
             uiService.OnGlobalInteractableChanged += SetInteractable;
 
             // Buttons
-            tutorialButton.onClick.AddListener(OnTutorialClicked);
+            sessionsButton.onClick.AddListener(OnSessionsClicked);
             signInButton.onClick.AddListener(OnSignInClicked);
             signUpButton.onClick.AddListener(OnSignUpClicked);
             settingButton.onClick.AddListener(OnSettingClicked);
@@ -53,6 +59,9 @@ namespace Assets.Source.UI.Feature
             tiktokButton.onClick.AddListener(OnTiktokClicked);
             discordButton.onClick.AddListener(OnDiscordClicked);
             youtubeButton.onClick.AddListener(OnYoutubeClicked);
+
+            // The intro sets MainMenu before this scene finishes loading, so that first state change is missed
+            RefreshSessionsButton();
         }
 
         private void OnDestroy()
@@ -62,7 +71,7 @@ namespace Assets.Source.UI.Feature
             uiService.OnGlobalInteractableChanged -= SetInteractable;
 
             // Buttons
-            tutorialButton.onClick.RemoveListener(OnTutorialClicked);
+            sessionsButton.onClick.RemoveListener(OnSessionsClicked);
             signInButton.onClick.RemoveListener(OnSignInClicked);
             signUpButton.onClick.RemoveListener(OnSignUpClicked);
             settingButton.onClick.RemoveListener(OnSettingClicked);
@@ -78,12 +87,19 @@ namespace Assets.Source.UI.Feature
             UIService service)
         {
             canvas.SetActive(service.ShowMainMenu);
+            RefreshSessionsButton();
+        }
+
+        // Only signed-in players have sessions to open
+        private void RefreshSessionsButton()
+        {
+            sessionsButton.gameObject.SetActive(!string.IsNullOrEmpty(authService.Token?.AccessToken));
         }
 
         private void SetInteractable(
             bool interactable)
         {
-            tutorialButton.interactable = interactable;
+            sessionsButton.interactable = interactable;
             signInButton.interactable = interactable;
             signUpButton.interactable = interactable;
             settingButton.interactable = interactable;
@@ -95,9 +111,13 @@ namespace Assets.Source.UI.Feature
             youtubeButton.interactable = interactable;
         }
 
-        private void OnTutorialClicked()
+        private void OnSessionsClicked()
         {
-            gameService.StartTutorial();
+            // Still connected when coming back from the session list; Start would open a second connection
+            if (networkService.IsConnected)
+                uiService.SetState(UIState.ListSession);
+            else
+                gameService.Start();
         }
 
         private void OnSignInClicked()

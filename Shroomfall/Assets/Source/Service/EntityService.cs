@@ -24,22 +24,26 @@ namespace Assets.Source.Service
 
         private EntityCatalogSO entityCatalog;
         private ItemCatalogSO itemCatalog;
+        private AppearanceLayerCatalogSO appearanceLayerCatalog;
         private LocalView localPrefab;
         private EntityView entityPrefab;
         #endregion
 
         #region Properties
         public bool IsInitialized { get; private set; } = false;
+        public AppearanceLayerCatalogSO AppearanceLayerCatalog => appearanceLayerCatalog;
         #endregion
 
         public EntityService(
             EntityCatalogSO entityCatalog,
             ItemCatalogSO itemCatalog,
+            AppearanceLayerCatalogSO appearanceLayerCatalog,
             LocalView localPrefab,
             EntityView entityPrefab)
         {
             this.entityCatalog = entityCatalog;
             this.itemCatalog = itemCatalog;
+            this.appearanceLayerCatalog = appearanceLayerCatalog;
             this.localPrefab = localPrefab;
             this.entityPrefab = entityPrefab;
         }
@@ -49,7 +53,7 @@ namespace Assets.Source.Service
         {
             var playerService = ServiceProvider.Get<PlayerService>();
 
-            entityFactory = new EntityFactory(playerService, entityCatalog, localPrefab, entityPrefab);
+            entityFactory = new EntityFactory(playerService, entityCatalog, appearanceLayerCatalog, localPrefab, entityPrefab);
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -128,6 +132,11 @@ namespace Assets.Source.Service
             {
                 appearance.SkinID = dto.Appearance.SkinID;
                 appearance.SkinColor = dto.Appearance.SkinColor;
+                appearance.HairID = dto.Appearance.HairID;
+                appearance.ShirtID = dto.Appearance.ShirtID;
+                appearance.PantID = dto.Appearance.PantID;
+                appearance.ShoeID = dto.Appearance.ShoeID;
+                appearance.AccessoryID = dto.Appearance.AccessoryID;
                 return;
             }
 
@@ -163,6 +172,15 @@ namespace Assets.Source.Service
                 return;
 
             view.ApplyAppearance(entity, ColorHelper.ToColor(dto.Appearance.SkinColor), null);
+            view.ApplyLayers(ResolveLayers(dto.Appearance));
+        }
+
+        public AnimatorOverrideController[] ResolveLayers(
+            AppearanceInstanceDTO appearance)
+        {
+            return appearanceLayerCatalog != null
+                ? appearanceLayerCatalog.Resolve(AppearanceLayerCatalogSO.GetLayerIds(appearance))
+                : new AnimatorOverrideController[AppearanceLayerCatalogSO.LayerCount];
         }
 
         private void UpdateEntityOwnership(

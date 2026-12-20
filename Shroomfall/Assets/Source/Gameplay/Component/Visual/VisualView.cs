@@ -1,4 +1,5 @@
 ﻿using Assets.Source.Data;
+using Assets.Source.Enum;
 using Assets.Source.Utility;
 using Contract.Enum.EntityDomain;
 using System.Collections;
@@ -33,6 +34,9 @@ namespace Assets.Source.Gameplay.Component.Visual
         private MaterialPropertyBlock skinBlock;
         private MaterialPropertyBlock itemBlock;
 
+        private SpriteRenderer[] layerRenderers;
+        private Animator[] layerAnimators;
+
         private EntityAction currentAction = EntityAction.IDLE;
         private EntityDirection currentDirection = EntityDirection.DOWN;
         #endregion
@@ -49,20 +53,120 @@ namespace Assets.Source.Gameplay.Component.Visual
 
         private void Update()
         {
+
         }
+
+        private void LateUpdate()
+        {
+            if (layerAnimators == null || skinAnimator == null || skinAnimator.runtimeAnimatorController == null)
+                return;
+
+            var skin = skinAnimator.GetCurrentAnimatorStateInfo(0);
+            float action = skinAnimator.GetFloat("Action");
+            float moveX = skinAnimator.GetFloat("MoveX");
+            float moveY = skinAnimator.GetFloat("MoveY");
+
+            foreach (var animator in layerAnimators)
+            {
+                if (animator.runtimeAnimatorController == null)
+                    continue;
+
+                var layer = animator.GetCurrentAnimatorStateInfo(0);
+                bool inSync = layer.fullPathHash == skin.fullPathHash
+                    && Mathf.Abs(layer.normalizedTime - skin.normalizedTime) < 0.01f
+                    && animator.GetFloat("Action") == action
+                    && animator.GetFloat("MoveX") == moveX
+                    && animator.GetFloat("MoveY") == moveY;
+                if (inSync)
+                    continue;
+
+                animator.SetFloat("Action", action);
+                animator.SetFloat("MoveX", moveX);
+                animator.SetFloat("MoveY", moveY);
+                animator.Play(skin.fullPathHash, 0, skin.normalizedTime);
+                animator.Update(0f);
+            }
+        }
+
         public void ApplyAppearance(
             EntityAsset entity,
             Color skinColor,
             string name)
         {
-            if (entity != null && skinAnimator != null)
+            if (entity != null && skinAnimator != null && skinAnimator.runtimeAnimatorController != entity.animatorOverride)
+            {
+                // A new controller starts from default parameters: restore the current pose
                 skinAnimator.runtimeAnimatorController = entity.animatorOverride;
+                SetAnimatorAction(skinAnimator, currentAction);
+                SetAnimatorDirection(skinAnimator, DirectionHelper.DirectionToVector(currentDirection));
+            }
 
             if (skinRenderer != null)
                 skinRenderer.color = skinColor;
 
             if (name != null)
                 SetName(name);
+        }
+
+        public void ApplyLayers(
+            AnimatorOverrideController[] controllers)
+        {
+            bool anyLayer = controllers != null && System.Array.Exists(controllers, c => c != null);
+            if (layerAnimators == null && !anyLayer)
+                return;
+
+            EnsureLayers();
+
+            for (int i = 0; i < layerAnimators.Length; i++)
+            {
+                var controller = controllers != null && i < controllers.Length ? controllers[i] : null;
+                var animator = layerAnimators[i];
+
+                animator.runtimeAnimatorController = controller;
+                layerRenderers[i].enabled = controller != null;
+                if (controller == null)
+                    continue;
+
+                // A new controller starts from its defaults, so copy the skin's state to stay frame-aligned
+                SetAnimatorAction(animator, currentAction);
+                SetAnimatorDirection(animator, DirectionHelper.DirectionToVector(currentDirection));
+                if (skinAnimator != null && skinAnimator.runtimeAnimatorController != null)
+                {
+                    var state = skinAnimator.GetCurrentAnimatorStateInfo(0);
+                    if (animator.HasState(0, state.fullPathHash))
+                        animator.Play(state.fullPathHash, 0, state.normalizedTime);
+                }
+            }
+        }
+
+        private void EnsureLayers()
+        {
+            if (layerAnimators != null)
+                return;
+
+            int count = AppearanceLayerCatalogSO.LayerCount;
+            layerRenderers = new SpriteRenderer[count];
+            layerAnimators = new Animator[count];
+
+            for (int i = 0; i < count; i++)
+            {
+                var layerObject = new GameObject($"Layer-{(AppearanceLayer)i}");
+                layerObject.transform.SetParent(skinRenderer.transform, false);
+
+                var renderer = layerObject.AddComponent<SpriteRenderer>();
+                renderer.sharedMaterial = skinRenderer.sharedMaterial;
+                renderer.sortingLayerID = skinRenderer.sortingLayerID;
+                renderer.sortingOrder = skinRenderer.sortingOrder + 1 + i;
+                renderer.flipX = skinRenderer.flipX;
+                renderer.enabled = false;
+
+                layerRenderers[i] = renderer;
+                layerAnimators[i] = layerObject.AddComponent<Animator>();
+            }
+
+            // The held item stays above every layer
+            if (itemRenderer != null && itemRenderer.sortingOrder <= skinRenderer.sortingOrder + count)
+                itemRenderer.sortingOrder = skinRenderer.sortingOrder + count + 1;
         }
 
         public bool Contains(
@@ -104,6 +208,9 @@ namespace Assets.Source.Gameplay.Component.Visual
 
             SetAnimatorAction(skinAnimator, action);
             SetAnimatorAction(itemAnimator, action);
+            if (layerAnimators != null)
+                foreach (var animator in layerAnimators)
+                    SetAnimatorAction(animator, action);
         }
 
         public void SetDirection(
@@ -116,13 +223,16 @@ namespace Assets.Source.Gameplay.Component.Visual
             Vector2 value = DirectionHelper.DirectionToVector(direction);
             SetAnimatorDirection(skinAnimator, value);
             SetAnimatorDirection(itemAnimator, value);
+            if (layerAnimators != null)
+                foreach (var animator in layerAnimators)
+                    SetAnimatorDirection(animator, value);
         }
 
         private void SetAnimatorAction(
             Animator animator,
             EntityAction action)
         {
-            if (animator == null)
+            if (animator == null || animator.runtimeAnimatorController == null)
                 return;
 
             int actionInt = (int)action;
@@ -134,7 +244,7 @@ namespace Assets.Source.Gameplay.Component.Visual
             Animator animator,
             Vector2 direction)
         {
-            if (animator == null)
+            if (animator == null || animator.runtimeAnimatorController == null)
                 return;
 
             animator.SetFloat("MoveX", direction.x);
@@ -149,23 +259,39 @@ namespace Assets.Source.Gameplay.Component.Visual
             // 1. STAGE WHITE (Full Intensity)
             SetFlash(skinRenderer, skinBlock, 1f, Color.white);
             SetFlash(itemRenderer, itemBlock, 1f, Color.white);
+            SetLayerFlash(1f, Color.white);
             yield return new WaitForSeconds(whiteStageDuration);
 
             // 2. STAGE RED
             SetFlash(skinRenderer, skinBlock, 1f, Color.red);
             SetFlash(itemRenderer, itemBlock, 1f, Color.red);
+            SetLayerFlash(1f, Color.red);
             yield return new WaitForSeconds(redStageDuration);
 
             // 3. STAGE BLACK
             SetFlash(skinRenderer, skinBlock, 1f, Color.black);
             SetFlash(itemRenderer, itemBlock, 1f, Color.black);
+            SetLayerFlash(1f, Color.black);
             yield return new WaitForSeconds(blackStageDuration);
 
             // 4. RETURN TO NORMAL (Clear Flash Effect)
             SetFlash(skinRenderer, skinBlock, 0f, Color.clear);
             SetFlash(itemRenderer, itemBlock, 0f, Color.clear);
+            SetLayerFlash(0f, Color.clear);
 
             damageRoutine = null;
+        }
+
+        private void SetLayerFlash(
+            float amount,
+            Color flashColor)
+        {
+            if (layerRenderers == null)
+                return;
+
+            // SetPropertyBlock copies the values, so one block serves every layer
+            foreach (var renderer in layerRenderers)
+                SetFlash(renderer, itemBlock, amount, flashColor);
         }
 
         private void SetFlash(

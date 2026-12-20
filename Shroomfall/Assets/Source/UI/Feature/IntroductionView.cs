@@ -25,22 +25,7 @@ namespace Assets.Source.UI.Feature
         [Header("Frame 1 - Introduction")]
         [SerializeField] private GameObject introductionFrame;
         [SerializeField] private Button introductionNextButton;
-
-        [Header("Frame 2 - Story")]
-        [SerializeField] private GameObject[] firstStoryImages;
-
-        [Header("Frame 3 - Story")]
-        [SerializeField] private GameObject[] secondStoryImages;
-
-        [Header("Navigation")]
-        [SerializeField] private Button continueButton;
-        [SerializeField] private Button previousButton;
-        [SerializeField] private Button skipButton;
-
-        [Header("Audio")]
-        [SerializeField] private AudioClip introductionAppearSound;
-        [SerializeField] private AudioClip storyAppearSound;
-        [SerializeField] private AudioClip frameChangeSound;
+        [SerializeField] private AudioClip avatarSound;
 
         [Header("Fade Out")]
         [SerializeField] private CanvasGroup fadeCanvasGroup;
@@ -51,8 +36,6 @@ namespace Assets.Source.UI.Feature
         private UIService uiService;
         private AudioService audioService;
 
-        private int currentStoryIndex;
-        private int currentFrame;
         private Coroutine logoRoutine;
         private Material wipeMaterial;
         private Vector3 logoStartScale;
@@ -75,10 +58,7 @@ namespace Assets.Source.UI.Feature
             uiService.OnGlobalInteractableChanged += SetInteractable;
 
             // Buttons
-            introductionNextButton.onClick.AddListener(OnIntroductionNextClicked);
-            continueButton.onClick.AddListener(OnContinueClicked);
-            previousButton.onClick.AddListener(OnPreviousClicked);
-            skipButton.onClick.AddListener(OnSkipClicked);
+            introductionNextButton.onClick.AddListener(FinishIntroduction);
 
             Initialize();
         }
@@ -93,17 +73,11 @@ namespace Assets.Source.UI.Feature
             uiService.OnGlobalInteractableChanged -= SetInteractable;
 
             // Buttons
-            introductionNextButton.onClick.RemoveListener(OnIntroductionNextClicked);
-            continueButton.onClick.RemoveListener(OnContinueClicked);
-            previousButton.onClick.RemoveListener(OnPreviousClicked);
-            skipButton.onClick.RemoveListener(OnSkipClicked);
+            introductionNextButton.onClick.RemoveListener(FinishIntroduction);
         }
 
         private void Initialize()
         {
-            currentFrame = 0;
-            currentStoryIndex = 0;
-
             HideAllFrames();
 
             if (logoRoutine != null)
@@ -111,13 +85,9 @@ namespace Assets.Source.UI.Feature
             logoRoutine = StartCoroutine(PlayLogoThenIntroduction());
         }
 
-        // The logo animation plays once to its end, then the introduction frame (and its sound) appears
         private IEnumerator PlayLogoThenIntroduction()
         {
             introductionNextButton.gameObject.SetActive(false);
-            continueButton.gameObject.SetActive(false);
-            previousButton.gameObject.SetActive(false);
-            skipButton.gameObject.SetActive(false);
 
             if (logoFrame != null && logoAnimator != null)
             {
@@ -137,7 +107,7 @@ namespace Assets.Source.UI.Feature
 
             logoRoutine = null;
             ShowIntroductionFrame();
-            UpdateButtons();
+            introductionNextButton.gameObject.SetActive(true);
         }
 
         private IEnumerator ShrinkLogoOut()
@@ -173,66 +143,6 @@ namespace Assets.Source.UI.Feature
             bool interactable)
         {
             introductionNextButton.interactable = interactable;
-            continueButton.interactable = interactable;
-            previousButton.interactable = interactable;
-            skipButton.interactable = interactable;
-        }
-
-        private void OnIntroductionNextClicked()
-        {
-            currentFrame = 1;
-            currentStoryIndex = 0;
-            HideAllFrames();
-            audioService.PlayUI(frameChangeSound);
-            ShowNextStoryImage(firstStoryImages);
-            UpdateButtons();
-        }
-
-        private void OnContinueClicked()
-        {
-            if (currentFrame == 1)
-            {
-                if (currentStoryIndex < firstStoryImages.Length)
-                {
-                    ShowNextStoryImage(firstStoryImages);
-                    return;
-                }
-
-                currentFrame = 2;
-                currentStoryIndex = 0;
-                HideAllFrames();
-                audioService.PlayUI(frameChangeSound);
-                ShowNextStoryImage(secondStoryImages);
-                UpdateButtons();
-                return;
-            }
-
-            if (currentFrame == 2)
-            {
-                if (currentStoryIndex < secondStoryImages.Length)
-                {
-                    ShowNextStoryImage(secondStoryImages);
-                    return;
-                }
-
-                FinishIntroduction();
-            }
-        }
-
-        private void OnPreviousClicked()
-        {
-            // Previous always goes back to the very beginning.
-            currentFrame = 0;
-            currentStoryIndex = 0;
-            HideAllFrames();
-            ShowIntroductionFrame();
-            audioService.PlayUI(frameChangeSound);
-            UpdateButtons();
-        }
-
-        private void OnSkipClicked()
-        {
-            FinishIntroduction();
         }
 
         private void ShowIntroductionFrame()
@@ -240,44 +150,13 @@ namespace Assets.Source.UI.Feature
             if (introductionFrame != null)
             {
                 introductionFrame.SetActive(true);
-                audioService.PlayUI(introductionAppearSound);
+                audioService.PlayUI(avatarSound);
             }
-        }
-
-        private void ShowNextStoryImage(
-            GameObject[] storyImages)
-        {
-            if (currentStoryIndex >= storyImages.Length)
-                return;
-
-            GameObject storyImage = storyImages[currentStoryIndex];
-            if (storyImage != null)
-            {
-                storyImage.SetActive(true);
-                audioService.PlayUI(storyAppearSound);
-            }
-
-            currentStoryIndex++;
-
-            UpdateButtons();
         }
 
         private void FinishIntroduction()
         {
             StartCoroutine(FadeOutAndFinish());
-        }
-
-        private void UpdateButtons()
-        {
-            bool isIntroduction = currentFrame == 0;
-
-            // Introduction frame has its own Next button.
-            introductionNextButton.gameObject.SetActive(isIntroduction);
-
-            // Hide story navigation buttons during the introduction.
-            continueButton.gameObject.SetActive(!isIntroduction);
-            previousButton.gameObject.SetActive(!isIntroduction);
-            skipButton.gameObject.SetActive(!isIntroduction);
         }
 
         private void HideAllFrames()
@@ -287,14 +166,6 @@ namespace Assets.Source.UI.Feature
 
             if (introductionFrame != null)
                 introductionFrame.SetActive(false);
-
-            foreach (GameObject storyImage in firstStoryImages)
-                if (storyImage != null)
-                    storyImage.SetActive(false);
-
-            foreach (GameObject storyImage in secondStoryImages)
-                if (storyImage != null)
-                    storyImage.SetActive(false);
         }
 
         private IEnumerator FadeOutAndFinish()

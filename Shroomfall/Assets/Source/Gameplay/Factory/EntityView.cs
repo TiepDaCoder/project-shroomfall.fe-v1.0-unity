@@ -80,6 +80,12 @@ namespace Assets.Source.Gameplay.Factory
             visualView.ApplyAppearance(entity, color, name);
         }
 
+        public void ApplyLayers(
+            AnimatorOverrideController[] layers)
+        {
+            visualView.ApplyLayers(layers);
+        }
+
         public bool Contains(
             Vector2 worldPosition)
         {

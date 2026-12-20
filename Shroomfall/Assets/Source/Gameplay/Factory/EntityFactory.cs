@@ -15,6 +15,7 @@ namespace Assets.Source.Gameplay.Factory
         #region Attributes
         private readonly PlayerService playerService;
         private readonly EntityCatalogSO entityCatalog;
+        private readonly AppearanceLayerCatalogSO appearanceLayerCatalog;
         private readonly LocalView localPrefab;
         private readonly EntityView entityPrefab;
         #endregion
@@ -25,11 +26,13 @@ namespace Assets.Source.Gameplay.Factory
         public EntityFactory(
             PlayerService playerService,
             EntityCatalogSO entityCatalog,
+            AppearanceLayerCatalogSO appearanceLayerCatalog,
             LocalView localPrefab,
             EntityView entityPrefab)
         {
             this.playerService = playerService;
             this.entityCatalog = entityCatalog;
+            this.appearanceLayerCatalog = appearanceLayerCatalog;
             this.localPrefab = localPrefab;
             this.entityPrefab = entityPrefab;
         }
@@ -92,6 +95,9 @@ namespace Assets.Source.Gameplay.Factory
                 name: entityName,
                 direction: direction
             );
+
+            if (appearanceLayerCatalog != null)
+                view.ApplyLayers(appearanceLayerCatalog.Resolve(AppearanceLayerCatalogSO.GetLayerIds(appearanceComp)));
 
             return view;
         }

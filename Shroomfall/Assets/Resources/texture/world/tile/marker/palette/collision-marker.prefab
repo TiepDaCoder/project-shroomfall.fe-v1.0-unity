@@ -53,18 +53,34 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 0, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: -6723570872925574922, guid: 91887fd8900629241a71a484b1826fa6, type: 3}
-  m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 1
+    m_Data: {fileID: 8272487070136255650, guid: 4e6eac50964023f489fb12809d74331a, type: 3}
+  m_TileMatrixArray:
+  - serializedVersion: 2
+    m_RefCount: 2
     m_Data:
       e00: 1
       e01: 0
@@ -84,13 +100,13 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 1
+    m_RefCount: 2
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Origin: {x: -1, y: 0, z: 0}
-  m_Size: {x: 1, y: 1, z: 1}
+  m_Size: {x: 2, y: 1, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -223,6 +239,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: spawner-detector
       objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: 4e6eac50964023f489fb12809d74331a, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: 4e6eac50964023f489fb12809d74331a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.5
@@ -273,7 +293,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: 4e6eac50964023f489fb12809d74331a, type: 3}
   m_PrefabInstance: {fileID: 5809852716833696598}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6005902522547873506
+--- !u!114 &4549799297929923779
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

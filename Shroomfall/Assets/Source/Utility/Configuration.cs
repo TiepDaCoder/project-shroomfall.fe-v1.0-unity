@@ -7,6 +7,7 @@
         public const string CONNECTION_CONTROLLER = "game/connection/";
         public const string GAME_CONTROLLER = "game/game/";
         public const string QUEST_CONTROLLER = "game/quest/";
+        public const string PARTY_CONTROLLER = "game/party/";
         public const string IDENTITY_CONTROLLER = "management/identity/";
         public const string PAYMENT_CONTROLLER = "management/payment/";
         public const string REPORT_CONTROLLER = "management/report/";

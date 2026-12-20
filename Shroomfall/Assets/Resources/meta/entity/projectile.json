@@ -315,6 +315,97 @@
         ]
     },
     {
+        "Id": "staff-ice-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "staff-ice-projectile",
+                "CollisionRole": 2,
+                "ShapeType": 1,
+                "Width": 0.25,
+                "Height": 0.25,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "staff-ice-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "staff-ice-projectile",
+                "Velocity": 18,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "staff-ice-projectile",
+                "EffectDefinitionIDs": [
+                    "staff-ice-effect",
+                    "staff-ice-shred"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "staff-ice-projectile",
+                "Duration": 3.0
+            }
+        ]
+    },
+    {
+        "Id": "staff-heal-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "staff-heal-projectile",
+                "CollisionRole": 3,
+                "ShapeType": 1,
+                "Width": 3.0,
+                "Height": 2.0,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "staff-heal-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "staff-heal-projectile",
+                "Velocity": 0,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "staff-heal-projectile",
+                "EffectDefinitionIDs": [
+                    "staff-heal-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "staff-heal-projectile",
+                "Duration": 0.15
+            }
+        ]
+    },
+    {
         "Id": "bomb-ice-projectile",
         "Type": 0,
         "Components": [
@@ -942,6 +1033,277 @@
                 "ComponentType": "LifetimeDefinitionDTO",
                 "EntityDefinitionID": "coprinus-comatus-projectile",
                 "Duration": 3.0
+            }
+        ]
+    },
+    {
+        "Id": "mallet-wooden-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "mallet-wooden-projectile",
+                "CollisionRole": 2,
+                "ShapeType": 1,
+                "Width": 1.0,
+                "Height": 1.0,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "mallet-wooden-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "mallet-wooden-projectile",
+                "Velocity": 0,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "mallet-wooden-projectile",
+                "EffectDefinitionIDs": [
+                    "mallet-wooden-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "mallet-wooden-projectile",
+                "Duration": 0.2
+            }
+        ]
+    },
+    {
+        "Id": "mallet-iron-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "mallet-iron-projectile",
+                "CollisionRole": 2,
+                "ShapeType": 1,
+                "Width": 1.2,
+                "Height": 1.2,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "mallet-iron-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "mallet-iron-projectile",
+                "Velocity": 0,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "mallet-iron-projectile",
+                "EffectDefinitionIDs": [
+                    "mallet-iron-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "mallet-iron-projectile",
+                "Duration": 0.2
+            }
+        ]
+    },
+    {
+        "Id": "axe-iron-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "axe-iron-projectile",
+                "CollisionRole": 2,
+                "ShapeType": 1,
+                "Width": 1.3,
+                "Height": 1.0,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "axe-iron-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "axe-iron-projectile",
+                "Velocity": 0,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "axe-iron-projectile",
+                "EffectDefinitionIDs": [
+                    "axe-iron-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "axe-iron-projectile",
+                "Duration": 0.2
+            }
+        ]
+    },
+    {
+        "Id": "sword-iron-large-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "sword-iron-large-projectile",
+                "CollisionRole": 2,
+                "ShapeType": 1,
+                "Width": 1.7,
+                "Height": 1.1,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "sword-iron-large-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "sword-iron-large-projectile",
+                "Velocity": 0,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "sword-iron-large-projectile",
+                "EffectDefinitionIDs": [
+                    "sword-iron-large-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "sword-iron-large-projectile",
+                "Duration": 0.2
+            }
+        ]
+    },
+    {
+        "Id": "molotov-projectile",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "molotov-projectile",
+                "CollisionRole": 2,
+                "ShapeType": 1,
+                "Width": 0.4,
+                "Height": 0.4,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "molotov-projectile",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "molotov-projectile",
+                "Velocity": 10,
+                "OnImpactSpawnEntityDefinitionID": "molotov-fire"
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "molotov-projectile",
+                "EffectDefinitionIDs": [
+                    "molotov-effect"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "molotov-projectile",
+                "Duration": 3.0
+            }
+        ]
+    },
+    {
+        "Id": "molotov-fire",
+        "Type": 0,
+        "Components": [
+            {
+                "ComponentType": "CollisionDefinitionDTO",
+                "EntityDefinitionID": "molotov-fire",
+                "CollisionRole": 2,
+                "ShapeType": 1,
+                "Width": 2.0,
+                "Height": 2.0,
+                "Radius": 0,
+                "IsBlocking": false,
+                "OffsetX": 0,
+                "OffsetY": 0
+            },
+            {
+                "ComponentType": "AppearanceDefinitionDTO",
+                "EntityDefinitionID": "molotov-fire",
+                "SkinColor": {
+                    "H": 0,
+                    "S": 0,
+                    "V": 1
+                }
+            },
+            {
+                "ComponentType": "ProjectileDefinitionDTO",
+                "EntityDefinitionID": "molotov-fire",
+                "Velocity": 0,
+                "OnImpactSpawnEntityDefinitionID": null
+            },
+            {
+                "ComponentType": "TriggeredEffectDefinitionDTO",
+                "EntityDefinitionID": "molotov-fire",
+                "EffectDefinitionIDs": [
+                    "molotov-fire-effect",
+                    "burn"
+                ]
+            },
+            {
+                "ComponentType": "LifetimeDefinitionDTO",
+                "EntityDefinitionID": "molotov-fire",
+                "Duration": 0.15
             }
         ]
     }

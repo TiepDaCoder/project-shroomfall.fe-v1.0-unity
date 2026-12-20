@@ -1,4 +1,4 @@
-using Assets.Source.Core;
+﻿using Assets.Source.Core;
 using Assets.Source.Data;
 using Assets.Source.Enum;
 using Assets.Source.Service;
@@ -12,9 +12,9 @@ using Contract.Enum.EntityDomain;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Serialization;
 using UnityEngine.UI;
 
 namespace Assets.Source.UI.Feature.HUD
@@ -25,8 +25,19 @@ namespace Assets.Source.UI.Feature.HUD
         [Header("Root")]
         [SerializeField] private GameObject root;
 
+        [Header("Pages")]
+        [SerializeField] private GameObject profilePage;
+        [SerializeField] private GameObject appearancePage;
+        [SerializeField] private GameObject passwordPage;
+        [SerializeField] private Button profileTabButton;
+        [SerializeField] private Button appearanceTabButton;
+        [SerializeField] private Button passwordTabButton;
+
         [Header("Buttons")]
-        [SerializeField] private Button submitButton;
+        [FormerlySerializedAs("submitButton")]
+        [SerializeField] private Button profileSubmitButton;
+        [SerializeField] private Button appearanceSubmitButton;
+        [SerializeField] private Button passwordSubmitButton;
         [SerializeField] private Button skinToLeftButton;
         [SerializeField] private Button skinToRightButton;
         [SerializeField] private Button maleButton;
@@ -34,7 +45,11 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private Button unspecifiedButton;
 
         [Header("Scrolls")]
-        [SerializeField] private Scroll skinScroll;
+        [SerializeField] private Scroll hairScroll;
+        [SerializeField] private Scroll shirtScroll;
+        [SerializeField] private Scroll pantScroll;
+        [SerializeField] private Scroll shoeScroll;
+        [SerializeField] private Scroll accessoryScroll;
 
         [Header("Colors")]
         [SerializeField] private HSVCollector skinColorCollector;
@@ -44,6 +59,9 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private TMP_InputField dobDayTextField;
         [SerializeField] private TMP_InputField dobMonthTextField;
         [SerializeField] private TMP_InputField dobYearTextField;
+        [SerializeField] private TMP_InputField currentPasswordTextField;
+        [SerializeField] private TMP_InputField newPasswordTextField;
+        [SerializeField] private TMP_InputField confirmPasswordTextField;
 
         [Header("Preview")]
         [SerializeField] private EntityPreviewView preview;
@@ -53,7 +71,13 @@ namespace Assets.Source.UI.Feature.HUD
 
         private UIService uiService;
         private PlayerService playerService;
-        private DefinitionService definitionService;
+        private AuthService authService;
+        private LocalizeService localizeService;
+        private AppearanceLayerCatalogSO layerCatalog;
+
+        // Indexed by AppearanceLayer
+        private Scroll[] layerScrolls;
+        private GameObject currentPage;
 
         private EntityDirection direction = EntityDirection.DOWN;
         private CharacterAppearanceModel currentAppearance;
@@ -74,15 +98,38 @@ namespace Assets.Source.UI.Feature.HUD
         {
             uiService = ServiceProvider.Get<UIService>();
             playerService = ServiceProvider.Get<PlayerService>();
-            definitionService = ServiceProvider.Get<DefinitionService>();
+            authService = ServiceProvider.Get<AuthService>();
+            localizeService = ServiceProvider.Get<LocalizeService>();
+            layerCatalog = ServiceProvider.Get<EntityService>().AppearanceLayerCatalog;
+
+            layerScrolls = new Scroll[AppearanceLayerCatalogSO.LayerCount];
+            layerScrolls[(int)AppearanceLayer.Hair] = hairScroll;
+            layerScrolls[(int)AppearanceLayer.Shirt] = shirtScroll;
+            layerScrolls[(int)AppearanceLayer.Pant] = pantScroll;
+            layerScrolls[(int)AppearanceLayer.Shoe] = shoeScroll;
+            layerScrolls[(int)AppearanceLayer.Accessory] = accessoryScroll;
 
             // UI Service
             uiService.OnGlobalInteractableChanged += SetInteractable;
 
-            InitializeSkinValues();
+            // Localize Service
+            localizeService.OnLocaleChanged += InitializeLayerValues;
+
+            InitializeLayerValues();
+
+            currentPasswordTextField.contentType = TMP_InputField.ContentType.Password;
+            newPasswordTextField.contentType = TMP_InputField.ContentType.Password;
+            confirmPasswordTextField.contentType = TMP_InputField.ContentType.Password;
+
+            // Pages
+            profileTabButton.onClick.AddListener(OnProfileTabClicked);
+            appearanceTabButton.onClick.AddListener(OnAppearanceTabClicked);
+            passwordTabButton.onClick.AddListener(OnPasswordTabClicked);
 
             // Buttons
-            submitButton.onClick.AddListener(OnSubmitClicked);
+            profileSubmitButton.onClick.AddListener(OnProfileSubmitClicked);
+            appearanceSubmitButton.onClick.AddListener(OnAppearanceSubmitClicked);
+            passwordSubmitButton.onClick.AddListener(OnPasswordSubmitClicked);
             skinToLeftButton.onClick.AddListener(OnSkinToLeftClicked);
             skinToRightButton.onClick.AddListener(OnSkinToRightClicked);
             maleButton.onClick.AddListener(OnMaleClicked);
@@ -90,7 +137,11 @@ namespace Assets.Source.UI.Feature.HUD
             unspecifiedButton.onClick.AddListener(OnUnspecifiedClicked);
 
             // Scrolls
-            skinScroll.OnValueChanged += OnSkinChanged;
+            for (int i = 0; i < layerScrolls.Length; i++)
+            {
+                int layer = i;
+                layerScrolls[i].OnValueChanged += id => OnLayerChanged(layer, id);
+            }
 
             // Colors
             skinColorCollector.OnColorChanged += OnSkinColorChanged;
@@ -109,8 +160,18 @@ namespace Assets.Source.UI.Feature.HUD
             // UI Service
             uiService.OnGlobalInteractableChanged -= SetInteractable;
 
+            // Localize Service
+            localizeService.OnLocaleChanged -= InitializeLayerValues;
+
+            // Pages
+            profileTabButton.onClick.RemoveListener(OnProfileTabClicked);
+            appearanceTabButton.onClick.RemoveListener(OnAppearanceTabClicked);
+            passwordTabButton.onClick.RemoveListener(OnPasswordTabClicked);
+
             // Buttons
-            submitButton.onClick.RemoveListener(OnSubmitClicked);
+            profileSubmitButton.onClick.RemoveListener(OnProfileSubmitClicked);
+            appearanceSubmitButton.onClick.RemoveListener(OnAppearanceSubmitClicked);
+            passwordSubmitButton.onClick.RemoveListener(OnPasswordSubmitClicked);
             skinToLeftButton.onClick.RemoveListener(OnSkinToLeftClicked);
             skinToRightButton.onClick.RemoveListener(OnSkinToRightClicked);
             maleButton.onClick.RemoveListener(OnMaleClicked);
@@ -118,7 +179,6 @@ namespace Assets.Source.UI.Feature.HUD
             unspecifiedButton.onClick.RemoveListener(OnUnspecifiedClicked);
 
             // Scrolls
-            skinScroll.OnValueChanged -= OnSkinChanged;
 
             // Colors
             skinColorCollector.OnColorChanged -= OnSkinColorChanged;
@@ -136,6 +196,8 @@ namespace Assets.Source.UI.Feature.HUD
             root.SetActive(true);
             CurrentAppearanceSync();
             CurrentOwnershipSync();
+            ClearPasswordFields();
+            ShowPage(profilePage);
         }
 
         public void Hide()
@@ -145,27 +207,66 @@ namespace Assets.Source.UI.Feature.HUD
         #endregion
 
         #region Initialization
-        private void InitializeSkinValues()
+        private void InitializeLayerValues()
         {
-            var values = new List<ScrollValue>();
+            string noneName = localizeService.Get("customize-view.layer-none");
 
-            foreach (var entity in entityCatalog.GetAll())
+            for (int i = 0; i < layerScrolls.Length; i++)
             {
-                var entityDef = definitionService.GetEntityDefinition(entity.id);
-                if (entityDef == null)
-                    continue;
+                // The first entry clears the layer
+                var values = new List<ScrollValue> { new ScrollValue { ID = string.Empty, Name = noneName } };
 
-                if (entityDef.Type != EntityType.Player)
-                    continue;
-
-                values.Add(new ScrollValue
+                if (layerCatalog != null)
                 {
-                    ID = entity.id,
-                    Name = entity.id
-                });
-            }
+                    foreach (var asset in layerCatalog.GetByLayer((AppearanceLayer)i))
+                    {
+                        // Get returns the key itself when untranslated: show the raw id instead
+                        string key = $"appearance.{asset.id}";
+                        string name = localizeService.Get(key);
+                        values.Add(new ScrollValue { ID = asset.id, Name = name == key ? asset.id : name });
+                    }
+                }
 
-            skinScroll.SetValues(values);
+                // Rebuilt on language change too: keep what the player picked
+                string selected = layerScrolls[i].GetCurrentID();
+                layerScrolls[i].SetValues(values);
+                layerScrolls[i].SetCurrentByID(selected);
+            }
+        }
+        #endregion
+
+        #region Pages
+        private void OnProfileTabClicked()
+        {
+            ShowPage(profilePage);
+        }
+
+        private void OnAppearanceTabClicked()
+        {
+            ShowPage(appearancePage);
+        }
+
+        private void OnPasswordTabClicked()
+        {
+            ShowPage(passwordPage);
+        }
+
+        private void ShowPage(
+            GameObject page)
+        {
+            currentPage = page;
+            profilePage.SetActive(page == profilePage);
+            appearancePage.SetActive(page == appearancePage);
+            passwordPage.SetActive(page == passwordPage);
+            RefreshTabButtons();
+        }
+
+        // The open page's tab is disabled so it reads as chosen
+        private void RefreshTabButtons()
+        {
+            profileTabButton.interactable = isInteractable && currentPage != profilePage;
+            appearanceTabButton.interactable = isInteractable && currentPage != appearancePage;
+            passwordTabButton.interactable = isInteractable && currentPage != passwordPage;
         }
         #endregion
 
@@ -173,23 +274,72 @@ namespace Assets.Source.UI.Feature.HUD
             bool interactable)
         {
             isInteractable = interactable;
-            submitButton.interactable = interactable;
+            profileSubmitButton.interactable = interactable;
+            appearanceSubmitButton.interactable = interactable;
+            passwordSubmitButton.interactable = interactable;
             RefreshGenderButtons();
+            RefreshTabButtons();
         }
 
-        private void OnSubmitClicked()
+        private void OnProfileSubmitClicked()
         {
+            if (string.IsNullOrWhiteSpace(profileName) || !TryGetValidDateOfBirth(out DateTime dob))
+            {
+                uiService.ShowToast(ToastType.Error, localizeService.Get("customize-view.profile-invalid-toast"));
+                return;
+            }
+
             AsyncHelper.Run(uiService, async () =>
             {
-                Task updateOwnershipTask = Task.CompletedTask;
-                if (!string.IsNullOrWhiteSpace(profileName) && TryGetValidDateOfBirth(out DateTime dob))
-                    updateOwnershipTask = playerService.UpdateOwnershipAsync(profileName, dob, gender);
-
-                Task updateAppearanceTask = playerService.UpdateAppearanceAsync(currentAppearance.SkinID, currentAppearance.SkinColor);
-                await Task.WhenAll(updateOwnershipTask, updateAppearanceTask);
+                await playerService.UpdateOwnershipAsync(profileName, dob, gender);
                 RefreshGenderButtons();
-                uiService.ShowToast(ToastType.Information, ServiceProvider.Get<LocalizeService>().Get("customize-view.update-success-toast"));
+                uiService.ShowToast(ToastType.Information, localizeService.Get("customize-view.profile-success-toast"));
             });
+        }
+
+        private void OnAppearanceSubmitClicked()
+        {
+            if (currentAppearance == null)
+                return;
+
+            var appearance = currentAppearance.Clone();
+            AsyncHelper.Run(uiService, async () =>
+            {
+                await playerService.UpdateAppearanceAsync(appearance);
+                uiService.ShowToast(ToastType.Information, localizeService.Get("customize-view.appearance-success-toast"));
+            });
+        }
+
+        private void OnPasswordSubmitClicked()
+        {
+            string currentPassword = currentPasswordTextField.text;
+            string newPassword = newPasswordTextField.text;
+
+            string error = null;
+            if (string.IsNullOrEmpty(currentPassword) || string.IsNullOrWhiteSpace(newPassword))
+                error = "customize-view.password-required-toast";
+            else if (newPassword != confirmPasswordTextField.text)
+                error = "customize-view.password-mismatch-toast";
+
+            if (error != null)
+            {
+                uiService.ShowToast(ToastType.Error, localizeService.Get(error));
+                return;
+            }
+
+            AsyncHelper.Run(uiService, async () =>
+            {
+                await authService.ChangePasswordAsync(currentPassword, newPassword);
+                ClearPasswordFields();
+                uiService.ShowToast(ToastType.Information, localizeService.Get("customize-view.password-success-toast"));
+            });
+        }
+
+        private void ClearPasswordFields()
+        {
+            currentPasswordTextField.text = string.Empty;
+            newPasswordTextField.text = string.Empty;
+            confirmPasswordTextField.text = string.Empty;
         }
 
         #region Appearance
@@ -203,16 +353,6 @@ namespace Assets.Source.UI.Feature.HUD
             RotateDirection(+1);
         }
 
-        private void OnSkinChanged(
-            string id)
-        {
-            if (currentAppearance == null)
-                return;
-
-            currentAppearance.SkinID = id;
-            RefreshPreview();
-        }
-
         private void OnSkinColorChanged(
             Color color)
         {
@@ -220,6 +360,17 @@ namespace Assets.Source.UI.Feature.HUD
                 return;
 
             currentAppearance.SkinColor = color;
+            RefreshPreview();
+        }
+
+        private void OnLayerChanged(
+            int layer,
+            string id)
+        {
+            if (currentAppearance == null)
+                return;
+
+            currentAppearance.LayerIDs[layer] = id;
             RefreshPreview();
         }
 
@@ -246,9 +397,11 @@ namespace Assets.Source.UI.Feature.HUD
             currentAppearance = new CharacterAppearanceModel
             {
                 SkinID = appearance.SkinID,
-                SkinColor = ColorHelper.ToColor(appearance.SkinColor)
+                SkinColor = ColorHelper.ToColor(appearance.SkinColor),
+                LayerIDs = AppearanceLayerCatalogSO.GetLayerIds(appearance)
             };
-            skinScroll.SetCurrentByID(currentAppearance.SkinID);
+            for (int i = 0; i < layerScrolls.Length; i++)
+                layerScrolls[i].SetCurrentByID(currentAppearance.LayerIDs[i] ?? string.Empty);
             skinColorCollector.SetCurrentByColor(currentAppearance.SkinColor);
 
             RefreshPreview();
@@ -260,7 +413,7 @@ namespace Assets.Source.UI.Feature.HUD
                 return;
 
             if (entityCatalog.TryGet(currentAppearance.SkinID, out var entity))
-                preview.Apply(entity, currentAppearance.SkinColor, direction);
+                preview.Apply(entity, currentAppearance.SkinColor, direction, layerCatalog != null ? layerCatalog.Resolve(currentAppearance.LayerIDs) : null);
         }
         #endregion
 

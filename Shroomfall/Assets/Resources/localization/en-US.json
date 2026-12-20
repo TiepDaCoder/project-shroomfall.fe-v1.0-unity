@@ -1,440 +1,84 @@
 {
   "entries": [
     {
-      "key": "introduction-view.introduction-next-btn",
-      "value": "Continue"
-    },
-    {
-      "key": "introduction-view.introduction-description-txt",
-      "value": "A game made for FPTU Ho Chi Minh Capstone Project"
-    },
-    {
-      "key": "customize-view.submit-btn",
-      "value": "Submit"
-    },
-    {
-      "key": "customize-view.name-placeholder",
-      "value": "Name"
-    },
-    {
-      "key": "customize-view.name-header",
-      "value": "Name"
-    },
-    {
-      "key": "customize-view.dob-day-placeholder",
-      "value": "Day"
-    },
-    {
-      "key": "customize-view.dob-month-placeholder",
-      "value": "Month"
-    },
-    {
-      "key": "customize-view.dob-year-placeholder",
-      "value": "Year"
-    },
-    {
-      "key": "customize-view.dob-header",
-      "value": "Birthdate"
-    },
-    {
-      "key": "characteristic-view.resistance-header",
-      "value": "Resistance"
-    },
-    {
-      "key": "characteristic-view.light-resistance-tooltip",
-      "value": "Reduces damage from <sprite name=\"light-element\">Light<sprite name=\"light-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.dark-resistance-tooltip",
-      "value": "Reduces damage from <sprite name=\"dark-element\">Darkness<sprite name=\"dark-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.fire-resistance-tooltip",
-      "value": "Reduces damage from <sprite name=\"fire-element\">Fire<sprite name=\"fire-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.earth-resistance-tooltip",
-      "value": "Reduces damage from <sprite name=\"earth-element\">Earth<sprite name=\"earth-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.ice-resistance-tooltip",
-      "value": "Reduces damage from <sprite name=\"ice-element\">Ice<sprite name=\"ice-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.physical-resistance-tooltip",
-      "value": "Reduces damage from <sprite name=\"physical-element\">physical<sprite name=\"physical-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.power-header",
-      "value": "Power"
-    },
-    {
-      "key": "characteristic-view.light-power-tooltip",
-      "value": "Increases damage dealt by <sprite name=\"light-element\">Light<sprite name=\"light-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.dark-power-tooltip",
-      "value": "Increases damage dealt by <sprite name=\"dark-element\">Dark<sprite name=\"dark-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.fire-power-tooltip",
-      "value": "Increases damage dealt by <sprite name=\"fire-element\">Fire<sprite name=\"fire-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.earth-power-tooltip",
-      "value": "Increases damage dealt by <sprite name=\"earth-element\">Earth<sprite name=\"earth-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.ice-power-tooltip",
-      "value": "Increases damage dealt by <sprite name=\"ice-element\">Ice<sprite name=\"ice-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.physical-power-tooltip",
-      "value": "Increases damage dealt by <sprite name=\"physical-element\">physical<sprite name=\"physical-element\"> attacks."
-    },
-    {
-      "key": "characteristic-view.penetration-header",
-      "value": "Penetration"
-    },
-    {
-      "key": "characteristic-view.light-penetration-tooltip",
-      "value": "Ignores part of the target's <sprite name=\"light-element\">Light<sprite name=\"light-element\"> Resistance."
-    },
-    {
-      "key": "characteristic-view.dark-penetration-tooltip",
-      "value": "Ignores part of the target's <sprite name=\"dark-element\">Dark<sprite name=\"dark-element\"> Resistance."
-    },
-    {
-      "key": "characteristic-view.fire-penetration-tooltip",
-      "value": "Ignores part of the target's <sprite name=\"fire-element\">Fire<sprite name=\"fire-element\"> Resistance."
-    },
-    {
-      "key": "characteristic-view.earth-penetration-tooltip",
-      "value": "Ignores part of the target's <sprite name=\"earth-element\">Earth<sprite name=\"earth-element\"> Resistance."
-    },
-    {
-      "key": "characteristic-view.ice-penetration-tooltip",
-      "value": "Ignores part of the target's <sprite name=\"ice-element\">Ice<sprite name=\"ice-element\"> Resistance."
-    },
-    {
-      "key": "characteristic-view.physical-penetration-tooltip",
-      "value": "Ignores part of the target's <sprite name=\"physical-element\">Physical<sprite name=\"physical-element\"> Resistance."
-    },
-    {
-      "key": "characteristic-view.utility-header",
-      "value": "Utility"
-    },
-    {
-      "key": "characteristic-view.life-steal-tooltip",
-      "value": "Restores health based on damage dealt."
-    },
-    {
-      "key": "characteristic-view.critical-chance-tooltip",
-      "value": "Increases the chance to deal critical damage."
-    },
-    {
-      "key": "characteristic-view.move-speed-tooltip",
-      "value": "Increases movement speed."
-    },
-    {
-      "key": "characteristic-view.cooldown-reduction-tooltip",
-      "value": "Reduces skill cooldowns."
-    },
-    {
-      "key": "characteristic-view.block-chance-tooltip",
-      "value": "Increases the chance to block incoming attacks."
-    },
-    {
-      "key": "characteristic-view.lucky-tooltip",
-      "value": "Increases the chance of favorable random outcomes."
-    },
-    {
-      "key": "main-menu-view.tutorial-btn",
-      "value": "Play Tutorial"
-    },
-    {
-      "key": "main-menu-view.sign-in-btn",
-      "value": "Sign In"
-    },
-    {
-      "key": "main-menu-view.sign-up-btn",
-      "value": "Sign Up"
-    },
-    {
-      "key": "main-menu-view.setting-btn",
-      "value": "Setting"
-    },
-    {
-      "key": "main-menu-view.quit-btn",
-      "value": "Quit"
-    },
-    {
-      "key": "main-menu-view.instagram-tooltip",
-      "value": "Follow our Instagram!"
-    },
-    {
-      "key": "main-menu-view.facebook-tooltip",
-      "value": "Follow our Facebook!"
-    },
-    {
-      "key": "main-menu-view.tiktok-tooltip",
-      "value": "Follow our Tiktok!"
-    },
-    {
-      "key": "main-menu-view.discord-tooltip",
-      "value": "Join our Discord!"
-    },
-    {
-      "key": "main-menu-view.youtube-tooltip",
-      "value": "Subscribe our Youtube!"
-    },
-    {
-      "key": "sign-in-view.sign-in-header",
-      "value": "Sign In"
-    },
-    {
-      "key": "sign-in-view.email-header",
-      "value": "Email"
-    },
-    {
-      "key": "sign-in-view.email-placeholder",
-      "value": "Enter email"
-    },
-    {
-      "key": "sign-in-view.password-header",
-      "value": "Password"
-    },
-    {
-      "key": "sign-in-view.password-placeholder",
-      "value": "Enter password"
-    },
-    {
-      "key": "sign-in-view.sign-in-btn",
-      "value": "Sign In"
-    },
-    {
-      "key": "sign-in-view.google-auth-tooltip",
-      "value": "Sign in with Google"
-    },
-    {
-      "key": "sign-up-view.sign-up-header",
-      "value": "Sign Up"
-    },
-    {
-      "key": "sign-up-view.email-header",
-      "value": "Email"
-    },
-    {
-      "key": "sign-up-view.email-placeholder",
-      "value": "Enter email"
-    },
-    {
-      "key": "sign-up-view.password-header",
-      "value": "Password"
-    },
-    {
-      "key": "sign-up-view.password-placeholder",
-      "value": "Enter password"
-    },
-    {
-      "key": "sign-up-view.name-header",
-      "value": "Name"
-    },
-    {
-      "key": "sign-up-view.name-placeholder",
-      "value": "Enter name"
-    },
-    {
-      "key": "sign-up-view.sign-up-btn",
-      "value": "Sign Up"
-    },
-    {
-      "key": "list-session-view.list-session-header",
-      "value": "Game Session"
-    },
-    {
-      "key": "list-session-view.create-session-btn",
-      "value": "Create New"
-    },
-    {
-      "key": "create-session-view.create-session-header",
-      "value": "Create Session"
-    },
-    {
-      "key": "setting-view.locale-header",
-      "value": "Languages setting"
-    },
-    {
-      "key": "setting-view.sound-header",
-      "value": "Sounds setting"
-    },
-    {
-      "key": "setting-view.music-sound-tooltip",
-      "value": "Music sound"
-    },
-    {
-      "key": "setting-view.ambient-sound-tooltip",
-      "value": "Ambient sound"
-    },
-    {
-      "key": "setting-view.ui-sound-tooltip",
-      "value": "UI sound"
-    },
-    {
-      "key": "setting-view.music-play-tooltip",
-      "value": "On/Off music"
-    },
-    {
-      "key": "setting-view.screen-header",
-      "value": "Screens setting"
-    },
-    {
-      "key": "setting-view.screen-size-tooltip",
-      "value": "Screen size"
-    },
-    {
-      "key": "setting-view.screen-size-opt-small",
-      "value": "Small"
-    },
-    {
-      "key": "setting-view.screen-size-opt-medium",
-      "value": "Medium"
-    },
-    {
-      "key": "setting-view.screen-size-opt-full",
-      "value": "Fullscreen"
-    },
-    {
-      "key": "setting-view.screen-effect-tooltip",
-      "value": "Screen effect"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-leaf",
-      "value": "Leaves"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-flower",
-      "value": "Flowers"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-mushroom",
-      "value": "Mushrooms"
-    },
-    {
-      "key": "setting-view.screen-effect-opt-none",
-      "value": "None"
-    },
-    {
-      "key": "setting-view.back-to-menu-header",
-      "value": "Back to Menu"
-    },
-    {
-      "key": "setting-view.back-to-menu-btn",
-      "value": "Back to Menu"
-    },
-    {
-      "key": "crafting-view.search-placeholder",
-      "value": "Search for item recipe..."
-    },
-    {
-      "key": "quest-view.identification-btn",
-      "value": "Identifying challenge"
-    },
-    {
-      "key": "quest-view.shooting-btn",
-      "value": "Shooting challenge"
-    },
-    {
-      "key": "quest-view.category-btn",
-      "value": "Categorizing challenge"
-    },
-    {
-      "key": "quest-view.quest-header",
-      "value": "Quest"
-    },
-    {
-      "key": "travel-board-view.travel-board-header",
-      "value": "Travel board"
-    },
-    {
-      "key": "chat-view.chat-header",
-      "value": "Chatting"
-    },
-    {
-      "key": "notification-view.notification-header",
-      "value": "Notification"
-    },
-    {
-      "key": "report-view.report-header",
-      "value": "Report"
-    },
-    {
-      "key": "report-view.description-placeholder",
-      "value": "Enter description. . ."
-    },
-    {
-      "key": "report-view.send-btn",
-      "value": "Send"
-    },
-    {
-      "key": "banned-view.announcement-header",
-      "value": "You have been banned!"
-    },
-    {
-      "key": "gallery-view.gallery-header",
-      "value": "Mushroom gallery"
-    },
-    {
-      "key": "currency-shop-view.currency-shop-header",
-      "value": "Currency shop"
-    },
-    {
-      "key": "quest-progress-item.reward-header",
-      "value": "Rewards"
-    },
-    {
-      "key": "quest-item.reward-header",
-      "value": "Rewards"
-    },
-    {
-      "key": "song.song-label",
-      "value": "Play song:"
-    },
-    {
-      "key": "song.song-1",
-      "value": "Summer <sprite name=\"summer-season\">"
-    },
-    {
-      "key": "song.song-2",
-      "value": "Spring <sprite name=\"spring-season\">"
-    },
-    {
-      "key": "song.song-3",
-      "value": "Winter <sprite name=\"winter-season\">"
-    },
-    {
-      "key": "song.song-4",
-      "value": "Autumn <sprite name=\"autumn-season\">"
-    },
-    {
-      "key": "cursor-message.not-enough-energy",
-      "value": "Not enough energy"
-    },
-    {
-      "key": "customize-view.update-success-toast",
-      "value": "Character updated successfully!"
-    },
-    {
-      "key": "create-session-view.create-success-toast",
-      "value": "Session created successfully!"
-    },
-    {
       "key": "api.claim-reader.claim-missing-user-id",
       "value": "Your sign-in session is invalid. Please sign in again."
     },
     {
       "key": "api.global-exception-handler.claim-missing-user-id",
       "value": "An unexpected error occurred. Please try again later."
+    },
+    {
+      "key": "appearance.shoe-boot",
+      "value": "Boots"
+    },
+    {
+      "key": "appearance.shoe-brown",
+      "value": "Brown Shoes"
+    },
+    {
+      "key": "appearance.shoe-gray",
+      "value": "Gray Shoes"
+    },
+    {
+      "key": "appearance.shoe-white",
+      "value": "White Shoes"
+    },
+    {
+      "key": "appearance.pant-blue",
+      "value": "Blue Pants"
+    },
+    {
+      "key": "appearance.pant-brown",
+      "value": "Brown Pants"
+    },
+    {
+      "key": "appearance.pant-gray",
+      "value": "Gray Pants"
+    },
+    {
+      "key": "appearance.shirt-blue",
+      "value": "Blue Shirt"
+    },
+    {
+      "key": "appearance.shirt-gray",
+      "value": "Gray Shirt"
+    },
+    {
+      "key": "appearance.shirt-green",
+      "value": "Green Shirt"
+    },
+    {
+      "key": "appearance.shirt-red",
+      "value": "Red Shirt"
+    },
+    {
+      "key": "appearance.accessory-belt",
+      "value": "Belt"
+    },
+    {
+      "key": "appearance.accessory-cloak",
+      "value": "Cloak"
+    },
+    {
+      "key": "appearance.accessory-scarf",
+      "value": "Scarf"
+    },
+    {
+      "key": "appearance.hair-bubble",
+      "value": "Bubble Hair"
+    },
+    {
+      "key": "appearance.hair-long",
+      "value": "Long Hair"
+    },
+    {
+      "key": "appearance.hair-short",
+      "value": "Short Hair"
+    },
+    {
+      "key": "appearance.hair-witch-hat",
+      "value": "Witch Hat"
     },
     {
       "key": "application.admin-handler.push-notification-message-invalid",
@@ -459,6 +103,18 @@
     {
       "key": "application.connection-handler.unload-session-transform-missing",
       "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.connection-handler.create-session-appearance-invalid",
+      "value": "This appearance is not available. Please pick another one."
+    },
+    {
+      "key": "application.connection-handler.create-session-room-invalid",
+      "value": "The starting area is unavailable. Please try again later."
+    },
+    {
+      "key": "application.connection-handler.resync-session-not-loaded",
+      "value": "Your session has ended. Please enter the game again."
     },
     {
       "key": "application.definition-component-factory.component-dto-mapping-failed",
@@ -567,6 +223,26 @@
     {
       "key": "application.design-handler.room-file-schema-parse-failed",
       "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.design-handler.run-file-invalid-json",
+      "value": "The run file is not valid JSON."
+    },
+    {
+      "key": "application.design-handler.run-file-payload-empty",
+      "value": "The run file is empty."
+    },
+    {
+      "key": "application.design-handler.run-file-schema-parse-failed",
+      "value": "The run file does not match the expected format."
+    },
+    {
+      "key": "application.design-handler.run-levels-invalid",
+      "value": "The run levels are invalid."
+    },
+    {
+      "key": "application.design-handler.run-room-invalid",
+      "value": "The run room is invalid."
     },
     {
       "key": "application.entity-definition-service.mandatory-schema-elements-missing",
@@ -765,6 +441,18 @@
       "value": "Your game session could not be found. Please rejoin."
     },
     {
+      "key": "application.game-handler.update-appearance-layer-invalid",
+      "value": "This outfit could not be saved. Please pick another item."
+    },
+    {
+      "key": "application.game-handler.upgrade-item-player-instance-not-found",
+      "value": "Your character could not be found. Please enter again."
+    },
+    {
+      "key": "application.game-handler.upgrade-item-session-not-found",
+      "value": "Your session has ended. Please enter the game again."
+    },
+    {
       "key": "application.identity-handler.gooogle-auth-payload-missing",
       "value": "Google sign-in failed. Please try again."
     },
@@ -803,6 +491,18 @@
     {
       "key": "application.identity-handler.update-profile-user-not-found",
       "value": "Your account could not be found."
+    },
+    {
+      "key": "application.identity-handler.change-password-user-not-found",
+      "value": "Your account could not be found. Please sign in again."
+    },
+    {
+      "key": "application.identity-handler.manage-user-not-found",
+      "value": "User not found."
+    },
+    {
+      "key": "application.identity-handler.manage-user-self-change",
+      "value": "You cannot change your own account here."
     },
     {
       "key": "application.initialization-service.collision-component-missing",
@@ -854,6 +554,18 @@
     },
     {
       "key": "application.item-definition-service.item-category-config-missing",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.invalid-cooldown",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.invalid-energy-consume",
+      "value": "The definition data is invalid."
+    },
+    {
+      "key": "application.item-definition-service.invalid-upgrade-config",
       "value": "The definition data is invalid."
     },
     {
@@ -921,6 +633,34 @@
       "value": "Game data error. Please try again later."
     },
     {
+      "key": "application.item-service.upgrade-item-equipped",
+      "value": "Unequip the item before upgrading it."
+    },
+    {
+      "key": "application.item-service.upgrade-item-not-found",
+      "value": "Item not found."
+    },
+    {
+      "key": "application.item-service.upgrade-item-not-upgradable",
+      "value": "This item cannot be upgraded any further."
+    },
+    {
+      "key": "application.item-service.upgrade-missing-inventory",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.upgrade-missing-transform",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.upgrade-not-enough-materials",
+      "value": "Not enough materials."
+    },
+    {
+      "key": "application.item-service.upgrade-not-enough-money",
+      "value": "Not enough money."
+    },
+    {
       "key": "application.party-service.player-already-in-run",
       "value": "You are already in a run."
     },
@@ -931,6 +671,54 @@
     {
       "key": "application.party-service.run-already-registered",
       "value": "This run is already registered."
+    },
+    {
+      "key": "application.party-service.session-not-found",
+      "value": "Load a character first."
+    },
+    {
+      "key": "application.party-service.player-already-in-party",
+      "value": "You are already in a party."
+    },
+    {
+      "key": "application.party-service.player-not-in-party",
+      "value": "You are not in a party."
+    },
+    {
+      "key": "application.party-service.party-not-found",
+      "value": "No party has that code."
+    },
+    {
+      "key": "application.party-service.party-not-pending",
+      "value": "That party has already started."
+    },
+    {
+      "key": "application.party-service.party-full",
+      "value": "That party is full."
+    },
+    {
+      "key": "application.party-service.not-party-owner",
+      "value": "Only the party owner can do that."
+    },
+    {
+      "key": "application.party-service.level-too-low",
+      "value": "Your level is too low for this party."
+    },
+    {
+      "key": "application.party-service.run-definition-not-found",
+      "value": "That run does not exist."
+    },
+    {
+      "key": "application.party-service.run-level-not-found",
+      "value": "That run has no such level."
+    },
+    {
+      "key": "application.party-service.kick-target-invalid",
+      "value": "That player cannot be kicked."
+    },
+    {
+      "key": "application.party-service.tick-failed",
+      "value": "Something went wrong in the run."
     },
     {
       "key": "application.payment-handler.credit-currency-amount-invalid",
@@ -1129,6 +917,302 @@
       "value": "Game data error. Please try again later."
     },
     {
+      "key": "banned-view.announcement-header",
+      "value": "You have been banned!"
+    },
+    {
+      "key": "characteristic-view.resistance-header",
+      "value": "Resistance"
+    },
+    {
+      "key": "characteristic-view.light-resistance-tooltip",
+      "value": "Reduces damage from <sprite name=\"light-element\">Light<sprite name=\"light-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.dark-resistance-tooltip",
+      "value": "Reduces damage from <sprite name=\"dark-element\">Darkness<sprite name=\"dark-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.fire-resistance-tooltip",
+      "value": "Reduces damage from <sprite name=\"fire-element\">Fire<sprite name=\"fire-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.earth-resistance-tooltip",
+      "value": "Reduces damage from <sprite name=\"earth-element\">Earth<sprite name=\"earth-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.ice-resistance-tooltip",
+      "value": "Reduces damage from <sprite name=\"ice-element\">Ice<sprite name=\"ice-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.physical-resistance-tooltip",
+      "value": "Reduces damage from <sprite name=\"physical-element\">physical<sprite name=\"physical-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.power-header",
+      "value": "Power"
+    },
+    {
+      "key": "characteristic-view.light-power-tooltip",
+      "value": "Increases damage dealt by <sprite name=\"light-element\">Light<sprite name=\"light-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.dark-power-tooltip",
+      "value": "Increases damage dealt by <sprite name=\"dark-element\">Dark<sprite name=\"dark-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.fire-power-tooltip",
+      "value": "Increases damage dealt by <sprite name=\"fire-element\">Fire<sprite name=\"fire-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.earth-power-tooltip",
+      "value": "Increases damage dealt by <sprite name=\"earth-element\">Earth<sprite name=\"earth-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.ice-power-tooltip",
+      "value": "Increases damage dealt by <sprite name=\"ice-element\">Ice<sprite name=\"ice-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.physical-power-tooltip",
+      "value": "Increases damage dealt by <sprite name=\"physical-element\">physical<sprite name=\"physical-element\"> attacks."
+    },
+    {
+      "key": "characteristic-view.penetration-header",
+      "value": "Penetration"
+    },
+    {
+      "key": "characteristic-view.light-penetration-tooltip",
+      "value": "Ignores part of the target's <sprite name=\"light-element\">Light<sprite name=\"light-element\"> Resistance."
+    },
+    {
+      "key": "characteristic-view.dark-penetration-tooltip",
+      "value": "Ignores part of the target's <sprite name=\"dark-element\">Dark<sprite name=\"dark-element\"> Resistance."
+    },
+    {
+      "key": "characteristic-view.fire-penetration-tooltip",
+      "value": "Ignores part of the target's <sprite name=\"fire-element\">Fire<sprite name=\"fire-element\"> Resistance."
+    },
+    {
+      "key": "characteristic-view.earth-penetration-tooltip",
+      "value": "Ignores part of the target's <sprite name=\"earth-element\">Earth<sprite name=\"earth-element\"> Resistance."
+    },
+    {
+      "key": "characteristic-view.ice-penetration-tooltip",
+      "value": "Ignores part of the target's <sprite name=\"ice-element\">Ice<sprite name=\"ice-element\"> Resistance."
+    },
+    {
+      "key": "characteristic-view.physical-penetration-tooltip",
+      "value": "Ignores part of the target's <sprite name=\"physical-element\">Physical<sprite name=\"physical-element\"> Resistance."
+    },
+    {
+      "key": "characteristic-view.utility-header",
+      "value": "Utility"
+    },
+    {
+      "key": "characteristic-view.life-steal-tooltip",
+      "value": "Restores health based on damage dealt."
+    },
+    {
+      "key": "characteristic-view.critical-chance-tooltip",
+      "value": "Increases the chance to deal critical damage."
+    },
+    {
+      "key": "characteristic-view.move-speed-tooltip",
+      "value": "Increases movement speed."
+    },
+    {
+      "key": "characteristic-view.cooldown-reduction-tooltip",
+      "value": "Reduces skill cooldowns."
+    },
+    {
+      "key": "characteristic-view.block-chance-tooltip",
+      "value": "Increases the chance to block incoming attacks."
+    },
+    {
+      "key": "characteristic-view.lucky-tooltip",
+      "value": "Increases the chance of favorable random outcomes."
+    },
+    {
+      "key": "chat-view.chat-header",
+      "value": "Chatting"
+    },
+    {
+      "key": "crafting-view.search-placeholder",
+      "value": "Search for item recipe..."
+    },
+    {
+      "key": "create-session-view.allowed-types-label",
+      "value": "Allowed items:"
+    },
+    {
+      "key": "create-session-view.create-session-header",
+      "value": "Create Session"
+    },
+    {
+      "key": "create-session-view.class-guidance-header",
+      "value": "Choose your \ncharacter class!"
+    },
+    {
+      "key": "create-session-view.class-guidance-subtitle",
+      "value": "If you found yourself in a medieval land plagued by mutant mushrooms, what kind of warrior would you become? Choose the character class that suits you best! (Hover over each option to discover their detail.)"
+    },
+    {
+      "key": "create-session-view.default-items-label",
+      "value": "Default items:"
+    },
+    {
+      "key": "create-session-view.item-header",
+      "value": "Starter pack"
+    },
+    {
+      "key": "create-session-view.name-header",
+      "value": "Name"
+    },
+    {
+      "key": "create-session-view.name-required-toast",
+      "value": "Enter a name for your character"
+    },
+    {
+      "key": "create-session-view.name-placeholder",
+      "value": "Character name"
+    },
+    {
+      "key": "create-session-view.confirm-btn",
+      "value": "Create"
+    },
+    {
+      "key": "create-session-view.create-success-toast",
+      "value": "Session created successfully!"
+    },
+    {
+      "key": "currency-shop-view.currency-shop-header",
+      "value": "Currency shop"
+    },
+    {
+      "key": "cursor-message.not-enough-energy",
+      "value": "Not enough energy"
+    },
+    {
+      "key": "customize-view.submit-btn",
+      "value": "Submit"
+    },
+    {
+      "key": "customize-view.name-placeholder",
+      "value": "Name"
+    },
+    {
+      "key": "customize-view.name-header",
+      "value": "Name"
+    },
+    {
+      "key": "customize-view.dob-day-placeholder",
+      "value": "Day"
+    },
+    {
+      "key": "customize-view.dob-month-placeholder",
+      "value": "Month"
+    },
+    {
+      "key": "customize-view.dob-year-placeholder",
+      "value": "Year"
+    },
+    {
+      "key": "customize-view.dob-header",
+      "value": "Birthdate"
+    },
+    {
+      "key": "customize-view.old-password-placeholder",
+      "value": "Old password"
+    },
+    {
+      "key": "customize-view.old-password-header",
+      "value": "Old password"
+    },
+    {
+      "key": "customize-view.new-password-header",
+      "value": "New password"
+    },
+    {
+      "key": "customize-view.confirm-password-header",
+      "value": "Confirm new password"
+    },
+    {
+      "key": "customize-view.profile-tab",
+      "value": "Profile"
+    },
+    {
+      "key": "customize-view.appearance-tab",
+      "value": "Appearance"
+    },
+    {
+      "key": "customize-view.password-tab",
+      "value": "Password"
+    },
+    {
+      "key": "customize-view.gender-header",
+      "value": "Gender"
+    },
+    {
+      "key": "customize-view.skin-color-header",
+      "value": "Skin color"
+    },
+    {
+      "key": "customize-view.hair-header",
+      "value": "Hair"
+    },
+    {
+      "key": "customize-view.shirt-header",
+      "value": "Shirt"
+    },
+    {
+      "key": "customize-view.pant-header",
+      "value": "Pants"
+    },
+    {
+      "key": "customize-view.shoe-header",
+      "value": "Shoes"
+    },
+    {
+      "key": "customize-view.accessory-header",
+      "value": "Accessory"
+    },
+    {
+      "key": "customize-view.layer-none",
+      "value": "None"
+    },
+    {
+      "key": "customize-view.new-password-placeholder",
+      "value": "New password"
+    },
+    {
+      "key": "customize-view.confirm-password-placeholder",
+      "value": "Confirm new password"
+    },
+    {
+      "key": "customize-view.profile-invalid-toast",
+      "value": "Please enter a name and a valid date of birth."
+    },
+    {
+      "key": "customize-view.profile-success-toast",
+      "value": "Profile updated successfully!"
+    },
+    {
+      "key": "customize-view.appearance-success-toast",
+      "value": "Appearance updated successfully!"
+    },
+    {
+      "key": "customize-view.password-required-toast",
+      "value": "Please fill in every password field."
+    },
+    {
+      "key": "customize-view.password-mismatch-toast",
+      "value": "The new passwords do not match."
+    },
+    {
+      "key": "customize-view.password-success-toast",
+      "value": "Password changed successfully!"
+    },
+    {
       "key": "domain.characteristic-instance.not-a-core-attribute",
       "value": "Game data error. Please try again later."
     },
@@ -1237,22 +1321,6 @@
       "value": "Could not save your request. Please try again later."
     },
     {
-      "key": "domain.user-transaction.invalid-bundle-id",
-      "value": "Could not save your request. Please try again later."
-    },
-    {
-      "key": "domain.user-transaction.invalid-status-transition",
-      "value": "This transaction cannot be updated."
-    },
-    {
-      "key": "domain.user-transaction.invalid-user-id",
-      "value": "Could not save your request. Please try again later."
-    },
-    {
-      "key": "domain.user-transaction.paid-amount-mismatch",
-      "value": "The paid amount does not match the bundle price."
-    },
-    {
       "key": "domain.user.account-deactivated",
       "value": "This account has been deactivated."
     },
@@ -1297,6 +1365,34 @@
       "value": "This account has no password. Please sign in with Google."
     },
     {
+      "key": "domain.user.wrong-current-password",
+      "value": "Your current password is incorrect."
+    },
+    {
+      "key": "domain.user.same-password",
+      "value": "The new password must be different from the current one."
+    },
+    {
+      "key": "domain.user.role-invalid",
+      "value": "The role is invalid."
+    },
+    {
+      "key": "domain.user-transaction.invalid-bundle-id",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "domain.user-transaction.invalid-status-transition",
+      "value": "This transaction cannot be updated."
+    },
+    {
+      "key": "domain.user-transaction.invalid-user-id",
+      "value": "Could not save your request. Please try again later."
+    },
+    {
+      "key": "domain.user-transaction.paid-amount-mismatch",
+      "value": "The paid amount does not match the bundle price."
+    },
+    {
       "key": "domain.world.entity-instance-not-found-on-moved",
       "value": "Game data error. Please try again later."
     },
@@ -1311,6 +1407,10 @@
     {
       "key": "domain.world.room-spatial-not-found-on-entity-moved",
       "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "gallery-view.gallery-header",
+      "value": "Mushroom gallery"
     },
     {
       "key": "infrastructure.ai-cache.duplicate-ai-component",
@@ -1555,6 +1655,414 @@
     {
       "key": "infrastructure.world-loop-service.unhandle-exception",
       "value": "Something went wrong. Please try again later."
+    },
+    {
+      "key": "introduction-view.next-btn",
+      "value": "Continue"
+    },
+    {
+      "key": "introduction-view.description-txt",
+      "value": "A game developed as part of the graduation thesis at FPT University's Ho Chi Minh City campus."
+    },
+    {
+      "key": "introduction-view.copyright-header-txt",
+      "value": "Copyright 2026 Blue Cat Studio. All Rights Reserved."
+    },
+    {
+      "key": "introduction-view.copyright-description-txt",
+      "value": "Developed by Team GFA26SE50."
+    },
+    {
+      "key": "introduction-view.disclaimer-txt",
+      "value": "Mushrooms in this game are inspired by and adapted from real species, their information may not be fully accurate."
+    },
+    {
+      "key": "item-type.Material",
+      "value": "Material"
+    },
+    {
+      "key": "item-type.Consumable",
+      "value": "Food"
+    },
+    {
+      "key": "item-type.Placeable",
+      "value": "Decoration"
+    },
+    {
+      "key": "item-type.RangedWeapon",
+      "value": "Ranged weapon"
+    },
+    {
+      "key": "item-type.MeleeWeapon",
+      "value": "Melee weapon"
+    },
+    {
+      "key": "item-type.ThrowableWeapon",
+      "value": "Throwable weapon"
+    },
+    {
+      "key": "item-type.HeavyWeapon",
+      "value": "Heavy weapon"
+    },
+    {
+      "key": "item-type.MagicWeapon",
+      "value": "Magic weapon"
+    },
+    {
+      "key": "item-type.Equippable",
+      "value": "Equipment"
+    },
+    {
+      "key": "list-session-view.list-session-header",
+      "value": "Game Session"
+    },
+    {
+      "key": "list-session-view.create-session-btn",
+      "value": "Create New"
+    },
+    {
+      "key": "main-menu-view.sessions-btn",
+      "value": "My Sessions"
+    },
+    {
+      "key": "main-menu-view.sign-in-btn",
+      "value": "Sign In"
+    },
+    {
+      "key": "main-menu-view.sign-up-btn",
+      "value": "Sign Up"
+    },
+    {
+      "key": "main-menu-view.setting-btn",
+      "value": "Setting"
+    },
+    {
+      "key": "main-menu-view.quit-btn",
+      "value": "Quit"
+    },
+    {
+      "key": "main-menu-view.instagram-tooltip",
+      "value": "Follow our Instagram!"
+    },
+    {
+      "key": "main-menu-view.facebook-tooltip",
+      "value": "Follow our Facebook!"
+    },
+    {
+      "key": "main-menu-view.tiktok-tooltip",
+      "value": "Follow our Tiktok!"
+    },
+    {
+      "key": "main-menu-view.discord-tooltip",
+      "value": "Join our Discord!"
+    },
+    {
+      "key": "main-menu-view.youtube-tooltip",
+      "value": "Subscribe our Youtube!"
+    },
+    {
+      "key": "notification-view.notification-header",
+      "value": "Notification"
+    },
+    {
+      "key": "party.removed.left",
+      "value": "You left the party."
+    },
+    {
+      "key": "party.removed.kicked",
+      "value": "You were kicked from the party."
+    },
+    {
+      "key": "party.removed.wiped",
+      "value": "Your party was wiped out."
+    },
+    {
+      "key": "party.removed.cleared",
+      "value": "Run cleared!"
+    },
+    {
+      "key": "party.removed.disbanded",
+      "value": "The party was disbanded."
+    },
+    {
+      "key": "player.level-up",
+      "value": "Level up! You are now level {0}."
+    },
+    {
+      "key": "quest-item.reward-header",
+      "value": "Rewards"
+    },
+    {
+      "key": "quest-progress-item.reward-header",
+      "value": "Rewards"
+    },
+    {
+      "key": "quest-view.identification-btn",
+      "value": "Identifying challenge"
+    },
+    {
+      "key": "quest-view.shooting-btn",
+      "value": "Shooting challenge"
+    },
+    {
+      "key": "quest-view.category-btn",
+      "value": "Categorizing challenge"
+    },
+    {
+      "key": "quest-view.quest-header",
+      "value": "Quest"
+    },
+    {
+      "key": "report-view.report-header",
+      "value": "Report"
+    },
+    {
+      "key": "report-view.description-placeholder",
+      "value": "Enter description. . ."
+    },
+    {
+      "key": "report-view.send-btn",
+      "value": "Send"
+    },
+    {
+      "key": "run-hud.level",
+      "value": "Level {0}/{1}"
+    },
+    {
+      "key": "run-hud.bosses",
+      "value": "Bosses left: {0}"
+    },
+    {
+      "key": "run-hud.exit-open",
+      "value": "Exit open"
+    },
+    {
+      "key": "run-hud.exit-countdown",
+      "value": "Leaving in {0:0.0}s"
+    },
+    {
+      "key": "run-hud.downed",
+      "value": "You are down. Wait for a teammate."
+    },
+    {
+      "key": "run-hud.revive",
+      "value": "Reviving: {0:0.0}s"
+    },
+    {
+      "key": "session-entry.class-label",
+      "value": "Class:"
+    },
+    {
+      "key": "session-entry.created",
+      "value": "Created:"
+    },
+    {
+      "key": "session-entry.saved",
+      "value": "Last saved:"
+    },
+    {
+      "key": "session-entry.new-badge",
+      "value": "NEW"
+    },
+    {
+      "key": "setting-view.locale-header",
+      "value": "Languages setting"
+    },
+    {
+      "key": "setting-view.sound-header",
+      "value": "Sounds setting"
+    },
+    {
+      "key": "setting-view.music-sound-tooltip",
+      "value": "Music sound"
+    },
+    {
+      "key": "setting-view.ambient-sound-tooltip",
+      "value": "Ambient sound"
+    },
+    {
+      "key": "setting-view.ui-sound-tooltip",
+      "value": "UI sound"
+    },
+    {
+      "key": "setting-view.music-play-tooltip",
+      "value": "On/Off music"
+    },
+    {
+      "key": "setting-view.screen-header",
+      "value": "Screens setting"
+    },
+    {
+      "key": "setting-view.screen-size-tooltip",
+      "value": "Screen size"
+    },
+    {
+      "key": "setting-view.screen-size-opt-small",
+      "value": "Small"
+    },
+    {
+      "key": "setting-view.screen-size-opt-medium",
+      "value": "Medium"
+    },
+    {
+      "key": "setting-view.screen-size-opt-full",
+      "value": "Fullscreen"
+    },
+    {
+      "key": "setting-view.screen-effect-tooltip",
+      "value": "Screen effect"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-leaf",
+      "value": "Leaves"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-flower",
+      "value": "Flowers"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-mushroom",
+      "value": "Mushrooms"
+    },
+    {
+      "key": "setting-view.screen-effect-opt-none",
+      "value": "None"
+    },
+    {
+      "key": "setting-view.back-to-menu-header",
+      "value": "Back to Menu"
+    },
+    {
+      "key": "setting-view.back-to-menu-btn",
+      "value": "Back to Menu"
+    },
+    {
+      "key": "sign-in-view.sign-in-header",
+      "value": "Sign In"
+    },
+    {
+      "key": "sign-in-view.email-header",
+      "value": "Email"
+    },
+    {
+      "key": "sign-in-view.email-placeholder",
+      "value": "Enter email"
+    },
+    {
+      "key": "sign-in-view.password-header",
+      "value": "Password"
+    },
+    {
+      "key": "sign-in-view.password-placeholder",
+      "value": "Enter password"
+    },
+    {
+      "key": "sign-in-view.sign-in-btn",
+      "value": "Sign In"
+    },
+    {
+      "key": "sign-in-view.google-auth-tooltip",
+      "value": "Sign in with Google"
+    },
+    {
+      "key": "sign-up-view.sign-up-header",
+      "value": "Sign Up"
+    },
+    {
+      "key": "sign-up-view.email-header",
+      "value": "Email"
+    },
+    {
+      "key": "sign-up-view.email-placeholder",
+      "value": "Enter email"
+    },
+    {
+      "key": "sign-up-view.password-header",
+      "value": "Password"
+    },
+    {
+      "key": "sign-up-view.password-placeholder",
+      "value": "Enter password"
+    },
+    {
+      "key": "sign-up-view.name-header",
+      "value": "Name"
+    },
+    {
+      "key": "sign-up-view.name-placeholder",
+      "value": "Enter name"
+    },
+    {
+      "key": "sign-up-view.sign-up-btn",
+      "value": "Sign Up"
+    },
+    {
+      "key": "song.song-label",
+      "value": "Play song:"
+    },
+    {
+      "key": "song.song-1",
+      "value": "Summer <sprite name=\"summer-season\">"
+    },
+    {
+      "key": "song.song-2",
+      "value": "Spring <sprite name=\"spring-season\">"
+    },
+    {
+      "key": "song.song-3",
+      "value": "Winter <sprite name=\"winter-season\">"
+    },
+    {
+      "key": "song.song-4",
+      "value": "Autumn <sprite name=\"autumn-season\">"
+    },
+    {
+      "key": "travel-board-view.travel-board-header",
+      "value": "Travel board"
+    },
+    {
+      "key": "travel-board-view.create-party-btn",
+      "value": "Create party"
+    },
+    {
+      "key": "travel-board-view.join-party-btn",
+      "value": "Join"
+    },
+    {
+      "key": "travel-board-view.leave-party-btn",
+      "value": "Leave party"
+    },
+    {
+      "key": "travel-board-view.start-run-btn",
+      "value": "Start run"
+    },
+    {
+      "key": "travel-board-view.kick-btn",
+      "value": "Kick"
+    },
+    {
+      "key": "travel-board-view.code-placeholder",
+      "value": "6-digit code"
+    },
+    {
+      "key": "travel-board-view.party-summary",
+      "value": "{0} · level {1}/{2} · {3}/{4} players"
+    },
+    {
+      "key": "travel-board-view.member-line",
+      "value": "Lv {0}{1}{2}"
+    },
+    {
+      "key": "travel-board-view.member-owner",
+      "value": " (owner)"
+    },
+    {
+      "key": "travel-board-view.member-offline",
+      "value": " · offline"
+    },
+    {
+      "key": "version-label.label",
+      "value": "Version"
     }
   ]
 }

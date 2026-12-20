@@ -21,6 +21,7 @@ namespace Assets.Source.Core
         [SerializeField] private CursorCatalogSO cursorCatalog;
         [SerializeField] private EntityCatalogSO entityCatalog;
         [SerializeField] private ItemCatalogSO itemCatalog;
+        [SerializeField] private AppearanceLayerCatalogSO appearanceLayerCatalog;
 
         [Header("Prefabs")]
         [SerializeField] private LocalView localPrefab;
@@ -81,7 +82,7 @@ namespace Assets.Source.Core
             ServiceProvider.Register<DefinitionService>(definitionService);
 
             // Entity service
-            var entityService = new EntityService(entityCatalog, itemCatalog, localPrefab, entityPrefab);
+            var entityService = new EntityService(entityCatalog, itemCatalog, appearanceLayerCatalog, localPrefab, entityPrefab);
             ServiceProvider.Register<EntityService>(entityService);
 
             // Game service
@@ -103,6 +104,10 @@ namespace Assets.Source.Core
             // Player service
             var playerService = new PlayerService();
             ServiceProvider.Register<PlayerService>(playerService);
+
+            // Party service
+            var partyService = new PartyService();
+            ServiceProvider.Register<PartyService>(partyService);
 
             // Quest service
             var questService = new QuestService();

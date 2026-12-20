@@ -37,7 +37,10 @@ MonoBehaviour:
   - id: witch
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: e5db1a58814f8fd488524df3015c2dac, type: 2}
-  - id: warrior
+  - id: knight
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 5931b7e4fc0b6f547aca0b8a78f7c6d3, type: 2}
+  - id: berserker
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 5931b7e4fc0b6f547aca0b8a78f7c6d3, type: 2}
   - id: bow-wooden-projectile
@@ -124,3 +127,21 @@ MonoBehaviour:
   - id: coprinus-comatus-projectile
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 6d7058c287de53b4ebf52e3325d05fa0, type: 2}
+  - id: staff-ice-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 86eab11420e54274bbe5ec79ad383508, type: 2}
+  - id: staff-heal-projectile
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 84d77dd97979c1b4a84dea4d2cff734b, type: 2}
+  - id: knight
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}
+  - id: witch
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}
+  - id: archer
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}
+  - id: berserker
+    icon: {fileID: 0}
+    animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}

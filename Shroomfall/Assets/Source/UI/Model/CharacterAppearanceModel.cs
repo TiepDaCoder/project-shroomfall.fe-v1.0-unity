@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using Assets.Source.Data;
+using UnityEngine;
 
 namespace Assets.Source.UI.Model
 {
@@ -7,6 +8,7 @@ namespace Assets.Source.UI.Model
         #region Attributes
         public string SkinID;
         public Color SkinColor;
+        public string[] LayerIDs = new string[AppearanceLayerCatalogSO.LayerCount];
         #endregion
 
         #region Properties
@@ -15,7 +17,9 @@ namespace Assets.Source.UI.Model
         #region Methods
         public CharacterAppearanceModel Clone()
         {
-            return (CharacterAppearanceModel)MemberwiseClone();
+            var clone = (CharacterAppearanceModel)MemberwiseClone();
+            clone.LayerIDs = (string[])LayerIDs.Clone();
+            return clone;
         }
         #endregion
     }

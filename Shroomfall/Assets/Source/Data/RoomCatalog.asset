@@ -16,21 +16,72 @@ MonoBehaviour:
   - id: tutorial-room
     icon: {fileID: 0}
     roomPrefab: {fileID: 7468768719126800074, guid: 7d1522de19177e5448f344e4d1eecde7, type: 3}
+    playerClassId: 
   - id: witch-house
     icon: {fileID: 3137622165845021295, guid: 1312181b2c9b950489cb7612ad68f850, type: 3}
     roomPrefab: {fileID: 5221842360051744863, guid: f9ed32ad5bcc43445b3e638a191961b3, type: 3}
-  - id: forest
-    icon: {fileID: 0}
-    roomPrefab: {fileID: 6056241005994587341, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+    playerClassId: witch
+  - id: archer-house
+    icon: {fileID: -244965137488219132, guid: 1312181b2c9b950489cb7612ad68f850, type: 3}
+    roomPrefab: {fileID: 4025696416574979559, guid: a6288d8ae8ca9464997bdf23e26a7ef9, type: 3}
+    playerClassId: archer
+  - id: knight-house
+    icon: {fileID: 4310668825853729971, guid: 1312181b2c9b950489cb7612ad68f850, type: 3}
+    roomPrefab: {fileID: 4848422789212327576, guid: d0bd2b2aa2f57cc4d80b3ddeaf1667b1, type: 3}
+    playerClassId: knight
+  - id: berserker-house
+    icon: {fileID: 5500610875451111999, guid: 1312181b2c9b950489cb7612ad68f850, type: 3}
+    roomPrefab: {fileID: 2674581142151710330, guid: 0cf0d33d307aed04897320a8e81c7444, type: 3}
+    playerClassId: berserker
   - id: village
     icon: {fileID: 0}
     roomPrefab: {fileID: 5221842360051744863, guid: 6036acd18ee9a284c812848d2cea490f, type: 3}
+    playerClassId: 
   - id: grocery
     icon: {fileID: 0}
     roomPrefab: {fileID: 1162714515473309222, guid: 0cf47a2a8518eb241a0c7f2ddd76f6a4, type: 3}
+    playerClassId: 
   - id: guild
     icon: {fileID: 0}
     roomPrefab: {fileID: 2507450054868275398, guid: 959697629fbe5234da3a4ad864b10716, type: 3}
+    playerClassId: 
   - id: tarvern
     icon: {fileID: 0}
     roomPrefab: {fileID: 7326537660610598808, guid: 24802727c16fa0d489f8269bb9d555c6, type: 3}
+    playerClassId: 
+  - id: forest
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 6056241005994587341, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+    playerClassId: 
+  - id: forest-deepwood
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 6261191732556027638, guid: 30fd1f0e770418e4ca12e2cdc9da0eda, type: 3}
+    playerClassId: 
+  - id: forest-mossy-hollow
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 3061981140868151188, guid: 1b815e96dc5fe5a4981753081f3ec838, type: 3}
+    playerClassId: 
+  - id: village-outskirts
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 4493447470409072969, guid: 0b814213e09ea6a4ebcc151ed955add2, type: 3}
+    playerClassId: 
+  - id: village-market
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 3240801596728185953, guid: d7604012a199a9942b7cf0fc0d39dadc, type: 3}
+    playerClassId: 
+  - id: village-mill
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 2256060913632097891, guid: 04e3d08d57bd5e949a9098893ee2cc61, type: 3}
+    playerClassId: 
+  - id: castle-gate
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 2256060913632097891, guid: fb369e6d388f49b4884de54d06c49e2e, type: 3}
+    playerClassId: 
+  - id: castle-courtyard
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 1111332426957036572, guid: dd8e5740cd522384cb31b6c3deae5c05, type: 3}
+    playerClassId: 
+  - id: castle-throne-hall
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 5218596159689814953, guid: c923da5412627f14a85155af123c7532, type: 3}
+    playerClassId: 

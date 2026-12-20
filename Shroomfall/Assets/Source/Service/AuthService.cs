@@ -120,6 +120,20 @@ namespace Assets.Source.Service
             gameService.Start();
         }
 
+        public async Task ChangePasswordAsync(
+            string currentPassword,
+            string newPassword)
+        {
+            var dto = new ChangePasswordDTO
+            {
+                CurrentPassword = currentPassword,
+                NewPassword = newPassword,
+            };
+
+            await HttpCaller.PutAsync<ChangePasswordDTO, VoidResponse>(
+                $"{Configuration.IDENTITY_CONTROLLER}password", dto);
+        }
+
         public async Task<bool> Refresh()
         {
             try

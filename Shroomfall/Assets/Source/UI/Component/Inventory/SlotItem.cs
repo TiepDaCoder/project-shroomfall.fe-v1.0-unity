@@ -1,4 +1,6 @@
-﻿using Assets.Source.Data;
+﻿using Assets.Source.Core;
+using Assets.Source.Data;
+using Assets.Source.Service;
 using Contract.DTO.Definition.MetaDomain;
 using Contract.DTO.Runtime.MetaDomain;
 using Contract.Enum.MetaDomain.Item;
@@ -23,6 +25,7 @@ namespace Assets.Source.UI.Component.Inventory
         [SerializeField] private NumberImageRenderer quantityRenderer;
         [SerializeField] private Image durabilityBar;
         [SerializeField] private GameObject durabilityContainer;
+        [SerializeField] private Image cooldownOverlay;
 
         [SerializeField] private ItemCatalogSO itemCatalog;
         [SerializeField] private Sprite lowQuality;
@@ -32,6 +35,7 @@ namespace Assets.Source.UI.Component.Inventory
         private CanvasGroup canvasGroup;
         private RectTransform rectTransform;
         private Transform originalParent;
+        private PlayerService playerService;
         #endregion
 
         #region Properties
@@ -45,6 +49,26 @@ namespace Assets.Source.UI.Component.Inventory
         {
             canvasGroup = GetComponent<CanvasGroup>();
             rectTransform = GetComponent<RectTransform>();
+            playerService = ServiceProvider.Get<PlayerService>();
+
+            if (cooldownOverlay != null)
+            {
+                cooldownOverlay.type = Image.Type.Filled;
+                cooldownOverlay.fillMethod = Image.FillMethod.Vertical;
+                cooldownOverlay.fillOrigin = (int)Image.OriginVertical.Top;
+                cooldownOverlay.raycastTarget = false; // never block drag or click
+            }
+        }
+
+        void Update()
+        {
+            if (cooldownOverlay == null)
+                return;
+
+            // Read by item id, so the overlay follows the item to any slot
+            float fraction = playerService != null && Item != null ? playerService.GetCooldownFraction(Item.ID) : 0f;
+            cooldownOverlay.fillAmount = fraction;
+            cooldownOverlay.enabled = fraction > 0f;
         }
 
         public void Bind(

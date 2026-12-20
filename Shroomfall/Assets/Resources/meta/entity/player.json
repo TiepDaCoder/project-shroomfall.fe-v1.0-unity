@@ -1,11 +1,18 @@
 [
   {
-    "Id": "warrior",
+    "Id": "knight",
     "Type": 3,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.knight.name",
+        "DescriptionKey": "entity.knight.description"
+      },
+      "IconID": "knight"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
-        "EntityDefinitionID": "warrior",
+        "EntityDefinitionID": "knight",
         "CollisionRole": 0,
         "ShapeType": 1,
         "Width": 0.8,
@@ -17,7 +24,399 @@
       },
       {
         "ComponentType": "CharacteristicDefinitionDTO",
-        "EntityDefinitionID": "warrior",
+        "EntityDefinitionID": "knight",
+        "AttributeValues": [
+          {
+            "Type": 0,
+            "BaseValue": 240,
+            "Min": 0,
+            "Max": 240,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 1,
+            "BaseValue": 200,
+            "Min": 0,
+            "Max": 200,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 11,
+            "BaseValue": 10,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 12,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 13,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 14,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 15,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 16,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 17,
+            "BaseValue": 2.8,
+            "Min": 0,
+            "Max": 9999,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 18,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 19,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 20,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 21,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 22,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 23,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 24,
+            "BaseValue": 0.15,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 25,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 26,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 27,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 28,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 29,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 30,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 31,
+            "BaseValue": 0,
+            "Min": -1,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 32,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 33,
+            "BaseValue": 0,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          },
+          {
+            "Type": 34,
+            "BaseValue": 0.1,
+            "Min": 0,
+            "Max": 1,
+            "AttributeGrowthValues": [
+              {
+                "Level": 1,
+                "GrowthValue": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ComponentType": "InventoryDefinitionDTO",
+        "EntityDefinitionID": "knight",
+        "SlotCount": 94,
+        "DefaultItems": [
+          {
+            "DefinitionID": "sword-iron",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "bar-gold",
+            "Amount": 10,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "cooked-chicken",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "potion-health",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "potion-energy",
+            "Amount": 1,
+            "Quality": 0
+          }
+        ],
+        "AllowedItemTypes": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8
+        ]
+      },
+      {
+        "ComponentType": "AppearanceDefinitionDTO",
+        "EntityDefinitionID": "knight",
+        "SkinColor": {
+          "H": 0,
+          "S": 0,
+          "V": 1
+        }
+      }
+    ]
+  },
+  {
+    "Id": "berserker",
+    "Type": 3,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.berserker.name",
+        "DescriptionKey": "entity.berserker.description"
+      },
+      "IconID": "berserker"
+    },
+    "Components": [
+      {
+        "ComponentType": "CollisionDefinitionDTO",
+        "EntityDefinitionID": "berserker",
+        "CollisionRole": 0,
+        "ShapeType": 1,
+        "Width": 0.8,
+        "Height": 0.4,
+        "Radius": 0,
+        "IsBlocking": true,
+        "OffsetX": 0,
+        "OffsetY": 0.2
+      },
+      {
+        "ComponentType": "CharacteristicDefinitionDTO",
+        "EntityDefinitionID": "berserker",
         "AttributeValues": [
           {
             "Type": 0,
@@ -117,7 +516,7 @@
           },
           {
             "Type": 17,
-            "BaseValue": 2.5,
+            "BaseValue": 2.6,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [
@@ -129,7 +528,7 @@
           },
           {
             "Type": 18,
-            "BaseValue": 0,
+            "BaseValue": 0.15,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -213,7 +612,7 @@
           },
           {
             "Type": 25,
-            "BaseValue": 0.20,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -273,7 +672,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.9,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -297,7 +696,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0,
+            "BaseValue": 0.1,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -309,7 +708,7 @@
           },
           {
             "Type": 33,
-            "BaseValue": 0,
+            "BaseValue": 0.2,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -335,84 +734,47 @@
       },
       {
         "ComponentType": "InventoryDefinitionDTO",
-        "EntityDefinitionID": "warrior",
+        "EntityDefinitionID": "berserker",
         "SlotCount": 94,
         "DefaultItems": [
           {
-            "DefinitionID": "wood",
-            "Amount": 50,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "stone",
-            "Amount": 30,
+            "DefinitionID": "mallet-wooden",
+            "Amount": 1,
             "Quality": 0
           },
           {
-            "DefinitionID": "ore-iron",
+            "DefinitionID": "bar-gold",
             "Amount": 10,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "bar-iron",
-            "Amount": 5,
-            "Quality": 2
-          },
-          {
-            "DefinitionID": "sword-iron",
-            "Amount": 1,
-            "Quality": 2
-          },
-          {
-            "DefinitionID": "bow-wooden",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "bomb-ice",
-            "Amount": 5,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "iron-head",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "iron-chestplate",
-            "Amount": 1,
-            "Quality": 2
-          },
-          {
-            "DefinitionID": "iron-pant",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "iron-shoe",
-            "Amount": 1,
             "Quality": 0
           },
           {
-            "DefinitionID": "stone-furnace",
+            "DefinitionID": "cooked-chicken",
             "Amount": 1,
-            "Quality": 1
+            "Quality": 0
           },
           {
             "DefinitionID": "potion-health",
-            "Amount": 5,
-            "Quality": 1
+            "Amount": 1,
+            "Quality": 0
           },
           {
             "DefinitionID": "potion-energy",
-            "Amount": 3,
-            "Quality": 1
+            "Amount": 1,
+            "Quality": 0
           }
+        ],
+        "AllowedItemTypes": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          8
         ]
       },
       {
         "ComponentType": "AppearanceDefinitionDTO",
-        "EntityDefinitionID": "warrior",
+        "EntityDefinitionID": "berserker",
         "SkinColor": {
           "H": 0,
           "S": 0,
@@ -424,6 +786,13 @@
   {
     "Id": "archer",
     "Type": 3,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.archer.name",
+        "DescriptionKey": "entity.archer.description"
+      },
+      "IconID": "archer"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
@@ -443,9 +812,9 @@
         "AttributeValues": [
           {
             "Type": 0,
-            "BaseValue": 200,
+            "BaseValue": 160,
             "Min": 0,
-            "Max": 200,
+            "Max": 160,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -467,7 +836,7 @@
           },
           {
             "Type": 11,
-            "BaseValue": 18,
+            "BaseValue": 8,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [
@@ -551,7 +920,7 @@
           },
           {
             "Type": 18,
-            "BaseValue": 0,
+            "BaseValue": 0.1,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -611,7 +980,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -695,7 +1064,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -719,7 +1088,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -731,7 +1100,7 @@
           },
           {
             "Type": 33,
-            "BaseValue": 0,
+            "BaseValue": 0.1,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -761,75 +1130,38 @@
         "SlotCount": 94,
         "DefaultItems": [
           {
-            "DefinitionID": "wood",
-            "Amount": 50,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "stone",
-            "Amount": 30,
+            "DefinitionID": "bow-wooden",
+            "Amount": 1,
             "Quality": 0
           },
           {
-            "DefinitionID": "ore-copper",
+            "DefinitionID": "bar-gold",
             "Amount": 10,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "bar-copper",
-            "Amount": 5,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "sword-copper",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "bow-wooden",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "bomb-ice",
-            "Amount": 5,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "copper-head",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "copper-chestplate",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "copper-pant",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "copper-shoe",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "wooden-chair",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "apple",
-            "Amount": 5,
-            "Quality": 1
+            "Quality": 0
           },
           {
             "DefinitionID": "banana",
-            "Amount": 3,
-            "Quality": 1
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "potion-health",
+            "Amount": 1,
+            "Quality": 0
+          },
+          {
+            "DefinitionID": "potion-energy",
+            "Amount": 1,
+            "Quality": 0
           }
+        ],
+        "AllowedItemTypes": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          8
         ]
       },
       {
@@ -846,6 +1178,13 @@
   {
     "Id": "witch",
     "Type": 3,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "entity.witch.name",
+        "DescriptionKey": "entity.witch.description"
+      },
+      "IconID": "witch"
+    },
     "Components": [
       {
         "ComponentType": "CollisionDefinitionDTO",
@@ -865,9 +1204,9 @@
         "AttributeValues": [
           {
             "Type": 0,
-            "BaseValue": 200,
+            "BaseValue": 160,
             "Min": 0,
-            "Max": 200,
+            "Max": 160,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -949,7 +1288,7 @@
           },
           {
             "Type": 16,
-            "BaseValue": 25,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [
@@ -961,7 +1300,7 @@
           },
           {
             "Type": 17,
-            "BaseValue": 2.7,
+            "BaseValue": 2.8,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [
@@ -1021,7 +1360,7 @@
           },
           {
             "Type": 22,
-            "BaseValue": 0.15,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1117,7 +1456,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.9,
+            "BaseValue": 0.1,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1129,7 +1468,7 @@
           },
           {
             "Type": 31,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1183,75 +1522,38 @@
         "SlotCount": 94,
         "DefaultItems": [
           {
-            "DefinitionID": "wood",
-            "Amount": 50,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "stone",
-            "Amount": 30,
+            "DefinitionID": "staff-ice",
+            "Amount": 1,
             "Quality": 0
           },
           {
-            "DefinitionID": "ore-gold",
-            "Amount": 10,
-            "Quality": 2
-          },
-          {
             "DefinitionID": "bar-gold",
-            "Amount": 5,
-            "Quality": 2
+            "Amount": 10,
+            "Quality": 0
           },
           {
-            "DefinitionID": "sword-gold",
+            "DefinitionID": "apple",
             "Amount": 1,
-            "Quality": 2
+            "Quality": 0
           },
           {
-            "DefinitionID": "bow-wooden",
+            "DefinitionID": "potion-health",
             "Amount": 1,
-            "Quality": 2
+            "Quality": 0
           },
           {
-            "DefinitionID": "dynamite",
-            "Amount": 3,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "gold-head",
+            "DefinitionID": "potion-energy",
             "Amount": 1,
-            "Quality": 2
-          },
-          {
-            "DefinitionID": "gold-chestplate",
-            "Amount": 1,
-            "Quality": 2
-          },
-          {
-            "DefinitionID": "gold-pant",
-            "Amount": 1,
-            "Quality": 2
-          },
-          {
-            "DefinitionID": "gold-shoe",
-            "Amount": 1,
-            "Quality": 2
-          },
-          {
-            "DefinitionID": "wooden-table",
-            "Amount": 1,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "raw-chicken",
-            "Amount": 3,
-            "Quality": 1
-          },
-          {
-            "DefinitionID": "cooked-chicken",
-            "Amount": 3,
-            "Quality": 1
+            "Quality": 0
           }
+        ],
+        "AllowedItemTypes": [
+          0,
+          1,
+          2,
+          5,
+          7,
+          8
         ]
       },
       {

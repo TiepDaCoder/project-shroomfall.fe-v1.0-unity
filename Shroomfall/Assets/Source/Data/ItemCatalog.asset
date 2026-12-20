@@ -14,221 +14,212 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Data.ItemCatalogSO
   items:
   - id: mushroom-dark
-    icon: {fileID: 6944860554716714661, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -8514582450042038532, guid: 44beca5473bee0e4e8d0f74813cb1041, type: 3}
     animatorOverride: {fileID: 0}
   - id: mushroom-light
-    icon: {fileID: -1436737010001919827, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -8759699521975843620, guid: ac931a89756dab1489380717a762e9f0, type: 3}
     animatorOverride: {fileID: 0}
   - id: mushroom-earth
-    icon: {fileID: -3001048234164884728, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 4571316091724111202, guid: b5aec1ed11d4d7640b2752e0ea9a6f9f, type: 3}
     animatorOverride: {fileID: 0}
   - id: mushroom-fire
-    icon: {fileID: -4354388698314454851, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 3354991064297030256, guid: 88221cec9c2e5a243b612effcde3392b, type: 3}
     animatorOverride: {fileID: 0}
   - id: mushroom-ice
-    icon: {fileID: 7062750829779794215, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -6464236952144953111, guid: 6cb08a4aa4d7583498fb04e5dd871615, type: 3}
     animatorOverride: {fileID: 0}
   - id: ore-coal
-    icon: {fileID: 781360877626463372, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -881836448152783630, guid: b78cf9e39f0c97e48923e07998578e0f, type: 3}
     animatorOverride: {fileID: 0}
   - id: ore-copper
-    icon: {fileID: 2351598199307354897, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -1497670882652529912, guid: 7818b9e53e35cfa40a3c506e87adb1fb, type: 3}
     animatorOverride: {fileID: 0}
   - id: ore-iron
-    icon: {fileID: 2177341091934160433, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 9169372295755622351, guid: fee7e9083582d7d46bd9ac37d2403dc5, type: 3}
     animatorOverride: {fileID: 0}
   - id: ore-gold
-    icon: {fileID: -1909466935373873167, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 4458975924820449748, guid: c908afadde603cf4fb32fa728a7fff4d, type: 3}
     animatorOverride: {fileID: 0}
   - id: ore-crystal
-    icon: {fileID: 1680488557763199363, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 8081552458620033237, guid: 4f2084d8e54389a4c929088db079c01f, type: 3}
     animatorOverride: {fileID: 0}
   - id: ore-diamond
-    icon: {fileID: 3705654267185425488, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 2407558517079709025, guid: 33a020801c12d1b43a9685e976799b8d, type: 3}
     animatorOverride: {fileID: 0}
   - id: bar-copper
-    icon: {fileID: 1464987766071429586, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 5846484539908552051, guid: 8241086086e7929408883a78ae27faca, type: 3}
     animatorOverride: {fileID: 0}
   - id: bar-iron
-    icon: {fileID: -7156699133377834426, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -3905323745854646013, guid: 426199b9b3e01624a97096d5ed020c20, type: 3}
     animatorOverride: {fileID: 0}
   - id: bar-gold
-    icon: {fileID: 5866986730852643100, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -5456833735964450434, guid: d8bb9c03dfe97ff4188c31f3b960e0e0, type: 3}
     animatorOverride: {fileID: 0}
   - id: pure-crystal
-    icon: {fileID: 5355034818527980624, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -7394136572879104217, guid: 8b95b39db92ac4e4bb8025a0b2ea9e0b, type: 3}
     animatorOverride: {fileID: 0}
   - id: pure-diamond
-    icon: {fileID: -8930647538141086780, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 3510783977608753293, guid: ef511f49e262d56428f0bbd833e79f1d, type: 3}
     animatorOverride: {fileID: 0}
   - id: wood
-    icon: {fileID: -1364243072792539273, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: 498050262659654503, guid: 90d9acaf0f5fdd44bbc8406d502657d6, type: 3}
     animatorOverride: {fileID: 0}
   - id: stone
-    icon: {fileID: -6659603084863605406, guid: 7a93335f01582c84bbe5e6ef5c26202b, type: 3}
+    icon: {fileID: -390156244332046060, guid: 0c85578ceb7c1c5468d6156a4139f4db, type: 3}
     animatorOverride: {fileID: 0}
   - id: potion-health
-    icon: {fileID: -5219391466150193939, guid: 1996ea665180ebd4eb7ea4b689d8420f, type: 3}
+    icon: {fileID: 6696639928297085095, guid: 798208be87186ab4a9c81b50bc084e93, type: 3}
     animatorOverride: {fileID: 0}
   - id: potion-energy
-    icon: {fileID: 5329274513008582335, guid: 1996ea665180ebd4eb7ea4b689d8420f, type: 3}
+    icon: {fileID: -2440696570700814243, guid: 03214999594b4d747a38b1665b43e511, type: 3}
     animatorOverride: {fileID: 0}
   - id: apple
-    icon: {fileID: 5626262946584678618, guid: 1996ea665180ebd4eb7ea4b689d8420f, type: 3}
+    icon: {fileID: 7153724395597986735, guid: 84b092fd242d5684e88b42c6cd098bac, type: 3}
     animatorOverride: {fileID: 0}
   - id: raw-chicken
-    icon: {fileID: -3645745798556270038, guid: 1996ea665180ebd4eb7ea4b689d8420f, type: 3}
+    icon: {fileID: 6246981330831942812, guid: d463fe456bf1e614b8c6dfa8c0c5efc5, type: 3}
     animatorOverride: {fileID: 0}
   - id: cooked-chicken
-    icon: {fileID: -8343969961483794792, guid: 1996ea665180ebd4eb7ea4b689d8420f, type: 3}
+    icon: {fileID: -1222991977083373285, guid: 1c3873b832ba65f4dba9db57d0754e87, type: 3}
     animatorOverride: {fileID: 0}
   - id: banana
-    icon: {fileID: -3541629210004675504, guid: 1996ea665180ebd4eb7ea4b689d8420f, type: 3}
+    icon: {fileID: 3272844777404845690, guid: cb3dbe231607a9d4c936b371856fc3af, type: 3}
     animatorOverride: {fileID: 0}
   - id: sword-wooden
-    icon: {fileID: -2661940791661721103, guid: 5d74dc4f50d3aae4ea88c40d0c434355, type: 3}
+    icon: {fileID: 1849449984685466634, guid: f0f1437054c8ff445adf846875667fc4, type: 3}
     animatorOverride: {fileID: 0}
   - id: sword-copper
-    icon: {fileID: -2516342801225036468, guid: 5d74dc4f50d3aae4ea88c40d0c434355, type: 3}
+    icon: {fileID: 228743350185401612, guid: 373c4e415c94772489938c1053f4077a, type: 3}
     animatorOverride: {fileID: 0}
   - id: sword-iron
-    icon: {fileID: 2977654271811805245, guid: 5d74dc4f50d3aae4ea88c40d0c434355, type: 3}
+    icon: {fileID: -5506222085637737761, guid: 3c1bb61b610b06a43a6fe88ed417fac9, type: 3}
     animatorOverride: {fileID: 0}
   - id: sword-gold
-    icon: {fileID: -6291595950532465287, guid: 5d74dc4f50d3aae4ea88c40d0c434355, type: 3}
+    icon: {fileID: 4692018167520180013, guid: 78134a968a3abc44cb6ebedcad0d3eb5, type: 3}
     animatorOverride: {fileID: 0}
   - id: sword-crystal
-    icon: {fileID: 5562073413196021827, guid: 5d74dc4f50d3aae4ea88c40d0c434355, type: 3}
+    icon: {fileID: 6505756958987651265, guid: edccb56e9f1abca448ed4273e408193f, type: 3}
     animatorOverride: {fileID: 0}
   - id: sword-diamond
-    icon: {fileID: -7742792494748055849, guid: 5d74dc4f50d3aae4ea88c40d0c434355, type: 3}
+    icon: {fileID: -53939203624728332, guid: f65d8c573523c464d99f3a4db9442792, type: 3}
     animatorOverride: {fileID: 0}
-  - id: light-shroom-weapon
-    icon: {fileID: 1418433557756028176, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+  - id: mallet-wooden
+    icon: {fileID: -9029329116119214716, guid: 9d13a029032db9c4d855521d110904e5, type: 3}
     animatorOverride: {fileID: 0}
-  - id: dark-shroom-weapon
-    icon: {fileID: 6091621147834211024, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+  - id: mallet-iron
+    icon: {fileID: -2115869157777518258, guid: 19305d52bb48a0d4db297d3dffd2c2fe, type: 3}
     animatorOverride: {fileID: 0}
-  - id: earth-shroom-weapon
-    icon: {fileID: 6252744157580657273, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+  - id: axe-iron
+    icon: {fileID: 2545100153497352839, guid: 9ac1b1f2e87647c42b330584867c0af7, type: 3}
     animatorOverride: {fileID: 0}
-  - id: fire-shroom-weapon
-    icon: {fileID: 4942261898366653778, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
-    animatorOverride: {fileID: 0}
-  - id: ice-shroom-weapon
-    icon: {fileID: -577446707451430964, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+  - id: sword-iron-large
+    icon: {fileID: -4367810759615321871, guid: 79ba71969798f464f829445e7b325328, type: 3}
     animatorOverride: {fileID: 0}
   - id: bow-wooden
-    icon: {fileID: -2478184414992602943, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    icon: {fileID: 382663687334342099, guid: 2bbe09324880c2c4ca412e4f2bf09980, type: 3}
     animatorOverride: {fileID: 0}
   - id: bomb-ice
-    icon: {fileID: 4379442882750079336, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    icon: {fileID: -8320397291493306013, guid: 5e6012ae46761334fbc97b0f2415b7c8, type: 3}
     animatorOverride: {fileID: 0}
   - id: dynamite
-    icon: {fileID: -1795645917823936579, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
+    icon: {fileID: -3170459390931191605, guid: 3611ef6df532fed40af0ba8eb61d24f1, type: 3}
+    animatorOverride: {fileID: 0}
+  - id: molotov
+    icon: {fileID: -4061578316248092044, guid: 1f028a6f158f4c14e97e6580dd80e4a9, type: 3}
+    animatorOverride: {fileID: 0}
+  - id: staff-ice
+    icon: {fileID: 3041373919754730257, guid: c58cf8929d22fc643bde74ff3eb0fae0, type: 3}
+    animatorOverride: {fileID: 0}
+  - id: staff-heal
+    icon: {fileID: -5700831906803548089, guid: 3737fb9769aa2154a8d7d30995b8e182, type: 3}
     animatorOverride: {fileID: 0}
   - id: copper-head
-    icon: {fileID: -2157692277559419764, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -225309943590839923, guid: dba101ff55ee9b844a17fe20657fb9cd, type: 3}
     animatorOverride: {fileID: 0}
   - id: copper-chestplate
-    icon: {fileID: -4490467793777129706, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 198098040052478247, guid: 596cfdb496cdf3d47a0ccabdf8dd56a1, type: 3}
     animatorOverride: {fileID: 0}
   - id: copper-pant
-    icon: {fileID: 4927992508577138703, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -2448272708521418323, guid: 46b18791f7b5e1a41beee277ae42eaee, type: 3}
     animatorOverride: {fileID: 0}
   - id: copper-shoe
-    icon: {fileID: 1614995160751574292, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -517313215824928996, guid: 52630db8f843d38479d893cf0619e7d8, type: 3}
     animatorOverride: {fileID: 0}
   - id: iron-head
-    icon: {fileID: -4690397273630591251, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 3510792785538548224, guid: dd94f39afdc1a4a4485d964832920334, type: 3}
     animatorOverride: {fileID: 0}
   - id: iron-chestplate
-    icon: {fileID: 8556294374174257361, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -273941631448232142, guid: 4358bd1ef7694694eb91b0e6000a692f, type: 3}
     animatorOverride: {fileID: 0}
   - id: iron-pant
-    icon: {fileID: -5003396811403688542, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 9055071856599079686, guid: 8b93bde12e5ebae49839d068df9b4216, type: 3}
     animatorOverride: {fileID: 0}
   - id: iron-shoe
-    icon: {fileID: -6376026154449420320, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 4446024314984915088, guid: 7df8e73ddf2a98049a6ea898dfb512c7, type: 3}
     animatorOverride: {fileID: 0}
   - id: gold-head
-    icon: {fileID: -4115186547621149397, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 6334843818199017891, guid: d0bcf35ad2d1b7e44a1c74440d223ee0, type: 3}
     animatorOverride: {fileID: 0}
   - id: gold-chestplate
-    icon: {fileID: -6394696914154689267, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 6644550585616241331, guid: c3f632f1eadf2fa46ac1fc8a84bdbacd, type: 3}
     animatorOverride: {fileID: 0}
   - id: gold-pant
-    icon: {fileID: 6244001998519115522, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -1332162586211780947, guid: 0cbcef2167f48a541b10294f693662c1, type: 3}
     animatorOverride: {fileID: 0}
   - id: gold-shoe
-    icon: {fileID: -460010260482232616, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -5840571602789439764, guid: 8e9899a7c248c5a49940ce3a1343e1c9, type: 3}
     animatorOverride: {fileID: 0}
   - id: crystal-head
-    icon: {fileID: 8631840227795179510, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 880371889409491174, guid: 9c7ff1d0fa458094ab874c237a0debbe, type: 3}
     animatorOverride: {fileID: 0}
   - id: crystal-chestplate
-    icon: {fileID: -5940183348029827539, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -5344733528837970021, guid: 82d3440a2da28b34fbe169efa02f2178, type: 3}
     animatorOverride: {fileID: 0}
   - id: crystal-pant
-    icon: {fileID: -917037477886359152, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 514388162757514933, guid: 19198001d3fdcfb48b85df59f26cec14, type: 3}
     animatorOverride: {fileID: 0}
   - id: crystal-shoe
-    icon: {fileID: 6428290530286975342, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: -3324452879721908800, guid: c4484bf87b337e2478326422fbfbd2fd, type: 3}
     animatorOverride: {fileID: 0}
   - id: diamond-head
-    icon: {fileID: -4891229908891474613, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 3136029333397351318, guid: 076a4cd3c1a2e884a89f9f3678ef753a, type: 3}
     animatorOverride: {fileID: 0}
   - id: diamond-chestplate
-    icon: {fileID: 7335579262714711686, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 8853767395825470720, guid: 22654d258ab46c4438d108d980b7ef76, type: 3}
     animatorOverride: {fileID: 0}
   - id: diamond-pant
-    icon: {fileID: -2540131390789616154, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 2532941440842454772, guid: 36259b5349f99714dbd2b604fca2b7ab, type: 3}
     animatorOverride: {fileID: 0}
   - id: diamond-shoe
-    icon: {fileID: 4156525535539309902, guid: dc399d28e488c614fa60c3bd80c46250, type: 3}
+    icon: {fileID: 7584444447974402697, guid: cc8873b3384fc744e86fa77af53c4196, type: 3}
     animatorOverride: {fileID: 0}
   - id: wooden-chair
-    icon: {fileID: 566614744504696054, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
-    animatorOverride: {fileID: 0}
+    icon: {fileID: -2747196122202739412, guid: 148bd2a6c7237274baf52d5dd6bb5bb6, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 636be8c22d991df46971bc98ec151cc9, type: 2}
   - id: wooden-table
-    icon: {fileID: -8387987191266919559, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
-    animatorOverride: {fileID: 0}
+    icon: {fileID: 8555300179193365400, guid: 3cc80d67d2302a74db2a606fc426822f, type: 3}
+    animatorOverride: {fileID: 22100000, guid: 66bc6c37731c9074388fe919b80814ec, type: 2}
   - id: stone-furnace
-    icon: {fileID: -7911080910287723305, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
-    animatorOverride: {fileID: 0}
-  - id: amanita-muscaria-weapon
-    icon: {fileID: 7723227176732947377, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
-    animatorOverride: {fileID: 0}
-  - id: marasmius-haematocephalus-weapon
-    icon: {fileID: 1248669304690805898, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
-    animatorOverride: {fileID: 0}
-  - id: mycena-chlorophos-weapon
-    icon: {fileID: -1611229363984969580, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
-    animatorOverride: {fileID: 0}
-  - id: pink-oyster-weapon
-    icon: {fileID: -6958834608127911907, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
-    animatorOverride: {fileID: 0}
-  - id: coprinus-comatus-weapon
-    icon: {fileID: -8332056835343902550, guid: cb3a13e379284ab48bbd676a1c6d291d, type: 3}
-    animatorOverride: {fileID: 0}
+    icon: {fileID: 6235739693436436019, guid: 24d0bd53381fbfb42861c2649298b8d5, type: 3}
+    animatorOverride: {fileID: 22100000, guid: e13c720563b251845b87f0467b506423, type: 2}
   - id: sun-flower-seed
-    icon: {fileID: -3281383027709484866, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    icon: {fileID: 1877356667882851860, guid: 7ca73a0ead7227d45b3b932ddf0e8eb5, type: 3}
     animatorOverride: {fileID: 22100000, guid: f511cf31a129cfa4fac71bc9638a67cb, type: 2}
   - id: white-flower-seed
-    icon: {fileID: -868484194046883437, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    icon: {fileID: -3849777182792706262, guid: 138c1108797e42c40aa844fe742029e5, type: 3}
     animatorOverride: {fileID: 22100000, guid: e925575400090d148b1bb3f0d45f93be, type: 2}
   - id: rose-seed
-    icon: {fileID: -415638004844511406, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    icon: {fileID: -2410788969643103130, guid: 760f5c7bf2ea86148aa2b1fa01170e1e, type: 3}
     animatorOverride: {fileID: 22100000, guid: d1c6504f94c6bae4e98d42359d316fb3, type: 2}
   - id: small-white-flower-seed
-    icon: {fileID: -376277864055868439, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    icon: {fileID: -4642307743482593832, guid: 62541049096439b4e96b5579259359d8, type: 3}
     animatorOverride: {fileID: 22100000, guid: 9b6319abe70e9f2439ba256422985072, type: 2}
   - id: yellow-flower-seed
-    icon: {fileID: -1052132538980128240, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    icon: {fileID: -1718404646197034293, guid: 9316bc8bd5cbff54c9ac3265a2a42286, type: 3}
     animatorOverride: {fileID: 22100000, guid: 2a90bc28f882ff8408f5091e7643c386, type: 2}
   - id: red-flower-seed
-    icon: {fileID: 1503513877323146691, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    icon: {fileID: -1306317885859417352, guid: 7a73869f73493fc46a3af5aa9fa9b2a2, type: 3}
     animatorOverride: {fileID: 22100000, guid: c413388e486721c4db332f8282ea5ee4, type: 2}
   - id: mushroom-wood
-    icon: {fileID: 7101269483551054176, guid: 7eaa439c90950b24f899e5fc8f19150f, type: 3}
+    icon: {fileID: 831640216586302771, guid: 77a33f88eabe8704e9ba2093f372064b, type: 3}
     animatorOverride: {fileID: 22100000, guid: bbe255876815360448e2cd86ad3d3bb9, type: 2}

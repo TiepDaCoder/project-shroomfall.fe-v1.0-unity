@@ -16,7 +16,13 @@ namespace Assets.Source.UI.Component.Session
         [SerializeField] private EntityPreviewView entityPreviewView;
 
         [Header("Texts")]
-        [SerializeField] private TMP_Text sessionIdText;
+        [SerializeField] private TMP_Text playerNameText;
+        [SerializeField] private TMP_Text classText;
+        [SerializeField] private TMP_Text createdText;
+        [SerializeField] private TMP_Text savedText;
+
+        [Header("Badges")]
+        [SerializeField] private GameObject newBadge;
 
         [Header("Buttons")]
         [SerializeField] private UnityEngine.UI.Button loadButton;
@@ -55,8 +61,13 @@ namespace Assets.Source.UI.Component.Session
             SessionEntryModel model)
         {
             sessionId = model.SessionId;
-            sessionIdText.text = ShortenId(model.SessionId);
-            entityPreviewView.Apply(model.Entity, model.SkinColor, EntityDirection.DOWN);
+            SetText(playerNameText, model.PlayerName);
+            SetText(classText, model.ClassName);
+            SetText(createdText, model.CreatedText);
+            SetText(savedText, model.SavedText);
+            if (newBadge != null)
+                newBadge.SetActive(model.IsNew);
+            entityPreviewView.Apply(model.Entity, model.SkinColor, EntityDirection.DOWN, model.Layers);
         }
 
         public void SetInteractable(
@@ -65,17 +76,12 @@ namespace Assets.Source.UI.Component.Session
             loadButton.interactable = interactable;
         }
 
-        private string ShortenId(
-            string value,
-            int maxLength = 12)
+        private static void SetText(
+            TMP_Text text,
+            string value)
         {
-            if (string.IsNullOrEmpty(value))
-                return string.Empty;
-
-            if (value.Length <= maxLength)
-                return value;
-
-            return $"{value[..maxLength]}...";
+            if (text != null)
+                text.text = value ?? string.Empty;
         }
         #endregion
     }

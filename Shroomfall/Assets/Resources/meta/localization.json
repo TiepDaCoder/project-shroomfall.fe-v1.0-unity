@@ -192,7 +192,7 @@
             },
             {
                 "Key": "item.potion-health.description",
-                "Value": "Heals wounds instantly.",
+                "Value": "Heals wounds instantly. Restores 50 health.",
                 "LocaleCode": "en-US"
             },
             {
@@ -202,7 +202,7 @@
             },
             {
                 "Key": "item.potion-energy.description",
-                "Value": "Boosts stamina and focus.",
+                "Value": "Boosts stamina and focus. Restores 50 energy.",
                 "LocaleCode": "en-US"
             },
             {
@@ -212,7 +212,7 @@
             },
             {
                 "Key": "item.apple.description",
-                "Value": "Sweet and crisp.",
+                "Value": "Sweet and crisp. Restores 10 health.",
                 "LocaleCode": "en-US"
             },
             {
@@ -222,7 +222,7 @@
             },
             {
                 "Key": "item.raw-chicken.description",
-                "Value": "Needs cooking before eating.",
+                "Value": "Needs cooking before eating. Deals 3 physical damage to you every 1s for 5s.",
                 "LocaleCode": "en-US"
             },
             {
@@ -232,7 +232,7 @@
             },
             {
                 "Key": "item.cooked-chicken.description",
-                "Value": "Restores good amount of health.",
+                "Value": "Juicy and well cooked. Restores 30 energy.",
                 "LocaleCode": "en-US"
             },
             {
@@ -242,7 +242,7 @@
             },
             {
                 "Key": "item.banana.description",
-                "Value": "Rich in potassium.",
+                "Value": "Rich in potassium. Restores 15 health.",
                 "LocaleCode": "en-US"
             },
             {
@@ -252,7 +252,7 @@
             },
             {
                 "Key": "item.sword-wooden.description",
-                "Value": "Not very durable.",
+                "Value": "Not very durable. Deals 10 physical damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -262,7 +262,7 @@
             },
             {
                 "Key": "item.sword-copper.description",
-                "Value": "Decent starting weapon.",
+                "Value": "Decent starting weapon. Deals 15 physical damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -272,7 +272,7 @@
             },
             {
                 "Key": "item.sword-iron.description",
-                "Value": "Standard adventurer sword.",
+                "Value": "Standard adventurer sword. Deals 25 physical damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -282,7 +282,7 @@
             },
             {
                 "Key": "item.sword-gold.description",
-                "Value": "Flashy and sharp.",
+                "Value": "Flashy and sharp. Deals 35 physical damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -292,7 +292,7 @@
             },
             {
                 "Key": "item.sword-crystal.description",
-                "Value": "Infused with magic.",
+                "Value": "Infused with magic. Deals 50 physical damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -302,7 +302,47 @@
             },
             {
                 "Key": "item.sword-diamond.description",
-                "Value": "Unmatched cutting power.",
+                "Value": "Unmatched cutting power. Deals 75 physical damage.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mallet-wooden.name",
+                "Value": "Wooden Mallet",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mallet-wooden.description",
+                "Value": "A heavy wooden mallet.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mallet-iron.name",
+                "Value": "Iron Mallet",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.mallet-iron.description",
+                "Value": "A heavy iron mallet.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.axe-iron.name",
+                "Value": "Iron Axe",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.axe-iron.description",
+                "Value": "A sturdy iron axe.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.sword-iron-large.name",
+                "Value": "Large Iron Sword",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.sword-iron-large.description",
+                "Value": "A large two-handed iron sword.",
                 "LocaleCode": "en-US"
             },
             {
@@ -312,7 +352,7 @@
             },
             {
                 "Key": "item.bow-wooden.description",
-                "Value": "Shoots arrows accurately.",
+                "Value": "Shoots arrows accurately. Deals 16 physical damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -322,7 +362,7 @@
             },
             {
                 "Key": "item.bomb-ice.description",
-                "Value": "Chills enemies on impact.",
+                "Value": "Shatters into icy shards on impact. Deals 8 ice damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -332,7 +372,37 @@
             },
             {
                 "Key": "item.dynamite.description",
-                "Value": "Deals massive explosive damage.",
+                "Value": "Blows up on impact. Deals 10 physical damage.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.molotov.name",
+                "Value": "Molotov",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.molotov.description",
+                "Value": "Shatters on impact and bursts into flames.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.staff-ice.name",
+                "Value": "Ice Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.staff-ice.description",
+                "Value": "Casts a frost bolt that weakens the target's defenses.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.staff-heal.name",
+                "Value": "Healing Staff",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "item.staff-heal.description",
+                "Value": "Releases a burst of light that heals you and nearby allies.",
                 "LocaleCode": "en-US"
             },
             {
@@ -342,7 +412,7 @@
             },
             {
                 "Key": "item.copper-head.description",
-                "Value": "Basic head protection.",
+                "Value": "Basic head protection. +5% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -352,7 +422,7 @@
             },
             {
                 "Key": "item.copper-chestplate.description",
-                "Value": "Protects torso.",
+                "Value": "Protects torso. +10% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -362,7 +432,7 @@
             },
             {
                 "Key": "item.copper-pant.description",
-                "Value": "Protects legs.",
+                "Value": "Protects legs. +8% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -372,7 +442,7 @@
             },
             {
                 "Key": "item.copper-shoe.description",
-                "Value": "Protects feet.",
+                "Value": "Protects feet. +1 move speed.",
                 "LocaleCode": "en-US"
             },
             {
@@ -382,7 +452,7 @@
             },
             {
                 "Key": "item.iron-head.description",
-                "Value": "Sturdy head protection.",
+                "Value": "Sturdy head protection. +10% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -392,7 +462,7 @@
             },
             {
                 "Key": "item.iron-chestplate.description",
-                "Value": "Reliable torso protection.",
+                "Value": "Reliable torso protection. +20% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -402,7 +472,7 @@
             },
             {
                 "Key": "item.iron-pant.description",
-                "Value": "Reliable leg protection.",
+                "Value": "Reliable leg protection. +15% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -412,7 +482,7 @@
             },
             {
                 "Key": "item.iron-shoe.description",
-                "Value": "Sturdy boots.",
+                "Value": "Sturdy boots. +2 move speed.",
                 "LocaleCode": "en-US"
             },
             {
@@ -422,7 +492,7 @@
             },
             {
                 "Key": "item.gold-head.description",
-                "Value": "Ornate golden helmet.",
+                "Value": "Ornate golden helmet. +15% physical resistance. +10% cooldown reduction.",
                 "LocaleCode": "en-US"
             },
             {
@@ -432,7 +502,7 @@
             },
             {
                 "Key": "item.gold-chestplate.description",
-                "Value": "Ornate golden chestplate.",
+                "Value": "Ornate golden chestplate. +30% physical resistance. Restores 2 health every 2s.",
                 "LocaleCode": "en-US"
             },
             {
@@ -442,7 +512,7 @@
             },
             {
                 "Key": "item.gold-pant.description",
-                "Value": "Ornate golden leggings.",
+                "Value": "Ornate golden leggings. +22% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -452,7 +522,7 @@
             },
             {
                 "Key": "item.gold-shoe.description",
-                "Value": "Ornate golden boots.",
+                "Value": "Ornate golden boots. +4 move speed.",
                 "LocaleCode": "en-US"
             },
             {
@@ -462,7 +532,7 @@
             },
             {
                 "Key": "item.crystal-head.description",
-                "Value": "Magical crystal crown.",
+                "Value": "Magical crystal crown. +25% physical resistance. Restores 2 energy every 2s.",
                 "LocaleCode": "en-US"
             },
             {
@@ -472,7 +542,7 @@
             },
             {
                 "Key": "item.crystal-chestplate.description",
-                "Value": "Magical crystal torso protection.",
+                "Value": "Magical crystal torso protection. +45% physical resistance. +10% life steal.",
                 "LocaleCode": "en-US"
             },
             {
@@ -482,7 +552,7 @@
             },
             {
                 "Key": "item.crystal-pant.description",
-                "Value": "Magical crystal leg protection.",
+                "Value": "Magical crystal leg protection. +35% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -492,7 +562,7 @@
             },
             {
                 "Key": "item.crystal-shoe.description",
-                "Value": "Magical crystal boots.",
+                "Value": "Magical crystal boots. +4 move speed.",
                 "LocaleCode": "en-US"
             },
             {
@@ -502,7 +572,7 @@
             },
             {
                 "Key": "item.diamond-head.description",
-                "Value": "Impenetrable diamond helmet.",
+                "Value": "Impenetrable diamond helmet. +40% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -512,7 +582,7 @@
             },
             {
                 "Key": "item.diamond-chestplate.description",
-                "Value": "Impenetrable diamond chestplate.",
+                "Value": "Impenetrable diamond chestplate. +70% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -522,7 +592,7 @@
             },
             {
                 "Key": "item.diamond-pant.description",
-                "Value": "Impenetrable diamond leggings.",
+                "Value": "Impenetrable diamond leggings. +55% physical resistance.",
                 "LocaleCode": "en-US"
             },
             {
@@ -532,7 +602,7 @@
             },
             {
                 "Key": "item.diamond-shoe.description",
-                "Value": "Impenetrable diamond boots.",
+                "Value": "Impenetrable diamond boots. +5 move speed.",
                 "LocaleCode": "en-US"
             },
             {
@@ -662,7 +732,7 @@
             },
             {
                 "Key": "item.fire-shroom-weapon.description",
-                "Value": "Shoots fireballs that burn on impact.",
+                "Value": "Shoots blazing fireballs. Deals 20 fire damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -672,7 +742,7 @@
             },
             {
                 "Key": "item.ice-shroom-weapon.description",
-                "Value": "Shoots shards of frost.",
+                "Value": "Shoots shards of frost. Deals 18 ice damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -682,7 +752,7 @@
             },
             {
                 "Key": "item.earth-shroom-weapon.description",
-                "Value": "Hurls clumps of hard soil.",
+                "Value": "Hurls clumps of hard soil. Deals 18 earth damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -692,7 +762,7 @@
             },
             {
                 "Key": "item.dark-shroom-weapon.description",
-                "Value": "Fires bolts of dark spores.",
+                "Value": "Fires bolts of dark spores. Deals 15 dark damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -702,7 +772,7 @@
             },
             {
                 "Key": "item.light-shroom-weapon.description",
-                "Value": "Fires beams of radiant light.",
+                "Value": "Fires beams of radiant light. Deals 15 light damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -712,7 +782,7 @@
             },
             {
                 "Key": "item.amanita-muscaria-weapon.description",
-                "Value": "Fires toxic dark spores.",
+                "Value": "Fires toxic dark spores that set targets ablaze. Deals 15 dark damage. Deals 4 fire damage every 1.5s for 6s.",
                 "LocaleCode": "en-US"
             },
             {
@@ -722,7 +792,7 @@
             },
             {
                 "Key": "item.marasmius-haematocephalus-weapon.description",
-                "Value": "Spins out burning embers.",
+                "Value": "Spins out burning embers. Deals 20 fire damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -732,7 +802,7 @@
             },
             {
                 "Key": "item.mycena-chlorophos-weapon.description",
-                "Value": "Fires blinding green light.",
+                "Value": "Fires blinding green light. Deals 15 light damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -742,7 +812,7 @@
             },
             {
                 "Key": "item.pink-oyster-weapon.description",
-                "Value": "Hurls chunks of earth.",
+                "Value": "Hurls chunks of earth. Deals 18 earth damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -753,6 +823,36 @@
             {
                 "Key": "room.witch-house.description",
                 "Value": "A cozy cottage tucked away in the woods. Your home, your rules.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.knight-house.name",
+                "Value": "Knight House",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.knight-house.description",
+                "Value": "A sturdy stone home with a hearth and a rack for your blade. Your home, your rules.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.archer-house.name",
+                "Value": "Archer House",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.archer-house.description",
+                "Value": "A bright treetop lodge with a view over the woods. Your home, your rules.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.berserker-house.name",
+                "Value": "Berserker House",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.berserker-house.description",
+                "Value": "A rough timber hall built to take a beating. Your home, your rules.",
                 "LocaleCode": "en-US"
             },
             {
@@ -803,6 +903,86 @@
             {
                 "Key": "room.tarvern.description",
                 "Value": "A warm, noisy spot to rest, have a drink, and hear the latest rumors.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.forest-deepwood.name",
+                "Value": "Deepwood",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.forest-deepwood.description",
+                "Value": "The trees grow old and tall here, and the light barely reaches the ground.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.forest-mossy-hollow.name",
+                "Value": "Mossy Hollow",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.forest-mossy-hollow.description",
+                "Value": "A damp hollow carpeted in moss. Something stirs beneath the roots.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village-outskirts.name",
+                "Value": "Village Outskirts",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village-outskirts.description",
+                "Value": "Quiet fields at the edge of the village, where the wild starts creeping in.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village-market.name",
+                "Value": "Village Market",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village-market.description",
+                "Value": "Empty stalls and scattered crates. The traders fled, but trouble stayed.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village-mill.name",
+                "Value": "Old Mill",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.village-mill.description",
+                "Value": "The mill wheel still creaks in the wind. Mind the flour and the foes.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.castle-gate.name",
+                "Value": "Castle Gate",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.castle-gate.description",
+                "Value": "The great gate looms ahead. Its guards do not welcome visitors.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.castle-courtyard.name",
+                "Value": "Castle Courtyard",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.castle-courtyard.description",
+                "Value": "Cracked stone and fallen banners. The castle’s defenders regroup here.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.castle-throne-hall.name",
+                "Value": "Throne Hall",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.castle-throne-hall.description",
+                "Value": "The final hall. Whoever sits on the throne will not give it up easily.",
                 "LocaleCode": "en-US"
             },
             {
@@ -892,7 +1072,7 @@
             },
             {
                 "Key": "item.coprinus-comatus-weapon.description",
-                "Value": "Splashes blobs of black ink.",
+                "Value": "Splashes blobs of black ink. Deals 15 dark damage.",
                 "LocaleCode": "en-US"
             },
             {
@@ -963,6 +1143,46 @@
             {
                 "Key": "item.yellow-flower-seed.description",
                 "Value": "Plant it to grow a yellow flower.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.knight.name",
+                "Value": "Knight",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.knight.description",
+                "Value": "A sturdy frontline tank, the Knight strikes with quick melee blows while soaking up damage, holding the line so allies can fight safely behind him.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.berserker.name",
+                "Value": "Berserker",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.berserker.description",
+                "Value": "A slow but devastating brawler, the Berserker lands heavy blows built for critical hits, trading speed for massive damage that can end a fight in one swing.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.archer.name",
+                "Value": "Archer",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.archer.description",
+                "Value": "The main source of ranged damage, the Archer stays behind the front line and rains arrows on enemies, wearing them down before they ever get close.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.witch.name",
+                "Value": "Witch",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "entity.witch.description",
+                "Value": "A cunning support caster, the Witch weakens enemies with curses and aids her allies from afar, usually dealing damage at range while turning the tide of battle.",
                 "LocaleCode": "en-US"
             }
         ]
@@ -1160,7 +1380,7 @@
             },
             {
                 "Key": "item.potion-health.description",
-                "Value": "Chữa lành vết thương ngay lập tức.",
+                "Value": "Chữa lành vết thương ngay lập tức. Hồi 50 máu.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1170,7 +1390,7 @@
             },
             {
                 "Key": "item.potion-energy.description",
-                "Value": "Tăng cường thể lực và sự tập trung.",
+                "Value": "Tăng cường thể lực và sự tập trung. Hồi 50 năng lượng.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1180,7 +1400,7 @@
             },
             {
                 "Key": "item.apple.description",
-                "Value": "Trái cây tươi ngọt và giòn.",
+                "Value": "Trái cây tươi ngọt và giòn. Hồi 10 máu.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1190,7 +1410,7 @@
             },
             {
                 "Key": "item.raw-chicken.description",
-                "Value": "Cần chế biến trước khi ăn.",
+                "Value": "Cần chế biến trước khi ăn. Gây 3 sát thương vật lý lên bạn mỗi 1 giây trong 5 giây.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1200,7 +1420,7 @@
             },
             {
                 "Key": "item.cooked-chicken.description",
-                "Value": "Thịt gà nướng thơm ngon hồi nhiều máu.",
+                "Value": "Thịt gà nướng thơm ngon. Hồi 30 năng lượng.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1210,7 +1430,7 @@
             },
             {
                 "Key": "item.banana.description",
-                "Value": "Trái chuối chín vàng giàu dinh dưỡng.",
+                "Value": "Trái chuối chín vàng giàu dinh dưỡng. Hồi 15 máu.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1220,7 +1440,7 @@
             },
             {
                 "Key": "item.sword-wooden.description",
-                "Value": "Vũ khí tập luyện đơn giản.",
+                "Value": "Vũ khí tập luyện đơn giản. Gây 10 sát thương vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1230,7 +1450,7 @@
             },
             {
                 "Key": "item.sword-copper.description",
-                "Value": "Vũ khí khởi đầu khá tốt.",
+                "Value": "Vũ khí khởi đầu khá tốt. Gây 15 sát thương vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1240,7 +1460,7 @@
             },
             {
                 "Key": "item.sword-iron.description",
-                "Value": "Kiếm tiêu chuẩn cho nhà phiêu lưu.",
+                "Value": "Kiếm tiêu chuẩn cho nhà phiêu lưu. Gây 25 sát thương vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1250,7 +1470,7 @@
             },
             {
                 "Key": "item.sword-gold.description",
-                "Value": "Sắc bén và nổi bật.",
+                "Value": "Sắc bén và nổi bật. Gây 35 sát thương vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1260,7 +1480,7 @@
             },
             {
                 "Key": "item.sword-crystal.description",
-                "Value": "Được chứa đựng năng lượng phép thuật.",
+                "Value": "Được chứa đựng năng lượng phép thuật. Gây 50 sát thương vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1270,7 +1490,47 @@
             },
             {
                 "Key": "item.sword-diamond.description",
-                "Value": "Sức mạnh cắt gọt vô song.",
+                "Value": "Sức mạnh cắt gọt vô song. Gây 75 sát thương vật lý.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mallet-wooden.name",
+                "Value": "Búa Gỗ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mallet-wooden.description",
+                "Value": "Một chiếc búa gỗ nặng.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mallet-iron.name",
+                "Value": "Búa Sắt",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.mallet-iron.description",
+                "Value": "Một chiếc búa sắt nặng.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.axe-iron.name",
+                "Value": "Rìu Sắt",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.axe-iron.description",
+                "Value": "Một chiếc rìu sắt chắc chắn.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.sword-iron-large.name",
+                "Value": "Đại Kiếm Sắt",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.sword-iron-large.description",
+                "Value": "Một thanh đại kiếm sắt hai tay.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1280,7 +1540,7 @@
             },
             {
                 "Key": "item.bow-wooden.description",
-                "Value": "Cung tầm xa cơ bản.",
+                "Value": "Cung tầm xa cơ bản. Gây 16 sát thương vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1290,7 +1550,7 @@
             },
             {
                 "Key": "item.bomb-ice.description",
-                "Value": "Làm lạnh kẻ thù khi va chạm.",
+                "Value": "Vỡ tung thành mảnh băng khi va chạm. Gây 8 sát thương băng.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1300,7 +1560,37 @@
             },
             {
                 "Key": "item.dynamite.description",
-                "Value": "Gây sát thương nổ diện rộng cực lớn.",
+                "Value": "Phát nổ khi va chạm. Gây 10 sát thương vật lý.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.molotov.name",
+                "Value": "Bom Xăng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.molotov.description",
+                "Value": "Vỡ tung khi va chạm và bùng cháy.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.staff-ice.name",
+                "Value": "Trượng Băng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.staff-ice.description",
+                "Value": "Phóng tia băng làm suy yếu phòng thủ của mục tiêu.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.staff-heal.name",
+                "Value": "Trượng Hồi Phục",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "item.staff-heal.description",
+                "Value": "Tỏa ra luồng sáng hồi máu cho bạn và đồng đội ở gần.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1310,7 +1600,7 @@
             },
             {
                 "Key": "item.copper-head.description",
-                "Value": "Bảo vệ đầu cơ bản.",
+                "Value": "Bảo vệ đầu cơ bản. +5% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1320,7 +1610,7 @@
             },
             {
                 "Key": "item.copper-chestplate.description",
-                "Value": "Bảo vệ phần thân.",
+                "Value": "Bảo vệ phần thân. +10% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1330,7 +1620,7 @@
             },
             {
                 "Key": "item.copper-pant.description",
-                "Value": "Bảo vệ phần chân.",
+                "Value": "Bảo vệ phần chân. +8% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1340,7 +1630,7 @@
             },
             {
                 "Key": "item.copper-shoe.description",
-                "Value": "Bảo vệ bàn chân.",
+                "Value": "Bảo vệ bàn chân. +1 tốc độ di chuyển.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1350,7 +1640,7 @@
             },
             {
                 "Key": "item.iron-head.description",
-                "Value": "Mũ bảo vệ chắc chắn.",
+                "Value": "Mũ bảo vệ chắc chắn. +10% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1360,7 +1650,7 @@
             },
             {
                 "Key": "item.iron-chestplate.description",
-                "Value": "Giáp ngực kiên cố.",
+                "Value": "Giáp ngực kiên cố. +20% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1370,7 +1660,7 @@
             },
             {
                 "Key": "item.iron-pant.description",
-                "Value": "Quần giáp kiên cố.",
+                "Value": "Quần giáp kiên cố. +15% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1380,7 +1670,7 @@
             },
             {
                 "Key": "item.iron-shoe.description",
-                "Value": "Giày sắt bền bỉ.",
+                "Value": "Giày sắt bền bỉ. +2 tốc độ di chuyển.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1390,7 +1680,7 @@
             },
             {
                 "Key": "item.gold-head.description",
-                "Value": "Mũ vàng trạm khắc tinh xảo.",
+                "Value": "Mũ vàng trạm khắc tinh xảo. +15% kháng vật lý. +10% giảm hồi chiêu.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1400,7 +1690,7 @@
             },
             {
                 "Key": "item.gold-chestplate.description",
-                "Value": "Giáp ngực vàng sang trọng.",
+                "Value": "Giáp ngực vàng sang trọng. +30% kháng vật lý. Hồi 2 máu mỗi 2 giây.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1410,7 +1700,7 @@
             },
             {
                 "Key": "item.gold-pant.description",
-                "Value": "Quần giáp vàng sang trọng.",
+                "Value": "Quần giáp vàng sang trọng. +22% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1420,7 +1710,7 @@
             },
             {
                 "Key": "item.gold-shoe.description",
-                "Value": "Giày vàng trạm khắc tinh xảo.",
+                "Value": "Giày vàng trạm khắc tinh xảo. +4 tốc độ di chuyển.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1430,7 +1720,7 @@
             },
             {
                 "Key": "item.crystal-head.description",
-                "Value": "Vương miện pha lê ma thuật.",
+                "Value": "Vương miện pha lê ma thuật. +25% kháng vật lý. Hồi 2 năng lượng mỗi 2 giây.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1440,7 +1730,7 @@
             },
             {
                 "Key": "item.crystal-chestplate.description",
-                "Value": "Giáp ngực pha lê ma thuật.",
+                "Value": "Giáp ngực pha lê ma thuật. +45% kháng vật lý. +10% hút máu.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1450,7 +1740,7 @@
             },
             {
                 "Key": "item.crystal-pant.description",
-                "Value": "Quần giáp pha lê ma thuật.",
+                "Value": "Quần giáp pha lê ma thuật. +35% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1460,7 +1750,7 @@
             },
             {
                 "Key": "item.crystal-shoe.description",
-                "Value": "Giày pha lê ma thuật.",
+                "Value": "Giày pha lê ma thuật. +4 tốc độ di chuyển.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1470,7 +1760,7 @@
             },
             {
                 "Key": "item.diamond-head.description",
-                "Value": "Mũ kim cương bất xâm nhập.",
+                "Value": "Mũ kim cương bất xâm nhập. +40% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1480,7 +1770,7 @@
             },
             {
                 "Key": "item.diamond-chestplate.description",
-                "Value": "Giáp ngực kim cương bất xâm nhập.",
+                "Value": "Giáp ngực kim cương bất xâm nhập. +70% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1490,7 +1780,7 @@
             },
             {
                 "Key": "item.diamond-pant.description",
-                "Value": "Quần giáp kim cương bất xâm nhập.",
+                "Value": "Quần giáp kim cương bất xâm nhập. +55% kháng vật lý.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1500,7 +1790,7 @@
             },
             {
                 "Key": "item.diamond-shoe.description",
-                "Value": "Giày kim cương bất xâm nhập.",
+                "Value": "Giày kim cương bất xâm nhập. +5 tốc độ di chuyển.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1630,7 +1920,7 @@
             },
             {
                 "Key": "item.fire-shroom-weapon.description",
-                "Value": "Bắn cầu lửa thiêu đốt khi trúng đích.",
+                "Value": "Bắn ra những quả cầu lửa rực cháy. Gây 20 sát thương lửa.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1640,7 +1930,7 @@
             },
             {
                 "Key": "item.ice-shroom-weapon.description",
-                "Value": "Bắn ra những mảnh băng giá.",
+                "Value": "Bắn ra những mảnh băng giá. Gây 18 sát thương băng.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1650,7 +1940,7 @@
             },
             {
                 "Key": "item.earth-shroom-weapon.description",
-                "Value": "Ném ra những cục đất cứng.",
+                "Value": "Ném ra những cục đất cứng. Gây 18 sát thương đất.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1660,7 +1950,7 @@
             },
             {
                 "Key": "item.dark-shroom-weapon.description",
-                "Value": "Bắn ra luồng bào tử bóng tối.",
+                "Value": "Bắn ra luồng bào tử bóng tối. Gây 15 sát thương bóng tối.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1670,7 +1960,7 @@
             },
             {
                 "Key": "item.light-shroom-weapon.description",
-                "Value": "Bắn ra tia sáng chói lóa.",
+                "Value": "Bắn ra tia sáng chói lóa. Gây 15 sát thương ánh sáng.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1680,7 +1970,7 @@
             },
             {
                 "Key": "item.amanita-muscaria-weapon.description",
-                "Value": "Bắn ra bào tử bóng tối độc hại.",
+                "Value": "Bắn ra bào tử bóng tối độc hại khiến mục tiêu bốc cháy. Gây 15 sát thương bóng tối. Gây 4 sát thương lửa mỗi 1.5 giây trong 6 giây.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1690,7 +1980,7 @@
             },
             {
                 "Key": "item.marasmius-haematocephalus-weapon.description",
-                "Value": "Xoay tít bắn ra tàn lửa.",
+                "Value": "Xoay tít bắn ra tàn lửa. Gây 20 sát thương lửa.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1700,7 +1990,7 @@
             },
             {
                 "Key": "item.mycena-chlorophos-weapon.description",
-                "Value": "Bắn ra ánh sáng xanh chói mắt.",
+                "Value": "Bắn ra ánh sáng xanh chói mắt. Gây 15 sát thương ánh sáng.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1710,7 +2000,7 @@
             },
             {
                 "Key": "item.pink-oyster-weapon.description",
-                "Value": "Ném ra những tảng đất.",
+                "Value": "Ném ra những tảng đất. Gây 18 sát thương đất.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1721,6 +2011,36 @@
             {
                 "Key": "room.witch-house.description",
                 "Value": "Căn nhà ấm cúng nép mình trong rừng. Nhà của bạn, luật của bạn.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.knight-house.name",
+                "Value": "Nhà Hiệp Sĩ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.knight-house.description",
+                "Value": "Ngôi nhà đá vững chãi với lò sưởi và giá treo kiếm. Nhà của bạn, luật của bạn.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.archer-house.name",
+                "Value": "Nhà Cung Thủ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.archer-house.description",
+                "Value": "Căn nhà sáng sủa trên tán cây, nhìn ra cả khu rừng. Nhà của bạn, luật của bạn.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.berserker-house.name",
+                "Value": "Nhà Chiến Binh Cuồng Nộ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.berserker-house.description",
+                "Value": "Gian nhà gỗ thô ráp, chịu được mọi trận đòn. Nhà của bạn, luật của bạn.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1771,6 +2091,86 @@
             {
                 "Key": "room.tarvern.description",
                 "Value": "Góc ấm áp, náo nhiệt để nghỉ chân, uống một ly và nghe tin đồn mới nhất.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.forest-deepwood.name",
+                "Value": "Rừng Sâu",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.forest-deepwood.description",
+                "Value": "Cây cối già cỗi vươn cao, ánh sáng hiếm khi chạm tới mặt đất.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.forest-mossy-hollow.name",
+                "Value": "Hõm Rêu",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.forest-mossy-hollow.description",
+                "Value": "Hõm đất ẩm phủ đầy rêu. Có thứ gì đó đang cựa quậy dưới rễ cây.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village-outskirts.name",
+                "Value": "Ngoại Ô Làng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village-outskirts.description",
+                "Value": "Những cánh đồng yên tĩnh ở rìa làng, nơi thiên nhiên hoang dã bắt đầu lấn vào.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village-market.name",
+                "Value": "Chợ Làng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village-market.description",
+                "Value": "Quầy hàng trống trơn, thùng gỗ ngổn ngang. Thương nhân đã bỏ chạy, nhưng rắc rối thì ở lại.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village-mill.name",
+                "Value": "Cối Xay Cũ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.village-mill.description",
+                "Value": "Bánh xe cối xay vẫn kẽo kẹt trong gió. Coi chừng bột mì và cả kẻ thù.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.castle-gate.name",
+                "Value": "Cổng Lâu Đài",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.castle-gate.description",
+                "Value": "Cánh cổng lớn sừng sững phía trước. Lính gác ở đây không chào đón khách lạ.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.castle-courtyard.name",
+                "Value": "Sân Lâu Đài",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.castle-courtyard.description",
+                "Value": "Đá nứt vỡ và cờ hiệu đổ rạp. Quân phòng thủ lâu đài đang tập hợp lại ở đây.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.castle-throne-hall.name",
+                "Value": "Đại Sảnh Ngai Vàng",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.castle-throne-hall.description",
+                "Value": "Đại sảnh cuối cùng. Kẻ ngồi trên ngai vàng sẽ không dễ dàng nhường lại.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1860,7 +2260,7 @@
             },
             {
                 "Key": "item.coprinus-comatus-weapon.description",
-                "Value": "Bắn ra những giọt mực đen.",
+                "Value": "Bắn ra những giọt mực đen. Gây 15 sát thương bóng tối.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -1931,6 +2331,46 @@
             {
                 "Key": "item.yellow-flower-seed.description",
                 "Value": "Gieo xuống để trồng hoa vàng.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.knight.name",
+                "Value": "Hiệp Sĩ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.knight.description",
+                "Value": "Đỡ đòn vững chắc nơi tiền tuyến, Hiệp Sĩ tung những đòn cận chiến nhanh trong khi gánh chịu sát thương, giữ vững trận tuyến để đồng đội an toàn phía sau.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.berserker.name",
+                "Value": "Chiến Binh Cuồng Nộ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.berserker.description",
+                "Value": "Chậm chạp nhưng hủy diệt, Chiến Binh Cuồng Nộ tung những đòn nặng thiên về chí mạng, đánh đổi tốc độ lấy sát thương khổng lồ có thể kết thúc trận chỉ trong một nhát.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.archer.name",
+                "Value": "Cung Thủ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.archer.description",
+                "Value": "Nguồn sát thương tầm xa chủ lực, Cung Thủ đứng sau tiền tuyến và trút mưa tên lên kẻ thù, bào mòn chúng trước khi chúng kịp áp sát.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.witch.name",
+                "Value": "Phù Thủy",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "entity.witch.description",
+                "Value": "Pháp sư hỗ trợ tinh ranh, Phù Thủy làm suy yếu kẻ thù bằng lời nguyền và trợ giúp đồng đội từ xa, thường gây sát thương tầm xa để xoay chuyển cục diện trận đấu.",
                 "LocaleCode": "vi-VN"
             }
         ]

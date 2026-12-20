@@ -216,14 +216,16 @@ namespace Assets.Source.UI.Feature.Common
             {
                 try
                 {
-                    // Mirrors the ban flow: server releases the session before the client leaves
+                    // Server releases the session before the client leaves;
                     await sessionService.UnloadSession();
+                    await gameService.ReturnToSessionList();
                 }
-                finally
+                catch
                 {
-                    // Always leave gameplay, even if the unload call failed
+                    // Always leave gameplay: fall back to the main menu if anything failed
                     uiService.SetState(UIState.MainMenu);
                     gameService.End();
+                    throw;
                 }
             });
         }

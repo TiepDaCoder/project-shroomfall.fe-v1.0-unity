@@ -30,7 +30,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -42,7 +42,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -196,7 +196,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -208,7 +208,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -280,7 +280,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -304,7 +304,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -349,11 +349,6 @@
             "DefinitionID": "mushroom-fire",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "fire-shroom-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -374,7 +369,9 @@
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "fire-shroom-weapon",
-        "AttackRange": 1.5
+        "AttackRange": 1.5,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -409,7 +406,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -421,7 +418,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -575,7 +572,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -587,7 +584,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -659,7 +656,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -683,7 +680,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -728,11 +725,6 @@
             "DefinitionID": "mushroom-ice",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "ice-shroom-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -753,7 +745,9 @@
         "ThinkInterval": 0.25,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "ice-shroom-weapon",
-        "AttackRange": 3
+        "AttackRange": 3,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -788,7 +782,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -800,7 +794,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -954,7 +948,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -966,7 +960,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1038,7 +1032,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1062,7 +1056,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1107,11 +1101,6 @@
             "DefinitionID": "mushroom-earth",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "earth-shroom-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -1132,7 +1121,9 @@
         "ThinkInterval": 0.3,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "earth-shroom-weapon",
-        "AttackRange": 2
+        "AttackRange": 2,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -1167,7 +1158,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -1179,7 +1170,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -1333,7 +1324,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1345,7 +1336,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1417,7 +1408,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1441,7 +1432,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1486,11 +1477,6 @@
             "DefinitionID": "mushroom-dark",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "dark-shroom-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -1511,7 +1497,9 @@
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "dark-shroom-weapon",
-        "AttackRange": 2.5
+        "AttackRange": 2.5,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -1546,7 +1534,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -1558,7 +1546,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -1712,7 +1700,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1724,7 +1712,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1796,7 +1784,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1820,7 +1808,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -1865,11 +1853,6 @@
             "DefinitionID": "mushroom-light",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "light-shroom-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -1890,7 +1873,9 @@
         "ThinkInterval": 0.25,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "light-shroom-weapon",
-        "AttackRange": 3
+        "AttackRange": 3,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -1925,7 +1910,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -1937,7 +1922,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -2091,7 +2076,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2103,7 +2088,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2175,7 +2160,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2199,7 +2184,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2244,11 +2229,6 @@
             "DefinitionID": "mushroom-dark",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "amanita-muscaria-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -2269,7 +2249,9 @@
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "amanita-muscaria-weapon",
-        "AttackRange": 2.5
+        "AttackRange": 2.5,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -2304,7 +2286,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -2316,7 +2298,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -2470,7 +2452,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2482,7 +2464,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2554,7 +2536,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2578,7 +2560,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2623,11 +2605,6 @@
             "DefinitionID": "mushroom-fire",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "marasmius-haematocephalus-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -2648,7 +2625,9 @@
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "marasmius-haematocephalus-weapon",
-        "AttackRange": 1.5
+        "AttackRange": 1.5,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -2683,7 +2662,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -2695,7 +2674,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -2849,7 +2828,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2861,7 +2840,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2933,7 +2912,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -2957,7 +2936,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3002,11 +2981,6 @@
             "DefinitionID": "mushroom-light",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "mycena-chlorophos-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -3027,7 +3001,9 @@
         "ThinkInterval": 0.25,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "mycena-chlorophos-weapon",
-        "AttackRange": 3
+        "AttackRange": 3,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -3062,7 +3038,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -3074,7 +3050,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -3228,7 +3204,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3240,7 +3216,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3312,7 +3288,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3336,7 +3312,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3381,11 +3357,6 @@
             "DefinitionID": "mushroom-earth",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "pink-oyster-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -3406,7 +3377,9 @@
         "ThinkInterval": 0.3,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "pink-oyster-weapon",
-        "AttackRange": 2
+        "AttackRange": 2,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   },
@@ -3441,7 +3414,7 @@
             "Type": 0,
             "BaseValue": 120,
             "Min": 0,
-            "Max": 9999,
+            "Max": 120,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -3453,7 +3426,7 @@
             "Type": 1,
             "BaseValue": 80,
             "Min": 0,
-            "Max": 9999,
+            "Max": 80,
             "AttributeGrowthValues": [
               {
                 "Level": 1,
@@ -3607,7 +3580,7 @@
           },
           {
             "Type": 23,
-            "BaseValue": 0.10,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3619,7 +3592,7 @@
           },
           {
             "Type": 24,
-            "BaseValue": 0,
+            "BaseValue": 0.25,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3691,7 +3664,7 @@
           },
           {
             "Type": 30,
-            "BaseValue": 0.98,
+            "BaseValue": 0,
             "Min": -1,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3715,7 +3688,7 @@
           },
           {
             "Type": 32,
-            "BaseValue": 0.80,
+            "BaseValue": 0,
             "Min": 0,
             "Max": 1,
             "AttributeGrowthValues": [
@@ -3760,11 +3733,6 @@
             "DefinitionID": "mushroom-dark",
             "Amount": 1,
             "Quality": 0
-          },
-          {
-            "DefinitionID": "coprinus-comatus-weapon",
-            "Amount": 1,
-            "Quality": 0
           }
         ]
       },
@@ -3785,7 +3753,9 @@
         "ThinkInterval": 0.3,
         "IsAIControlled": true,
         "EquippedItemDefinitionID": "coprinus-comatus-weapon",
-        "AttackRange": 2
+        "AttackRange": 2,
+        "IsBoss": false,
+        "ExperienceReward": 20
       }
     ]
   }

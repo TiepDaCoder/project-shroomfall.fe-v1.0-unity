@@ -6,6 +6,7 @@ using Contract.DTO.Feature.Connection.Response;
 using Contract.DTO.Feature.Design.Response;
 using Contract.DTO.Feature.Game.Command;
 using Contract.DTO.Feature.Game.Response;
+using Contract.DTO.Feature.Party.Response;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Microsoft.AspNetCore.SignalR.Client;
 using Microsoft.Extensions.DependencyInjection;
@@ -22,6 +23,8 @@ namespace Assets.Source.Service
         private HubConnection connection;
         private GameService gameService;
         private AuthService authService;
+        private UIService uiService;
+        private PlayerService playerService;
         #endregion
 
         #region Properties
@@ -36,6 +39,8 @@ namespace Assets.Source.Service
         {
             gameService = Core.ServiceProvider.Get<GameService>();
             authService = Core.ServiceProvider.Get<AuthService>();
+            uiService = Core.ServiceProvider.Get<UIService>();
+            playerService = Core.ServiceProvider.Get<PlayerService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -103,6 +108,10 @@ namespace Assets.Source.Service
             CoroutineRunner.Instance.Schedule(() =>
             {
                 IsConnected = true;
+
+                // In the world (not on the menus): the room went stale while disconnected
+                if (playerService.Runtime != null)
+                    AsyncHelper.Run(uiService, () => Core.ServiceProvider.Get<SessionService>().ResyncSession());
             });
 
             return Task.CompletedTask;
@@ -159,6 +168,10 @@ namespace Assets.Source.Service
                 NetworkMethod.OnInventoryItemChanged,
                 dto => { Core.ServiceProvider.Get<PlayerService>().OnInventoryItemChanged(dto); });
 
+            connection.On<ItemCooldownStartedDTO>(
+                NetworkMethod.OnItemCooldownStarted,
+                dto => { Core.ServiceProvider.Get<PlayerService>().OnItemCooldownStarted(dto); });
+
             connection.On<object>(
                 NetworkMethod.OnInventoryCleared,
                 _ => { Core.ServiceProvider.Get<PlayerService>().OnInventoryCleared(); });
@@ -170,6 +183,10 @@ namespace Assets.Source.Service
             connection.On<QuestProgressInstanceDTO>(
                 NetworkMethod.OnQuestProgressUpdated,
                 dto => { Core.ServiceProvider.Get<PlayerService>().OnQuestProgressUpdated(dto); });
+
+            connection.On<ExperienceChangedDTO>(
+                NetworkMethod.OnExperienceChanged,
+                dto => { Core.ServiceProvider.Get<PlayerService>().OnExperienceChanged(dto); });
 
             connection.On<string>(
                 NetworkMethod.OnPlayerBanned,
@@ -189,6 +206,19 @@ namespace Assets.Source.Service
             connection.On<UpdateDefinitionNotificationDTO>(
                 NetworkMethod.OnDefinitionUpdated,
                 dto => { Core.ServiceProvider.Get<DefinitionService>().OnDefinitionUpdated(dto); });
+
+            // --- Party Service ---
+            connection.On<PartyDTO>(
+                NetworkMethod.OnPartyUpdated,
+                dto => { Core.ServiceProvider.Get<PartyService>().OnPartyUpdated(dto); });
+
+            connection.On<PartyRemovedDTO>(
+                NetworkMethod.OnPartyRemoved,
+                dto => { Core.ServiceProvider.Get<PartyService>().OnPartyRemoved(dto); });
+
+            connection.On<SaveGameDTO>(
+                NetworkMethod.OnPartyRoomChanged,
+                dto => { Core.ServiceProvider.Get<PartyService>().OnPartyRoomChanged(dto); });
 
             // --- Session Service ---
             connection.On<SaveGameDTO>(

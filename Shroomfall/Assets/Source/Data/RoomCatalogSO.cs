@@ -10,6 +10,7 @@ namespace Assets.Source.Data
         public string id;
         public Sprite icon;
         public GameObject roomPrefab;
+        public string playerClassId;
     }
 
     [CreateAssetMenu(fileName = "RoomCatalog", menuName = "Data/Room Catalog")]

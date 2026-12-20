@@ -8,5 +8,11 @@ namespace Assets.Source.UI.Model
         public string SessionId;
         public EntityAsset Entity;
         public Color SkinColor;
+        public AnimatorOverrideController[] Layers;
+        public string PlayerName;
+        public string ClassName;
+        public string CreatedText;
+        public string SavedText;
+        public bool IsNew;
     }
 }

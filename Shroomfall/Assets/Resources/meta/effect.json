@@ -430,5 +430,77 @@
     "Value": 15.0,
     "Duration": null,
     "Interval": null
+  },
+  {
+    "Id": "mallet-wooden-effect",
+    "Type": 0,
+    "AttributeType": 5,
+    "Value": 28.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "mallet-iron-effect",
+    "Type": 0,
+    "AttributeType": 5,
+    "Value": 70.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "axe-iron-effect",
+    "Type": 0,
+    "AttributeType": 5,
+    "Value": 65.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "sword-iron-large-effect",
+    "Type": 0,
+    "AttributeType": 5,
+    "Value": 60.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "molotov-effect",
+    "Type": 0,
+    "AttributeType": 5,
+    "Value": 10.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "molotov-fire-effect",
+    "Type": 0,
+    "AttributeType": 6,
+    "Value": 20.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "staff-ice-effect",
+    "Type": 0,
+    "AttributeType": 7,
+    "Value": 12.0,
+    "Duration": null,
+    "Interval": null
+  },
+  {
+    "Id": "staff-ice-shred",
+    "Type": 0,
+    "AttributeType": 24,
+    "Value": -0.25,
+    "Duration": 4.0,
+    "Interval": null
+  },
+  {
+    "Id": "staff-heal-effect",
+    "Type": 0,
+    "AttributeType": 4,
+    "Value": 25.0,
+    "Duration": null,
+    "Interval": null
   }
 ]

@@ -1,0 +1,3670 @@
+{
+  "room": {
+    "Id": "village-mill",
+    "Type": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "room.village-mill.name",
+        "DescriptionKey": "room.village-mill.description"
+      },
+      "IconID": ""
+    }
+  },
+  "cells": [
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 4,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 4,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 4,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 4,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 4,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 4,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 4,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 5,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 5,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 5,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 6,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 6,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 6,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 7,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 7,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 7,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 8,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 8,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 8,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 9,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 9,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 9,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 10,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 10,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 11,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 11,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 11,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 12,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 12,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 12,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 13,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 13,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 13,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 14,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 14,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 15,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 15,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 15,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 16,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 16,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 16,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 16,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 16,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 16,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 17,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 17,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 17,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 17,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 17,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 17,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 18,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 18,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 18,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 2,
+      "X": 18,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 18,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 18,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 19,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 19,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 19,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 20,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 20,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 21,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 21,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 21,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 22,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 22,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 22,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 23,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 23,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 23,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 24,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 24,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 25,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 25,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 25,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 26,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 26,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 26,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 27,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 27,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 27,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 28,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 28,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 28,
+      "Y": -13,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -32,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -31,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -30,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -29,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 29,
+      "Y": -28,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 29,
+      "Y": -27,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 29,
+      "Y": -26,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 29,
+      "Y": -25,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 29,
+      "Y": -24,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 1,
+      "X": 29,
+      "Y": -23,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -22,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -21,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -20,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -19,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -18,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -17,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -16,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -15,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -14,
+      "Z": 1
+    },
+    {
+      "RoomDefinitionID": "village-mill",
+      "Type": 0,
+      "X": 29,
+      "Y": -13,
+      "Z": 1
+    }
+  ],
+  "entitySpawnRules": [
+    {
+      "ID": "89ccece5-0c72-41e9-874e-61c6f3ace984",
+      "Type": 0,
+      "MinX": 17,
+      "MinY": -28,
+      "MaxX": 17,
+      "MaxY": -28,
+      "MinCount": 1,
+      "MaxCount": 1,
+      "RoomDefinitionID": "village-mill",
+      "EntityDefinitionID": "player",
+      "FromRoomDefinitionID": "village-market"
+    }
+  ]
+}

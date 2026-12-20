@@ -1,9 +1,11 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Enum;
+using Assets.Source.UI.Model;
 using Assets.Source.Utility;
 using Contract;
 using Contract.DTO.Feature.Game.Command;
 using Contract.DTO.Feature.Game.Response;
+using Contract.DTO.Feature.Party.Response;
 using Contract.DTO.Runtime.EntityDomain;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.DTO.Runtime.MetaDomain;
@@ -24,6 +26,9 @@ namespace Assets.Source.Service
         private InventoryService inventoryService;
         private UIService uiService;
         private GameService gameService;
+
+        // Item instance id -> (start time, duration), filled by the server's cooldown messages
+        private readonly Dictionary<string, (float start, float duration)> cooldowns = new();
         #endregion
 
         #region Properties
@@ -85,13 +90,18 @@ namespace Assets.Source.Service
         }
 
         public async Task UpdateAppearanceAsync(
-            string skinId,
-            Color skinColor)
+            CharacterAppearanceModel appearance)
         {
+            string Layer(AppearanceLayer layer) => appearance.LayerIDs[(int)layer] ?? string.Empty;
+
             var dto = new UpdatePlayerAppearanceDTO
             {
-                SkinID = skinId,
-                SkinColor = ColorHelper.ToHSV(skinColor),
+                SkinColor = ColorHelper.ToHSV(appearance.SkinColor),
+                HairID = Layer(AppearanceLayer.Hair),
+                ShirtID = Layer(AppearanceLayer.Shirt),
+                PantID = Layer(AppearanceLayer.Pant),
+                ShoeID = Layer(AppearanceLayer.Shoe),
+                AccessoryID = Layer(AppearanceLayer.Accessory),
             };
 
             await HttpCaller.PutAsync<UpdatePlayerAppearanceDTO, VoidResponse>(
@@ -152,6 +162,7 @@ namespace Assets.Source.Service
                     existingComp.Cores = dto.Cores ?? new List<AttributeValueInstanceDTO>();
                     existingComp.Vitals = dto.Vitals ?? new List<AttributeValueInstanceDTO>();
                     existingComp.CurrentLevel = dto.CurrentLevel;
+                    existingComp.Experience = dto.Experience;
                 }
                 else
                 {
@@ -159,6 +170,28 @@ namespace Assets.Source.Service
                 }
 
                 OnCharacteristicSync?.Invoke();
+            });
+        }
+
+        public void OnExperienceChanged(
+            ExperienceChangedDTO dto)
+        {
+            CoroutineRunner.Instance.Schedule(() =>
+            {
+                if (Runtime == null || dto == null || Runtime.Id != dto.EntityInstanceID)
+                    return;
+
+                var characteristic = Runtime.Components?.OfType<CharacteristicInstanceDTO>().FirstOrDefault();
+                if (characteristic == null)
+                    return;
+
+                characteristic.Experience = dto.Experience;
+                characteristic.CurrentLevel = dto.Level;
+                OnCharacteristicSync?.Invoke();
+
+                if (dto.LeveledUp)
+                    uiService.ShowToast(ToastType.Information, string.Format(
+                        ServiceProvider.Get<LocalizeService>().Get("player.level-up"), dto.Level));
             });
         }
 
@@ -223,6 +256,35 @@ namespace Assets.Source.Service
                 if (affectedItem != null)
                     inventoryService.SyncInventory();
             });
+        }
+
+        public void OnItemCooldownStarted(
+            ItemCooldownStartedDTO dto)
+        {
+            CoroutineRunner.Instance.Schedule(() =>
+            {
+                if (dto == null || string.IsNullOrEmpty(dto.ItemInstanceID) || dto.Duration <= 0f)
+                    return;
+
+                cooldowns[dto.ItemInstanceID] = (Time.unscaledTime, dto.Duration);
+            });
+        }
+
+        // 1 right after use, falling to 0 when the item is ready again
+        public float GetCooldownFraction(
+            string itemInstanceId)
+        {
+            if (itemInstanceId == null || !cooldowns.TryGetValue(itemInstanceId, out var cooldown))
+                return 0f;
+
+            float remaining = cooldown.duration - (Time.unscaledTime - cooldown.start);
+            if (remaining <= 0f)
+            {
+                cooldowns.Remove(itemInstanceId);
+                return 0f;
+            }
+
+            return remaining / cooldown.duration;
         }
 
         public void OnInventoryCleared()

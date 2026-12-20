@@ -3,6 +3,7 @@ using Assets.Source.Data;
 using Assets.Source.Enum;
 using Assets.Source.Service;
 using Assets.Source.UI.Component.Session;
+using Assets.Source.UI.Component.Shared;
 using Assets.Source.UI.Model;
 using Assets.Source.Utility;
 using Contract.DTO.Feature.Connection.Response;
@@ -122,6 +123,12 @@ namespace Assets.Source.UI.Feature
             {
                 SessionId = dto.PlayerInstanceID,
                 SkinColor = ColorHelper.ToColor(dto.PlayerAppearance.SkinColor),
+                Layers = ServiceProvider.Get<EntityService>().ResolveLayers(dto.PlayerAppearance),
+                PlayerName = dto.PlayerName,
+                ClassName = $"{localize.Get("session-entry.class-label")} {ClassName(dto.PlayerDefinitionID)}",
+                CreatedText = $"{localize.Get("session-entry.created")} {FormatDate(dto.CreatedAt)}",
+                SavedText = $"{localize.Get("session-entry.saved")} {FormatDate(dto.LastSavedAt)}",
+                IsNew = dto.IsNew,
             };
 
             if (entityCatalog.TryGet(dto.PlayerAppearance.SkinID, out var entityAsset))
@@ -130,6 +137,28 @@ namespace Assets.Source.UI.Feature
             }
 
             return entry;
+        }
+
+        private LocalizeService localize => ServiceProvider.Get<LocalizeService>();
+
+        // Class name from its definition; the raw id when missing or untranslated
+        private static string ClassName(
+            string classId)
+        {
+            var definitions = ServiceProvider.Get<DefinitionService>();
+            string key = definitions.GetEntityDefinition(classId)?.Presentation?.LocalizedText?.NameKey;
+            string value = definitions.GetLocalizedText(key);
+            return string.IsNullOrEmpty(value) || value == key ? classId : value;
+        }
+
+        // Server dates are UTC; sessions from before dates were recorded have none
+        private static string FormatDate(
+            System.DateTime? utc)
+        {
+            if (utc == null)
+                return "—";
+
+            return System.DateTime.SpecifyKind(utc.Value, System.DateTimeKind.Utc).ToLocalTime().ToString("yyyy-MM-dd HH:mm");
         }
         #endregion
     }

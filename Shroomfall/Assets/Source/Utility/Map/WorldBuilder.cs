@@ -25,6 +25,8 @@ namespace Assets.Source.Utility.Map
         [Header("Server Metadata")]
         [SerializeField] private Tilemap collisionLayer;
         [SerializeField] private TileBase collisionMetaTile;
+        [SerializeField] private Tilemap exitLayer;
+        [SerializeField] private TileBase exitMetaTile;
         [SerializeField] private Transform spawnContainer;
 
         [Header("Client Metadata")]
@@ -110,9 +112,24 @@ namespace Assets.Source.Utility.Map
             collisionLayer.CompressBounds();
             BoundsInt bounds = collisionLayer.cellBounds;
 
-            for (int x = bounds.xMin; x < bounds.xMax; x++)
+            // Exits may sit outside the collision bounds: cover both layers
+            int xMin = bounds.xMin, xMax = bounds.xMax, yMin = bounds.yMin, yMax = bounds.yMax;
+            if (exitLayer != null)
             {
-                for (int y = bounds.yMin; y < bounds.yMax; y++)
+                exitLayer.CompressBounds();
+                BoundsInt exitBounds = exitLayer.cellBounds;
+                if (exitBounds.size.x > 0 && exitBounds.size.y > 0)
+                {
+                    xMin = Mathf.Min(xMin, exitBounds.xMin);
+                    xMax = Mathf.Max(xMax, exitBounds.xMax);
+                    yMin = Mathf.Min(yMin, exitBounds.yMin);
+                    yMax = Mathf.Max(yMax, exitBounds.yMax);
+                }
+            }
+
+            for (int x = xMin; x < xMax; x++)
+            {
+                for (int y = yMin; y < yMax; y++)
                 {
                     Vector3Int pos = new(x, y, 0);
 
@@ -127,7 +144,9 @@ namespace Assets.Source.Utility.Map
 
                         Type = collisionLayer.HasTile(pos)
                             ? CellType.NonWalkable
-                            : CellType.Walkable
+                            : exitLayer != null && exitLayer.HasTile(pos)
+                                ? CellType.Exit
+                                : CellType.Walkable
                     });
                 }
             }
@@ -218,12 +237,14 @@ namespace Assets.Source.Utility.Map
 
             foreach (var cell in cellData)
             {
-                if (cell.Type != CellType.NonWalkable)
-                    continue;
-
-                collisionLayer.SetTile(
-                    new Vector3Int(cell.X, cell.Y, 0),
-                    collisionMetaTile);
+                if (cell.Type == CellType.NonWalkable)
+                    collisionLayer.SetTile(
+                        new Vector3Int(cell.X, cell.Y, 0),
+                        collisionMetaTile);
+                else if (cell.Type == CellType.Exit && exitLayer != null)
+                    exitLayer.SetTile(
+                        new Vector3Int(cell.X, cell.Y, 0),
+                        exitMetaTile);
             }
         }
 
@@ -275,6 +296,8 @@ namespace Assets.Source.Utility.Map
             bool clearSpawns = true)
         {
             collisionLayer?.ClearAllTiles();
+            if (exitLayer != null)
+                exitLayer.ClearAllTiles();
 
             if (clearSpawns && spawnContainer != null)
             {

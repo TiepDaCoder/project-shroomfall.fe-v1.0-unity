@@ -5,6 +5,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -19,7 +21,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -33,6 +34,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -47,7 +50,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -61,6 +63,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -75,7 +79,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -89,6 +92,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -103,7 +108,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -117,6 +121,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -131,7 +137,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -145,6 +150,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -159,7 +166,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 2
     },
     "CostConfig": {
@@ -173,6 +179,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -187,7 +195,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 4
     },
     "CostConfig": {
@@ -201,6 +208,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -215,7 +224,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 8
     },
     "CostConfig": {
@@ -229,6 +237,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -243,7 +253,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 15
     },
     "CostConfig": {
@@ -257,6 +266,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -271,7 +282,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 25
     },
     "CostConfig": {
@@ -285,6 +295,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -299,7 +311,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 50
     },
     "CostConfig": {
@@ -313,6 +324,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -327,7 +340,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 10
     },
     "CostConfig": {
@@ -352,6 +364,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -366,7 +380,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 20
     },
     "CostConfig": {
@@ -391,6 +404,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -405,7 +420,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 35
     },
     "CostConfig": {
@@ -430,6 +444,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -444,7 +460,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 60
     },
     "CostConfig": {
@@ -469,6 +484,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -483,7 +500,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 120
     },
     "CostConfig": {
@@ -508,6 +524,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -522,7 +540,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 1
     },
     "CostConfig": {
@@ -536,6 +553,8 @@
     "Category": 1,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -550,7 +569,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 1
     },
     "CostConfig": {
@@ -564,6 +582,8 @@
     "Category": 2,
     "MaxStack": 20,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -582,7 +602,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 15
     },
     "CostConfig": {
@@ -602,6 +621,8 @@
     "Category": 2,
     "MaxStack": 20,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -620,7 +641,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 15
     },
     "CostConfig": {
@@ -640,6 +660,8 @@
     "Category": 2,
     "MaxStack": 50,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -658,7 +680,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 3
     },
     "CostConfig": {
@@ -672,6 +693,8 @@
     "Category": 2,
     "MaxStack": 20,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -690,7 +713,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -704,6 +726,8 @@
     "Category": 2,
     "MaxStack": 20,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -722,7 +746,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 12
     },
     "CostConfig": {
@@ -742,6 +765,8 @@
     "Category": 2,
     "MaxStack": 50,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -760,7 +785,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 4
     },
     "CostConfig": {
@@ -774,7 +798,9 @@
     "Category": 5,
     "MaxStack": 1,
     "MaxDurability": 50,
-    "TriggeredAction": null,
+    "Cooldown": 0.6,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
     "Presentation": {
       "LocalizedText": {
         "NameKey": "item.sword-wooden.name",
@@ -790,8 +816,33 @@
       "EntityDefinitionID": "sword-wooden-projectile"
     },
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 10
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 5,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-wooden",
+              "MaterialItemDefinitionID": "wood",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 10,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-wooden",
+              "MaterialItemDefinitionID": "wood",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -810,7 +861,9 @@
     "Category": 5,
     "MaxStack": 1,
     "MaxDurability": 100,
-    "TriggeredAction": null,
+    "Cooldown": 0.6,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
     "Presentation": {
       "LocalizedText": {
         "NameKey": "item.sword-copper.name",
@@ -826,8 +879,33 @@
       "EntityDefinitionID": "sword-copper-projectile"
     },
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 30
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 15,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-copper",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 30,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-copper",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -846,7 +924,9 @@
     "Category": 5,
     "MaxStack": 1,
     "MaxDurability": 200,
-    "TriggeredAction": null,
+    "Cooldown": 0.6,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
     "Presentation": {
       "LocalizedText": {
         "NameKey": "item.sword-iron.name",
@@ -862,8 +942,33 @@
       "EntityDefinitionID": "sword-iron-projectile"
     },
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 60
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 30,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-iron",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 60,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-iron",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -882,7 +987,9 @@
     "Category": 5,
     "MaxStack": 1,
     "MaxDurability": 150,
-    "TriggeredAction": null,
+    "Cooldown": 0.6,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
     "Presentation": {
       "LocalizedText": {
         "NameKey": "item.sword-gold.name",
@@ -898,8 +1005,33 @@
       "EntityDefinitionID": "sword-gold-projectile"
     },
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 100
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 50,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-gold",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 100,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-gold",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -918,7 +1050,9 @@
     "Category": 5,
     "MaxStack": 1,
     "MaxDurability": 350,
-    "TriggeredAction": null,
+    "Cooldown": 0.6,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
     "Presentation": {
       "LocalizedText": {
         "NameKey": "item.sword-crystal.name",
@@ -934,8 +1068,33 @@
       "EntityDefinitionID": "sword-crystal-projectile"
     },
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 200
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 100,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-crystal",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 200,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-crystal",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -954,7 +1113,9 @@
     "Category": 5,
     "MaxStack": 1,
     "MaxDurability": 600,
-    "TriggeredAction": null,
+    "Cooldown": 0.6,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
     "Presentation": {
       "LocalizedText": {
         "NameKey": "item.sword-diamond.name",
@@ -970,8 +1131,33 @@
       "EntityDefinitionID": "sword-diamond-projectile"
     },
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 400
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 200,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-diamond",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 400,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-diamond",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -985,11 +1171,265 @@
     ]
   },
   {
+    "Id": "mallet-wooden",
+    "Type": 6,
+    "Category": 5,
+    "MaxStack": 1,
+    "MaxDurability": 50,
+    "Cooldown": 1.5,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.mallet-wooden.name",
+        "DescriptionKey": "item.mallet-wooden.description"
+      },
+      "IconID": "mallet-wooden"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": null,
+    "MeleeConfig": {
+      "EntityDefinitionID": "mallet-wooden-projectile"
+    },
+    "TradingConfig": {
+      "Price": 10
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 5,
+          "Materials": [
+            {
+              "ItemDefinitionID": "mallet-wooden",
+              "MaterialItemDefinitionID": "wood",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 10,
+          "Materials": [
+            {
+              "ItemDefinitionID": "mallet-wooden",
+              "MaterialItemDefinitionID": "wood",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "mallet-wooden",
+        "MaterialItemDefinitionID": "wood",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "mallet-iron",
+    "Type": 6,
+    "Category": 5,
+    "MaxStack": 1,
+    "MaxDurability": 200,
+    "Cooldown": 1.5,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.mallet-iron.name",
+        "DescriptionKey": "item.mallet-iron.description"
+      },
+      "IconID": "mallet-iron"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": null,
+    "MeleeConfig": {
+      "EntityDefinitionID": "mallet-iron-projectile"
+    },
+    "TradingConfig": {
+      "Price": 60
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 30,
+          "Materials": [
+            {
+              "ItemDefinitionID": "mallet-iron",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 60,
+          "Materials": [
+            {
+              "ItemDefinitionID": "mallet-iron",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "mallet-iron",
+        "MaterialItemDefinitionID": "bar-iron",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "axe-iron",
+    "Type": 6,
+    "Category": 5,
+    "MaxStack": 1,
+    "MaxDurability": 200,
+    "Cooldown": 1.5,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.axe-iron.name",
+        "DescriptionKey": "item.axe-iron.description"
+      },
+      "IconID": "axe-iron"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": null,
+    "MeleeConfig": {
+      "EntityDefinitionID": "axe-iron-projectile"
+    },
+    "TradingConfig": {
+      "Price": 60
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 30,
+          "Materials": [
+            {
+              "ItemDefinitionID": "axe-iron",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 60,
+          "Materials": [
+            {
+              "ItemDefinitionID": "axe-iron",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "axe-iron",
+        "MaterialItemDefinitionID": "bar-iron",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "sword-iron-large",
+    "Type": 6,
+    "Category": 5,
+    "MaxStack": 1,
+    "MaxDurability": 200,
+    "Cooldown": 1.5,
+    "EnergyConsume": 5,
+    "TriggeredAction": 2,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.sword-iron-large.name",
+        "DescriptionKey": "item.sword-iron-large.description"
+      },
+      "IconID": "sword-iron-large"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": null,
+    "MeleeConfig": {
+      "EntityDefinitionID": "sword-iron-large-projectile"
+    },
+    "TradingConfig": {
+      "Price": 60
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 30,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-iron-large",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 60,
+          "Materials": [
+            {
+              "ItemDefinitionID": "sword-iron-large",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "sword-iron-large",
+        "MaterialItemDefinitionID": "bar-iron",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
     "Id": "light-shroom-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1005,27 +1445,20 @@
       "EntityDefinitionID": "light-shroom-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "light-shroom-weapon",
-        "MaterialItemDefinitionID": "mushroom-light",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "dark-shroom-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1041,27 +1474,20 @@
       "EntityDefinitionID": "dark-shroom-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "dark-shroom-weapon",
-        "MaterialItemDefinitionID": "mushroom-dark",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "earth-shroom-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1077,27 +1503,20 @@
       "EntityDefinitionID": "earth-shroom-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "earth-shroom-weapon",
-        "MaterialItemDefinitionID": "mushroom-earth",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "fire-shroom-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1113,27 +1532,20 @@
       "EntityDefinitionID": "fire-shroom-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "fire-shroom-weapon",
-        "MaterialItemDefinitionID": "mushroom-fire",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "ice-shroom-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1149,20 +1561,11 @@
       "EntityDefinitionID": "ice-shroom-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "ice-shroom-weapon",
-        "MaterialItemDefinitionID": "mushroom-ice",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "bow-wooden",
@@ -1170,7 +1573,9 @@
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 80,
-    "TriggeredAction": null,
+    "Cooldown": 1.0,
+    "EnergyConsume": 5,
+    "TriggeredAction": 4,
     "Presentation": {
       "LocalizedText": {
         "NameKey": "item.bow-wooden.name",
@@ -1186,8 +1591,33 @@
     },
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 25
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 12,
+          "Materials": [
+            {
+              "ItemDefinitionID": "bow-wooden",
+              "MaterialItemDefinitionID": "wood",
+              "Quantity": 10
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 25,
+          "Materials": [
+            {
+              "ItemDefinitionID": "bow-wooden",
+              "MaterialItemDefinitionID": "wood",
+              "Quantity": 20
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1202,10 +1632,12 @@
   },
   {
     "Id": "bomb-ice",
-    "Type": 3,
+    "Type": 5,
     "Category": 4,
     "MaxStack": 10,
     "MaxDurability": null,
+    "Cooldown": 3,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1222,7 +1654,6 @@
     },
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 15
     },
     "CostConfig": {
@@ -1243,10 +1674,12 @@
   },
   {
     "Id": "dynamite",
-    "Type": 3,
+    "Type": 5,
     "Category": 4,
     "MaxStack": 10,
     "MaxDurability": null,
+    "Cooldown": 3,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1263,7 +1696,6 @@
     },
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "weaponsmith",
       "Price": 20
     },
     "CostConfig": {
@@ -1283,11 +1715,180 @@
     ]
   },
   {
+    "Id": "molotov",
+    "Type": 5,
+    "Category": 4,
+    "MaxStack": 10,
+    "MaxDurability": null,
+    "Cooldown": 3,
+    "EnergyConsume": 5,
+    "TriggeredAction": null,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.molotov.name",
+        "DescriptionKey": "item.molotov.description"
+      },
+      "IconID": "molotov"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "molotov-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "Price": 20
+    },
+    "CostConfig": {
+      "Method": 1
+    },
+    "RequiredMaterials": []
+  },
+  {
+    "Id": "staff-ice",
+    "Type": 7,
+    "Category": 4,
+    "MaxStack": 1,
+    "MaxDurability": 80,
+    "Cooldown": 1.2,
+    "EnergyConsume": 5,
+    "TriggeredAction": 6,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.staff-ice.name",
+        "DescriptionKey": "item.staff-ice.description"
+      },
+      "IconID": "staff-ice"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "staff-ice-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "Price": 30
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 15,
+          "Materials": [
+            {
+              "ItemDefinitionID": "staff-ice",
+              "MaterialItemDefinitionID": "mushroom-ice",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 30,
+          "Materials": [
+            {
+              "ItemDefinitionID": "staff-ice",
+              "MaterialItemDefinitionID": "mushroom-ice",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "staff-ice",
+        "MaterialItemDefinitionID": "wood",
+        "Quantity": 10
+      },
+      {
+        "ItemDefinitionID": "staff-ice",
+        "MaterialItemDefinitionID": "mushroom-ice",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "staff-heal",
+    "Type": 7,
+    "Category": 4,
+    "MaxStack": 1,
+    "MaxDurability": 80,
+    "Cooldown": 6.0,
+    "EnergyConsume": 10,
+    "TriggeredAction": 6,
+    "Presentation": {
+      "LocalizedText": {
+        "NameKey": "item.staff-heal.name",
+        "DescriptionKey": "item.staff-heal.description"
+      },
+      "IconID": "staff-heal"
+    },
+    "ConsumableConfig": null,
+    "EquippableConfig": null,
+    "PlaceableConfig": null,
+    "RangedConfig": {
+      "EntityDefinitionID": "staff-heal-projectile"
+    },
+    "MeleeConfig": null,
+    "TradingConfig": {
+      "Price": 40
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 20,
+          "Materials": [
+            {
+              "ItemDefinitionID": "staff-heal",
+              "MaterialItemDefinitionID": "mushroom-light",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 40,
+          "Materials": [
+            {
+              "ItemDefinitionID": "staff-heal",
+              "MaterialItemDefinitionID": "mushroom-light",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "CostConfig": {
+      "Method": 2
+    },
+    "RequiredMaterials": [
+      {
+        "ItemDefinitionID": "staff-heal",
+        "MaterialItemDefinitionID": "wood",
+        "Quantity": 10
+      },
+      {
+        "ItemDefinitionID": "staff-heal",
+        "MaterialItemDefinitionID": "mushroom-light",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
     "Id": "copper-head",
     "Type": 8,
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1307,8 +1908,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 20
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 10,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-head",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 3
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 20,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-head",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 6
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1327,6 +1953,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 120,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1346,8 +1974,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 35
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 18,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-chestplate",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 35,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-chestplate",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1366,6 +2019,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 110,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1385,8 +2040,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 25
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 12,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-pant",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 4
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 25,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-pant",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 8
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1405,6 +2085,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 90,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1424,8 +2106,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 15
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 8,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-shoe",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 2
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 15,
+          "Materials": [
+            {
+              "ItemDefinitionID": "copper-shoe",
+              "MaterialItemDefinitionID": "bar-copper",
+              "Quantity": 4
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1444,6 +2151,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 180,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1463,8 +2172,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 40
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 20,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-head",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 3
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 40,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-head",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 6
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1483,6 +2217,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 200,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1502,8 +2238,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 70
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 35,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-chestplate",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 70,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-chestplate",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1522,6 +2283,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 190,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1541,8 +2304,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 50
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 25,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-pant",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 4
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 50,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-pant",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 8
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1561,6 +2349,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 160,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1580,8 +2370,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 30
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 15,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-shoe",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 2
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 30,
+          "Materials": [
+            {
+              "ItemDefinitionID": "iron-shoe",
+              "MaterialItemDefinitionID": "bar-iron",
+              "Quantity": 4
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1600,6 +2415,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 140,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1620,8 +2437,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 70
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 35,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-head",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 3
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 70,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-head",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 6
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1640,6 +2482,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 160,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1660,8 +2504,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 120
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 60,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-chestplate",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 120,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-chestplate",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1680,6 +2549,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 150,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1699,8 +2570,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 90
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 45,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-pant",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 4
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 90,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-pant",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 8
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1719,6 +2615,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 130,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1739,8 +2637,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 50
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 25,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-shoe",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 2
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 50,
+          "Materials": [
+            {
+              "ItemDefinitionID": "gold-shoe",
+              "MaterialItemDefinitionID": "bar-gold",
+              "Quantity": 4
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1759,6 +2682,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 300,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1779,8 +2704,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 150
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 75,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-head",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 3
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 150,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-head",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 6
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1799,6 +2749,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 350,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1819,8 +2771,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 250
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 125,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-chestplate",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 250,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-chestplate",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1839,6 +2816,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 320,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1858,8 +2837,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 200
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 100,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-pant",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 4
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 200,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-pant",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 8
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1878,6 +2882,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 280,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1897,8 +2903,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 120
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 60,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-shoe",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 2
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 120,
+          "Materials": [
+            {
+              "ItemDefinitionID": "crystal-shoe",
+              "MaterialItemDefinitionID": "pure-crystal",
+              "Quantity": 4
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1917,6 +2948,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 500,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1936,8 +2969,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 300
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 150,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-head",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 3
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 300,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-head",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 6
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1956,6 +3014,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 600,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -1975,8 +3035,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 500
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 250,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-chestplate",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 5
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 500,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-chestplate",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 10
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -1995,6 +3080,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 550,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2014,8 +3101,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 400
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 200,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-pant",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 4
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 400,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-pant",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 8
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -2034,6 +3146,8 @@
     "Category": 0,
     "MaxStack": 1,
     "MaxDurability": 450,
+    "Cooldown": null,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2053,8 +3167,33 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "armorer",
       "Price": 250
+    },
+    "UpgradeConfig": {
+      "Steps": [
+        {
+          "From": 0,
+          "Price": 125,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-shoe",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 2
+            }
+          ]
+        },
+        {
+          "From": 1,
+          "Price": 250,
+          "Materials": [
+            {
+              "ItemDefinitionID": "diamond-shoe",
+              "MaterialItemDefinitionID": "pure-diamond",
+              "Quantity": 4
+            }
+          ]
+        }
+      ]
     },
     "CostConfig": {
       "Method": 2
@@ -2073,6 +3212,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2089,7 +3230,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "carpenter",
       "Price": 10
     },
     "CostConfig": {
@@ -2109,6 +3249,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2125,7 +3267,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "carpenter",
       "Price": 20
     },
     "CostConfig": {
@@ -2145,6 +3286,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2161,7 +3304,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "blacksmith",
       "Price": 30
     },
     "CostConfig": {
@@ -2177,10 +3319,12 @@
   },
   {
     "Id": "amanita-muscaria-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2196,27 +3340,20 @@
       "EntityDefinitionID": "amanita-muscaria-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "amanita-muscaria-weapon",
-        "MaterialItemDefinitionID": "mushroom-dark",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "marasmius-haematocephalus-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2232,27 +3369,20 @@
       "EntityDefinitionID": "marasmius-haematocephalus-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "marasmius-haematocephalus-weapon",
-        "MaterialItemDefinitionID": "mushroom-fire",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "mycena-chlorophos-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2268,27 +3398,20 @@
       "EntityDefinitionID": "mycena-chlorophos-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "mycena-chlorophos-weapon",
-        "MaterialItemDefinitionID": "mushroom-light",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "pink-oyster-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2304,27 +3427,20 @@
       "EntityDefinitionID": "pink-oyster-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "pink-oyster-weapon",
-        "MaterialItemDefinitionID": "mushroom-earth",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "coprinus-comatus-weapon",
-    "Type": 3,
+    "Type": 7,
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 100,
+    "Cooldown": 5,
+    "EnergyConsume": 5,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2340,20 +3456,11 @@
       "EntityDefinitionID": "coprinus-comatus-projectile"
     },
     "MeleeConfig": null,
-    "TradingConfig": {
-      "NPCSellerID": "merchant",
-      "Price": 50
-    },
+    "TradingConfig": null,
     "CostConfig": {
       "Method": 2
     },
-    "RequiredMaterials": [
-      {
-        "ItemDefinitionID": "coprinus-comatus-weapon",
-        "MaterialItemDefinitionID": "mushroom-dark",
-        "Quantity": 5
-      }
-    ]
+    "RequiredMaterials": []
   },
   {
     "Id": "mushroom-wood",
@@ -2361,6 +3468,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2377,7 +3486,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "carpenter",
       "Price": 10
     },
     "CostConfig": {
@@ -2391,6 +3499,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2407,7 +3517,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -2421,6 +3530,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2437,7 +3548,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -2451,6 +3561,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2467,7 +3579,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -2481,6 +3592,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2497,7 +3610,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -2511,6 +3623,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2527,7 +3641,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
@@ -2541,6 +3654,8 @@
     "Category": 3,
     "MaxStack": 99,
     "MaxDurability": null,
+    "Cooldown": 5,
+    "EnergyConsume": null,
     "TriggeredAction": null,
     "Presentation": {
       "LocalizedText": {
@@ -2557,7 +3672,6 @@
     "RangedConfig": null,
     "MeleeConfig": null,
     "TradingConfig": {
-      "NPCSellerID": "merchant",
       "Price": 5
     },
     "CostConfig": {
