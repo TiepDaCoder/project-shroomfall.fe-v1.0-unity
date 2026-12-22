@@ -1,4 +1,5 @@
 ﻿using Assets.Source.Core;
+using Assets.Source.Data;
 using Assets.Source.Service;
 using Assets.Source.UI.Component.Quest;
 using Contract.DTO.Runtime.EntityDomain.Component;
@@ -16,8 +17,8 @@ namespace Assets.Source.UI.Component.QuestProgress
     {
         #region Attributes
         [Header("References")]
+        [SerializeField] private Image typeIcon;
         [SerializeField] private TMP_Text descriptionText;
-        [SerializeField] private TMP_Text createdText;
         [SerializeField] private TMP_Text expireText;
 
         [Header("Rewards")]
@@ -26,7 +27,9 @@ namespace Assets.Source.UI.Component.QuestProgress
 
         [Header("Timer")]
         [SerializeField] private Image timerBar;
-        [SerializeField] private TMP_Text timerText;
+
+        [Header("Data")]
+        [SerializeField] private QuestTypeCatalogSO questTypeCatalog;
 
         [Header("Progress")]
         [SerializeField] private Image progressBar;
@@ -91,7 +94,7 @@ namespace Assets.Source.UI.Component.QuestProgress
             createdAtUtc = QuestItem.ToUtc(quest.CreatedAt);
             expiredAtUtc = QuestItem.ToUtc(quest.ExpiredAt);
 
-            createdText.text = createdAtUtc.ToLocalTime().ToString("dd/MM/yyyy HH:mm");
+            typeIcon.sprite = questTypeCatalog.Get(quest.Type);
             expireText.text = expiredAtUtc.ToLocalTime().ToString("dd/MM/yyyy HH:mm");
 
             RenderDescription();
@@ -126,10 +129,6 @@ namespace Assets.Source.UI.Component.QuestProgress
             timerBar.fillAmount = total <= 0
                 ? 0f
                 : Mathf.Clamp01((float)(remaining.TotalSeconds / total));
-
-            timerText.text = remaining.TotalDays >= 1
-                ? $"{(int)remaining.TotalDays}d {remaining:hh\\:mm\\:ss}"
-                : remaining.ToString(@"hh\:mm\:ss");
         }
 
         private void RenderProgress()

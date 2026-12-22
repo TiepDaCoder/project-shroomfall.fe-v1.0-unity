@@ -60,12 +60,6 @@ namespace Assets.Source.Service
             uiService.SetState(UIState.Introduction);
         }
 
-        public void StartTutorial()
-        {
-            SceneManager.LoadScene($"{Configuration.TUTORIAL_SCENE}");
-            uiService.SetState(UIState.HUD);
-        }
-
         public async Task CloseApplication()
         {
             await ServiceProvider.ShutdownAll();

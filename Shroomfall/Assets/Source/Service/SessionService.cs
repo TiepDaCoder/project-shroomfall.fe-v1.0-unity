@@ -43,12 +43,6 @@ namespace Assets.Source.Service
             await UnloadSession();
         }
 
-        public void EnterTutorial(
-            SaveGameDTO tutorialSave)
-        {
-            gameService.ConstructWorld(tutorialSave);
-        }
-
         #region Senders
         public async Task<ExistedSessionDTO> FetchSessions()
         {

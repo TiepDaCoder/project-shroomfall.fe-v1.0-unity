@@ -42,7 +42,7 @@ if (-not $SkipBuild) {
         '-projectPath', "`"$Project`"",
         '-executeMethod', 'BuildScript.BuildWindows',
         '-buildPath', "`"$BuildDir`"",
-        '-version', $Version,
+        '-buildVersion', $Version,   # not -version: Unity treats that as "print the editor version and quit"
         '-logFile', "`"$LogFile`"")
     if ($p.ExitCode -ne 0) { throw "Unity build failed (exit $($p.ExitCode)); see $LogFile" }
 }

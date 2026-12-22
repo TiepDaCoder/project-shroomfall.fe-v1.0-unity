@@ -2,6 +2,7 @@ using Contract.DTO.Feature.Party.Response;
 using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace Assets.Source.UI.Component.Party
 {
@@ -10,6 +11,9 @@ namespace Assets.Source.UI.Component.Party
         #region Attributes
         [Header("Texts")]
         [SerializeField] private TMP_Text memberText;
+
+        [Header("Class")]
+        [SerializeField] private Image classIcon;
 
         [Header("Buttons")]
         [SerializeField] private UnityEngine.UI.Button kickButton;
@@ -34,6 +38,7 @@ namespace Assets.Source.UI.Component.Party
 
         public void Bind(
             PartyMemberDTO member,
+            Sprite icon,
             string text,
             bool canKick,
             Action<string> onKick)
@@ -41,6 +46,7 @@ namespace Assets.Source.UI.Component.Party
             userId = member.UserID;
             this.onKick = onKick;
             memberText.text = text;
+            classIcon.sprite = icon;
             kickButton.gameObject.SetActive(canKick);
         }
         #endregion

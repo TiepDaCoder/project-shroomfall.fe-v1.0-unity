@@ -24,6 +24,7 @@ namespace Assets.Source.Service
         public PartyDTO Current { get; private set; }
 
         public event Action OnPartyChanged;
+        public event Action<List<PartyDTO>> OnPendingPartiesChanged;
         #endregion
 
         public PartyService() { }
@@ -106,6 +107,12 @@ namespace Assets.Source.Service
         #endregion
 
         #region Receivers
+        public void OnPendingPartiesUpdated(
+            List<PartyDTO> parties)
+        {
+            CoroutineRunner.Instance.Schedule(() => OnPendingPartiesChanged?.Invoke(parties ?? new List<PartyDTO>()));
+        }
+
         public void OnPartyUpdated(
             PartyDTO dto)
         {

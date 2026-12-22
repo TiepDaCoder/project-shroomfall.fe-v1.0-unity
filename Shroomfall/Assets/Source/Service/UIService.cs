@@ -75,6 +75,9 @@ namespace Assets.Source.Service
             if (State == state)
                 return;
 
+            if (State == UIState.HUD)
+                CloseAllPopups();
+
             ShowMainMenu = state == UIState.MainMenu;
             ShowCreateSession = state == UIState.CreateSession;
             ShowListSession = state == UIState.ListSession;

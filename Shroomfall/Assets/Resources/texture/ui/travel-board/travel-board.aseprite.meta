@@ -127,7 +127,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: travel-board
     originalName: 
-    pivot: {x: 0.49905482, y: 0}
+    pivot: {x: 0.5, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -135,7 +135,7 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 529
+      width: 560
       height: 352
     spriteID: 8101bcd147031724cb9d7c254fb420eb
     spriteBone: []
@@ -167,7 +167,7 @@ ScriptedImporter:
       cellRect:
         x: 0
         y: 0
-        width: 529
+        width: 560
         height: 352
       spriteId: 8101bcd147031724cb9d7c254fb420eb
     linkedCells: []
@@ -191,4 +191,4 @@ ScriptedImporter:
   generatePhysicsShape: 0
   secondarySpriteTextures: []
   previousTextureSize: {x: 1024, y: 512}
-  canvasSize: {x: 528, y: 352}
+  canvasSize: {x: 560, y: 352}

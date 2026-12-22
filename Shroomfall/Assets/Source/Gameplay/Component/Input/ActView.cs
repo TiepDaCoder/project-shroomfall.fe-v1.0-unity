@@ -18,9 +18,8 @@ namespace Assets.Source.Gameplay.Component.Input
     public class ActView : MonoBehaviour
     {
         #region Attributes
-        [Header("Tutorial Configuration")]
+        [Header("Movement")]
         [SerializeField] private Rigidbody2D rb;
-        [SerializeField] private float moveSpeed = 5f;
         [SerializeField] private VisualView visualView;
 
         [Header("Placement")]
@@ -33,7 +32,6 @@ namespace Assets.Source.Gameplay.Component.Input
         private PlayerService playerService;
         private InventoryService inventoryService;
         private UIService uiService;
-        private TutorialService tutorialService;
         private EntityService entityService;
         private GameService gameService;
         private CursorService cursorService;
@@ -57,7 +55,6 @@ namespace Assets.Source.Gameplay.Component.Input
             playerService = ServiceProvider.Get<PlayerService>();
             inventoryService = ServiceProvider.Get<InventoryService>();
             uiService = ServiceProvider.Get<UIService>();
-            tutorialService = ServiceProvider.Get<TutorialService>();
             entityService = ServiceProvider.Get<EntityService>();
             gameService = ServiceProvider.Get<GameService>();
             cursorService = ServiceProvider.Get<CursorService>();
@@ -215,16 +212,10 @@ namespace Assets.Source.Gameplay.Component.Input
             inventoryService.OnSelectedItemChanged -= OnSelectedItemChanged;
         }
 
+        // Position is server-authoritative; the body must never drift on its own
         private void FixedUpdate()
         {
-            if (uiService.IsBackpackOpen || IsTyping() || (tutorialService != null && !tutorialService.IsActive))
-            {
-                rb.linearVelocity = Vector2.zero;
-                return;
-            }
-
-            Vector2 dir = new Vector2(GetHorizontalInput(Keyboard.current), GetVerticalInput(Keyboard.current)).normalized;
-            rb.linearVelocity = dir * moveSpeed;
+            rb.linearVelocity = Vector2.zero;
         }
 
         private void StopMovement()
@@ -324,12 +315,6 @@ namespace Assets.Source.Gameplay.Component.Input
         private void SyncMovementToServer(
             Vector2 direction)
         {
-            // If running a tutorial locally without server sync, you can branch here
-            if (tutorialService != null && tutorialService.IsActive)
-            {
-                return;
-            }
-
             AsyncHelper.Run(async () =>
             {
                 await playerService.MoveAsync(direction);

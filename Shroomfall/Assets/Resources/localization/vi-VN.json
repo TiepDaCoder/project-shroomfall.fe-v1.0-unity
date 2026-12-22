@@ -485,6 +485,10 @@
       "value": "Email này đã được đăng ký."
     },
     {
+      "key": "application.identity-handler.name-already-exists",
+      "value": "Tên người dùng này đã được sử dụng."
+    },
+    {
       "key": "application.identity-handler.register-email-required",
       "value": "Vui lòng nhập email."
     },
@@ -1046,7 +1050,7 @@
     },
     {
       "key": "create-session-view.create-session-header",
-      "value": "Tạo Tiến Trình Mới"
+      "value": "Tạo Phiên Chơi Mới"
     },
     {
       "key": "create-session-view.class-guidance-header",
@@ -1063,6 +1067,14 @@
     {
       "key": "create-session-view.item-header",
       "value": "Hành trang khởi đầu"
+    },
+    {
+      "key": "create-session-view.customize-guidance-header",
+      "value": "Mô tả nhân vật của bạn!"
+    },
+    {
+      "key": "create-session-view.customize-guidance-subtitle",
+      "value": "Mỗi nhà phiêu lưu đều có nét riêng! Hãy đặt tên và tùy chỉnh diện mạo nhân vật với trang phục, kiểu tóc, màu da, giày dép và phụ kiện sao cho phù hợp với hệ nhân vật mà bạn đã lựa chọn:"
     },
     {
       "key": "create-session-view.name-header",
@@ -1714,7 +1726,7 @@
     },
     {
       "key": "list-session-view.list-session-header",
-      "value": "Tiến trình chơi"
+      "value": "Phiên chơi"
     },
     {
       "key": "list-session-view.create-session-btn",
@@ -1793,10 +1805,6 @@
       "value": "Phần thưởng"
     },
     {
-      "key": "quest-progress-item.reward-header",
-      "value": "Phần thưởng"
-    },
-    {
       "key": "quest-view.identification-btn",
       "value": "Thử thách nhận diện"
     },
@@ -1811,6 +1819,18 @@
     {
       "key": "quest-view.quest-header",
       "value": "Nhiệm vụ"
+    },
+    {
+      "key": "quest-view.progress-reward-header",
+      "value": "Phần thưởng"
+    },
+    {
+      "key": "quest-view.quest-tab-btn",
+      "value": "Nhiệm vụ"
+    },
+    {
+      "key": "quest-view.progress-tab-btn",
+      "value": "Tiến độ"
     },
     {
       "key": "report-view.report-header",
@@ -2029,6 +2049,18 @@
       "value": "Tham gia"
     },
     {
+      "key": "travel-board-view.join-by-code-header",
+      "value": "Tham gia bằng mã phòng:"
+    },
+    {
+      "key": "travel-board-view.run-header",
+      "value": "Cốt truyện - Hành trình"
+    },
+    {
+      "key": "travel-board-view.level-header",
+      "value": "Màn chơi - Khu vực"
+    },
+    {
       "key": "travel-board-view.leave-party-btn",
       "value": "Rời nhóm"
     },
@@ -2045,12 +2077,24 @@
       "value": "Mã 6 chữ số"
     },
     {
-      "key": "travel-board-view.party-summary",
-      "value": "{0} · tầng {1}/{2} · {3}/{4} người"
+      "key": "party-member-icon.level",
+      "value": "Cấp {0}"
+    },
+    {
+      "key": "party-entry.code",
+      "value": "Mã: {0}"
+    },
+    {
+      "key": "travel-board-view.my-party-code",
+      "value": "Mã phòng của tôi: {0}"
+    },
+    {
+      "key": "travel-board-view.party-level",
+      "value": "{1} · Cấp {0}"
     },
     {
       "key": "travel-board-view.member-line",
-      "value": "Cấp {0}{1}{2}"
+      "value": "{3} · {4} · Cấp {0}{1}{2}"
     },
     {
       "key": "travel-board-view.member-owner",

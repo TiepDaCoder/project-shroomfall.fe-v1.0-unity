@@ -134,14 +134,14 @@ MonoBehaviour:
     icon: {fileID: 0}
     animatorOverride: {fileID: 22100000, guid: 84d77dd97979c1b4a84dea4d2cff734b, type: 2}
   - id: knight
-    icon: {fileID: 0}
+    icon: {fileID: 2753883828704465768, guid: 464018915d85db94eb35dcdca896bd72, type: 3}
     animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}
   - id: witch
-    icon: {fileID: 0}
+    icon: {fileID: 751487725448858210, guid: 464018915d85db94eb35dcdca896bd72, type: 3}
     animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}
   - id: archer
-    icon: {fileID: 0}
+    icon: {fileID: 935497399962716225, guid: 464018915d85db94eb35dcdca896bd72, type: 3}
     animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}
   - id: berserker
-    icon: {fileID: 0}
+    icon: {fileID: -1081407317137380541, guid: 464018915d85db94eb35dcdca896bd72, type: 3}
     animatorOverride: {fileID: 22100000, guid: 73c8517141fa133498a600f4e40c63b7, type: 2}

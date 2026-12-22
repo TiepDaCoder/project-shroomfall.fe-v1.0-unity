@@ -57,6 +57,7 @@ namespace Assets.Source.UI.Feature
         [SerializeField] private Scroll accessoryScroll;
         [SerializeField] private HSVCollector skinColorCollector;
         [SerializeField] private EntityPreviewView preview;
+        [SerializeField] private Image selectedClassImage;
 
         [Header("Data")]
         [SerializeField] private RoomCatalogSO roomCatalog;
@@ -269,6 +270,9 @@ namespace Assets.Source.UI.Feature
                 SkinColor = Color.white
             };
             direction = EntityDirection.DOWN;
+
+            // Same icon as the class button the player clicked
+            selectedClassImage.sprite = room.icon;
 
             nameTextField.text = string.Empty;
             foreach (var scroll in layerScrolls)

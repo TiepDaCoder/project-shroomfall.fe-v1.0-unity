@@ -124,7 +124,7 @@
           },
           {
             "Type": 17,
-            "BaseValue": 2.8,
+            "BaseValue": 3.8,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [
@@ -516,7 +516,7 @@
           },
           {
             "Type": 17,
-            "BaseValue": 2.6,
+            "BaseValue": 3.6,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [
@@ -908,7 +908,7 @@
           },
           {
             "Type": 17,
-            "BaseValue": 3.2,
+            "BaseValue": 4.2,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [
@@ -1300,7 +1300,7 @@
           },
           {
             "Type": 17,
-            "BaseValue": 2.8,
+            "BaseValue": 3.8,
             "Min": 0,
             "Max": 9999,
             "AttributeGrowthValues": [

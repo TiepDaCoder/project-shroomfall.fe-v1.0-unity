@@ -1,4 +1,5 @@
 ﻿using Assets.Source.Core;
+using Assets.Source.Data;
 using Assets.Source.Service;
 using Contract.DTO.Runtime.MetaDomain;
 using Contract.Enum.MetaDomain.Quest;
@@ -28,10 +29,8 @@ namespace Assets.Source.UI.Component.Quest
         [Header("Buttons")]
         [SerializeField] private UnityEngine.UI.Button acceptButton;
 
-        [Header("Type Icons")]
-        [SerializeField] private Sprite identificationIcon;
-        [SerializeField] private Sprite categorizingIcon;
-        [SerializeField] private Sprite shootingIcon;
+        [Header("Data")]
+        [SerializeField] private QuestTypeCatalogSO questTypeCatalog;
 
         private LocalizeService localizeService;
         private QuestInstanceDTO quest;
@@ -83,13 +82,7 @@ namespace Assets.Source.UI.Component.Quest
             createdAtUtc = ToUtc(quest.CreatedAt);
             expiredAtUtc = ToUtc(quest.ExpiredAt);
 
-            typeIcon.sprite = quest.Type switch
-            {
-                QuestType.Identification => identificationIcon,
-                QuestType.Categorizing => categorizingIcon,
-                QuestType.Shooting => shootingIcon,
-                _ => null
-            };
+            typeIcon.sprite = questTypeCatalog.Get(quest.Type);
 
             expireText.text = expiredAtUtc.ToLocalTime().ToString("dd/MM/yyyy HH:mm");
 

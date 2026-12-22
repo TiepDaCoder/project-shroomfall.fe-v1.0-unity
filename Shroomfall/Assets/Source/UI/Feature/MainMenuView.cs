@@ -3,7 +3,6 @@ using Assets.Source.Enum;
 using Assets.Source.Service;
 using Assets.Source.Utility;
 using UnityEngine;
-using UnityEngine.Serialization;
 using UnityEngine.UI;
 
 namespace Assets.Source.UI.Feature
@@ -15,7 +14,6 @@ namespace Assets.Source.UI.Feature
         [SerializeField] private GameObject canvas;
 
         [Header("Buttons")]
-        [FormerlySerializedAs("tutorialButton")]
         [SerializeField] private Button sessionsButton;
         [SerializeField] private Button signInButton;
         [SerializeField] private Button signUpButton;

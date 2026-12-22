@@ -93,7 +93,7 @@ namespace Assets.Source.Utility
                     // Deserialize the structured API Error payload
                     var error = JsonConvert.DeserializeObject<ApiErrorDTO>(body);
 
-                    // A deactivated account's message carries the user id to give the moderator, so show it as sent
+                    // A deactivated account's message carries the user name to give the moderator, so show it as sent
                     if (error != null && error.Code == DomainCode.UserCode.AccountDeactivated && !string.IsNullOrWhiteSpace(error.Message))
                     {
                         displayMessage = error.Message;

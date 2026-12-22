@@ -1184,6 +1184,16 @@
                 "Key": "entity.witch.description",
                 "Value": "A cunning support caster, the Witch weakens enemies with curses and aids her allies from afar, usually dealing damage at range while turning the tide of battle.",
                 "LocaleCode": "en-US"
+            },
+            {
+                "Key": "run.main-run.name",
+                "Value": "Fungos",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "run.main-run.description",
+                "Value": "Journey through the forest and village to reach the castle, defeat Fungos to become a legendary guardian.",
+                "LocaleCode": "en-US"
             }
         ]
     },
@@ -2165,7 +2175,7 @@
             },
             {
                 "Key": "room.castle-throne-hall.name",
-                "Value": "Đại Sảnh Ngai Vàng",
+                "Value": "Đại Sảnh",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -2371,6 +2381,16 @@
             {
                 "Key": "entity.witch.description",
                 "Value": "Pháp sư hỗ trợ tinh ranh, Phù Thủy làm suy yếu kẻ thù bằng lời nguyền và trợ giúp đồng đội từ xa, thường gây sát thương tầm xa để xoay chuyển cục diện trận đấu.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "run.main-run.name",
+                "Value": "Fungos",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "run.main-run.description",
+                "Value": "Băng qua rừng và làng, tiến đến lâu đài, đánh bại Fungos và trở thành Vệ Binh Huyền Thoại.",
                 "LocaleCode": "vi-VN"
             }
         ]

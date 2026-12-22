@@ -2,9 +2,11 @@ using Assets.Source.Core;
 using Assets.Source.Data;
 using Assets.Source.Service;
 using Assets.Source.UI.Component.Party;
+using Assets.Source.UI.Component.Shared;
 using Assets.Source.UI.Model;
 using Assets.Source.Utility;
 using Contract;
+using Contract.DTO.Definition.LocalizationDomain;
 using Contract.DTO.Feature.Party.Response;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.Enum.WorldDomain;
@@ -39,17 +41,29 @@ namespace Assets.Source.UI.Feature.Common
 
         [Header("Party - create tab")]
         [SerializeField] private GameObject createPartyPanel;
-        [SerializeField] private List<RunButtonModel> runButtons = new();
-        [SerializeField] private Transform levelContent;
-        [SerializeField] private LevelItem levelItemPrefab;
-        [SerializeField] private RoomCatalogSO roomCatalog;
+        [SerializeField] private GameObject runSelectionPage;
+        [SerializeField] private Transform runContent;
+        [SerializeField] private RunItem runItemPrefab;
+        [SerializeField] private RunCatalogSO runCatalog;
+        [SerializeField] private GameObject levelSelectionPage;
+        [SerializeField] private List<RunMapModel> runMaps = new();
+        [SerializeField] private Color lockedLevelTint = new(0.45f, 0.45f, 0.45f, 1f);
+        [SerializeField] private Button levelBackButton;
+        [SerializeField] private TMP_Text runNameText;
+        [SerializeField] private TMP_Text runDescriptionText;
+        [SerializeField] private TMP_Text levelNameText;
+        [SerializeField] private TMP_Text levelDescriptionText;
 
         [Header("Party - my party")]
         [SerializeField] private GameObject myPartyPanel;
         [SerializeField] private TMP_Text partyCodeText;
-        [SerializeField] private TMP_Text partySummaryText;
+        [SerializeField] private TMP_Text myRunNameText;
+        [SerializeField] private TMP_Text myRunDescriptionText;
+        [SerializeField] private TMP_Text myLevelNameText;
+        [SerializeField] private TMP_Text myLevelDescriptionText;
         [SerializeField] private Transform memberContent;
         [SerializeField] private PartyMemberEntry memberEntryPrefab;
+        [SerializeField] private EntityCatalogSO entityCatalog;
         [SerializeField] private Button leavePartyButton;
         [SerializeField] private Button startRunButton;
 
@@ -58,8 +72,10 @@ namespace Assets.Source.UI.Feature.Common
         private PlayerService playerService;
         private LocalizeService localizeService;
         private DefinitionService definitionService;
-        private readonly List<LevelItem> levelItems = new();
+        private readonly List<RunItem> runItems = new();
+        private RunMapModel selectedRun;
         private string selectedRunId;
+        private int selectedLevel;
         private bool isCreateTab;
         private bool isInteractable = true;
         #endregion
@@ -83,11 +99,21 @@ namespace Assets.Source.UI.Feature.Common
 
             // Buttons
             closeButton.onClick.AddListener(Close);
-            foreach (var runButton in runButtons)
-            {
-                string runId = runButton.RunId;
-                runButton.Button.onClick.AddListener(() => RenderLevels(runId));
-            }
+            foreach (var map in runMaps)
+                foreach (var level in map.Levels)
+                {
+                    int number = level.LevelNumber;
+                    level.Button.onClick.AddListener(() =>
+                    {
+                        // Locked levels still show their name and description
+                        SelectLevel(number);
+                        if (IsLevelOpen(number))
+                            CreateParty();
+                    });
+                    // Hovering shows the level's name and description too
+                    level.Button.gameObject.AddComponent<PointerEnterRelay>().OnEntered += () => SelectLevel(number);
+                }
+            levelBackButton.onClick.AddListener(ShowRunSelection);
 
             joinTabButton.onClick.AddListener(() => ShowTab(false));
             createTabButton.onClick.AddListener(() => ShowTab(true));
@@ -97,6 +123,7 @@ namespace Assets.Source.UI.Feature.Common
 
             // Party
             partyService.OnPartyChanged += RenderParty;
+            partyService.OnPendingPartiesChanged += OnPendingPartiesChanged;
             codeInput.characterLimit = Constraint.PARTY_CODE_LENGTH;
             codeInput.contentType = TMP_InputField.ContentType.IntegerNumber;
 
@@ -112,8 +139,10 @@ namespace Assets.Source.UI.Feature.Common
 
             // Buttons
             closeButton.onClick.RemoveAllListeners();
-            foreach (var runButton in runButtons)
-                runButton.Button.onClick.RemoveAllListeners();
+            foreach (var map in runMaps)
+                foreach (var level in map.Levels)
+                    level.Button.onClick.RemoveAllListeners();
+            levelBackButton.onClick.RemoveAllListeners();
 
             joinTabButton.onClick.RemoveAllListeners();
             createTabButton.onClick.RemoveAllListeners();
@@ -123,6 +152,7 @@ namespace Assets.Source.UI.Feature.Common
 
             // Party
             partyService.OnPartyChanged -= RenderParty;
+            partyService.OnPendingPartiesChanged -= OnPendingPartiesChanged;
         }
 
         public void Open()
@@ -130,7 +160,8 @@ namespace Assets.Source.UI.Feature.Common
             canvas.SetActive(true);
 
             ShowTab(false);
-            RenderLevels(selectedRunId ?? runButtons.FirstOrDefault()?.RunId);
+            RenderRuns();
+            ShowRunSelection();
             Refresh();
         }
 
@@ -139,14 +170,10 @@ namespace Assets.Source.UI.Feature.Common
         {
             isInteractable = interactable;
             closeButton.interactable = interactable;
-            // A run can only be picked while not already in a party
-            foreach (var runButton in runButtons)
-                runButton.Button.interactable = interactable && partyService.Current == null;
-
             joinCodeButton.interactable = interactable;
             UpdateTabButtons();
-            foreach (var item in levelItems)
-                item.SetInteractable(interactable && partyService.Current == null);
+            UpdatePickButtons();
+            levelBackButton.interactable = interactable;
             leavePartyButton.interactable = interactable;
             startRunButton.interactable = interactable;
         }
@@ -185,40 +212,114 @@ namespace Assets.Source.UI.Feature.Common
             });
         }
 
-        // Picking a run lists its levels; levels above the player's level stay locked
-        private void RenderLevels(
+        private void RenderRuns()
+        {
+            for (int i = runContent.childCount - 1; i >= 0; i--)
+                Destroy(runContent.GetChild(i).gameObject);
+            runItems.Clear();
+
+            foreach (var run in definitionService.Snapshot.Runs.Where(r => runMaps.Any(m => m.RunId == r.Id)))
+            {
+                runCatalog.TryGet(run.Id, out var asset);
+                var item = Instantiate(runItemPrefab, runContent);
+                item.Bind(run.Id,
+                    asset?.icon,
+                    definitionService.GetLocalizedText($"run.{run.Id}.name"),
+                    definitionService.GetLocalizedText($"run.{run.Id}.description"),
+                    SelectRun);
+                runItems.Add(item);
+            }
+            UpdatePickButtons();
+        }
+
+        private void ShowRunSelection()
+        {
+            selectedRun = null;
+            selectedRunId = null;
+            selectedLevel = 0;
+            runSelectionPage.SetActive(true);
+            levelSelectionPage.SetActive(false);
+        }
+
+        private void SelectRun(
             string runId)
         {
-            if (string.IsNullOrWhiteSpace(runId))
+            var map = runMaps.FirstOrDefault(m => m.RunId == runId);
+            if (map == null)
                 return;
 
+            selectedRun = map;
             selectedRunId = runId;
-            for (int i = levelContent.childCount - 1; i >= 0; i--)
-                Destroy(levelContent.GetChild(i).gameObject);
-            levelItems.Clear();
+            runNameText.text = definitionService.GetLocalizedText($"run.{runId}.name");
+            runDescriptionText.text = definitionService.GetLocalizedText($"run.{runId}.description");
+            foreach (var m in runMaps)
+                m.Map.SetActive(m == map);
 
-            int playerLevel = PlayerLevel();
-            bool canCreate = partyService.Current == null;
-            foreach (var runLevel in definitionService.Snapshot.RunLevels
-                .Where(l => l.RunDefinitionID == runId)
-                .OrderBy(l => l.LevelNumber))
+            runSelectionPage.SetActive(false);
+            levelSelectionPage.SetActive(true);
+            SelectLevel(0);
+            UpdatePickButtons();
+        }
+
+        private void UpdatePickButtons()
+        {
+            bool canPick = isInteractable && partyService.Current == null;
+            foreach (var item in runItems)
+                item.SetInteractable(canPick);
+
+            if (selectedRun == null)
+                return;
+
+            // Every level stays clickable to read it; the ones that can't be started are greyed out
+            foreach (var level in selectedRun.Levels)
             {
-                roomCatalog.TryGet(runLevel.RoomDefinitionID, out var room);
-                var item = Instantiate(levelItemPrefab, levelContent);
-                item.Bind(runLevel.LevelNumber, room?.icon, runLevel.LevelNumber <= playerLevel, CreateParty);
-                item.SetInteractable(canCreate);
-                levelItems.Add(item);
+                level.Button.interactable = isInteractable;
+                if (level.Button.targetGraphic != null)
+                    level.Button.targetGraphic.color = IsLevelOpen(level.LevelNumber) ? Color.white : lockedLevelTint;
             }
         }
 
-        // Picking a level creates a pending party for the selected run; OnPartyChanged then shows the my-party panel
-        private void CreateParty(
-            int startLevel)
+        // Startable: outside a party, at or below the player's level, and defined for the run
+        private bool IsLevelOpen(
+            int level)
         {
-            if (string.IsNullOrWhiteSpace(selectedRunId) || partyService.Current != null)
+            return isInteractable
+                && partyService.Current == null
+                && level <= PlayerLevel()
+                && definitionService.Snapshot.RunLevels.Any(l => l.RunDefinitionID == selectedRunId && l.LevelNumber == level);
+        }
+
+        private void SelectLevel(
+            int level)
+        {
+            selectedLevel = level;
+            var text = LevelText(selectedRunId, level);
+
+            levelNameText.text = definitionService.GetLocalizedText(text?.NameKey);
+            levelDescriptionText.text = definitionService.GetLocalizedText(text?.DescriptionKey);
+        }
+
+        private LocalizedTextDTO LevelText(
+            string runId,
+            int level)
+        {
+            var room = definitionService.Snapshot.RunLevels
+                .FirstOrDefault(l => l.RunDefinitionID == runId && l.LevelNumber == level)?.RoomDefinitionID;
+            return definitionService.Snapshot.Rooms.FirstOrDefault(r => r.Id == room)?.Presentation?.LocalizedText;
+        }
+
+        private Sprite ClassIcon(
+            string entityDefinitionId)
+        {
+            return entityCatalog.TryGet(entityDefinitionId ?? string.Empty, out var asset) ? asset.icon : null;
+        }
+
+        private void CreateParty()
+        {
+            if (string.IsNullOrWhiteSpace(selectedRunId) || selectedLevel <= 0 || partyService.Current != null)
                 return;
 
-            AsyncHelper.Run(uiService, () => partyService.CreateParty(selectedRunId, startLevel));
+            AsyncHelper.Run(uiService, () => partyService.CreateParty(selectedRunId, selectedLevel));
         }
 
         private void JoinParty(
@@ -255,10 +356,7 @@ namespace Assets.Source.UI.Feature.Common
             var party = partyService.Current;
             noPartyPanel.SetActive(party == null);
             myPartyPanel.SetActive(party != null);
-            foreach (var runButton in runButtons)
-                runButton.Button.interactable = party == null;
-            foreach (var item in levelItems)
-                item.SetInteractable(party == null);
+            UpdatePickButtons();
 
             for (int i = memberContent.childCount - 1; i >= 0; i--)
                 Destroy(memberContent.GetChild(i).gameObject);
@@ -270,19 +368,35 @@ namespace Assets.Source.UI.Feature.Common
             bool isOwner = myUserId != null && myUserId == party.OwnerUserID;
             bool pending = party.State == PartyState.Pending;
 
-            partyCodeText.text = party.Code;
-            partySummaryText.text = Summary(party);
+            partyCodeText.text = string.Format(localizeService.Get("travel-board-view.my-party-code"), party.Code);
+
+            // The run and the level the party starts at
+            var levelText = LevelText(party.RunDefinitionID, party.StartLevel);
+            myRunNameText.text = definitionService.GetLocalizedText($"run.{party.RunDefinitionID}.name");
+            myRunDescriptionText.text = definitionService.GetLocalizedText($"run.{party.RunDefinitionID}.description");
+            myLevelNameText.text = definitionService.GetLocalizedText(levelText?.NameKey);
+            myLevelDescriptionText.text = definitionService.GetLocalizedText(levelText?.DescriptionKey);
             startRunButton.gameObject.SetActive(isOwner && pending);
 
             foreach (var member in party.Members)
             {
                 var entry = Instantiate(memberEntryPrefab, memberContent);
+                var className = definitionService.GetLocalizedText(definitionService.GetEntityDefinition(member.EntityDefinitionID)?.Presentation?.LocalizedText?.NameKey);
                 var text = string.Format(localizeService.Get("travel-board-view.member-line"),
                     member.Level,
                     member.UserID == party.OwnerUserID ? localizeService.Get("travel-board-view.member-owner") : "",
-                    member.IsOnline ? "" : localizeService.Get("travel-board-view.member-offline"));
-                entry.Bind(member, text, isOwner && pending && member.UserID != myUserId, KickMember);
+                    member.IsOnline ? "" : localizeService.Get("travel-board-view.member-offline"),
+                    member.PlayerName,
+                    className);
+                entry.Bind(member, ClassIcon(member.EntityDefinitionID), text, isOwner && pending && member.UserID != myUserId, KickMember);
             }
+        }
+
+        private void OnPendingPartiesChanged(
+            List<PartyDTO> parties)
+        {
+            if (canvas.activeSelf)
+                RenderPending(parties);
         }
 
         private void RenderPending(
@@ -300,19 +414,16 @@ namespace Assets.Source.UI.Feature.Common
                 bool canJoin = partyService.Current == null
                     && level >= party.StartLevel
                     && party.Members.Count < Constraint.PARTY_MAX_MEMBERS;
-                entry.Bind(party, Summary(party), canJoin, JoinParty);
+                var levelLabel = string.Format(localizeService.Get("travel-board-view.party-level"),
+                    party.StartLevel,
+                    definitionService.GetLocalizedText(LevelText(party.RunDefinitionID, party.StartLevel)?.NameKey));
+                entry.Bind(party,
+                    definitionService.GetLocalizedText($"run.{party.RunDefinitionID}.name"),
+                    levelLabel,
+                    ClassIcon,
+                    canJoin,
+                    JoinParty);
             }
-        }
-
-        private string Summary(
-            PartyDTO party)
-        {
-            return string.Format(localizeService.Get("travel-board-view.party-summary"),
-                party.RunDefinitionID,
-                party.State == PartyState.Running ? party.CurrentLevel : party.StartLevel,
-                party.FinalLevel,
-                party.Members.Count,
-                Constraint.PARTY_MAX_MEMBERS);
         }
 
         private int PlayerLevel()

@@ -103,9 +103,9 @@ namespace Assets.Source.UI.Feature.Common
 
         private void LoadCreatures()
         {
-            // Only creatures that have art in the catalog can be previewed
+            // Only creatures with catalog art and an icon are real in-game ones; dummies have no icon
             creatures = definitionService.GetEntityDefinitions(EntityType.Creature)
-                .Where(x => entityCatalog.TryGet(x.Id, out _))
+                .Where(x => entityCatalog.TryGet(x.Id, out _) && TryGetIcon(x, out _))
                 .OrderBy(x => x.Id)
                 .ToList();
 
@@ -146,20 +146,26 @@ namespace Assets.Source.UI.Feature.Common
             var skinColor = appearance != null ? ColorHelper.ToColor(appearance.SkinColor) : Color.white;
             preview.Apply(asset, skinColor, EntityDirection.DOWN);
 
-            // Icon: Presentation.IconID when set, else the creature's own catalog entry
-            var presentation = definition.Presentation;
-            var iconId = string.IsNullOrWhiteSpace(presentation?.IconID) ? definition.Id : presentation.IconID;
-            if (entityCatalog.TryGet(iconId, out var iconAsset) && iconAsset.icon != null)
+            if (TryGetIcon(definition, out var sprite))
             {
-                icon.sprite = iconAsset.icon;
+                icon.sprite = sprite;
                 icon.enabled = true;
             }
 
             // Texts: fall back to the id while a creature has no localized name yet
-            var text = presentation?.LocalizedText;
+            var text = definition.Presentation?.LocalizedText;
             var name = definitionService.GetLocalizedText(text?.NameKey);
             nameText.text = (string.IsNullOrEmpty(name) ? definition.Id : name).ToLowerInvariant();
             descriptionText.text = definitionService.GetLocalizedText(text?.DescriptionKey);
+        }
+
+        private bool TryGetIcon(
+            EntityDefinitionDTO definition,
+            out Sprite sprite)
+        {
+            var iconId = string.IsNullOrWhiteSpace(definition.Presentation?.IconID) ? definition.Id : definition.Presentation.IconID;
+            sprite = entityCatalog.TryGet(iconId, out var asset) ? asset.icon : null;
+            return sprite != null;
         }
         #endregion
     }

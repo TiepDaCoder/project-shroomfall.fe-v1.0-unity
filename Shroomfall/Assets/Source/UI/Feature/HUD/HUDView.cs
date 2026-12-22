@@ -1,5 +1,6 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Service;
+using Assets.Source.UI.Component.QuestProgress;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -34,7 +35,15 @@ namespace Assets.Source.UI.Feature.HUD
         [Header("Backgrounds")]
         [SerializeField] private GameObject tabBackground;
 
+        [Header("Quest Update Notify")]
+        [SerializeField] private MushroomParticle mushroomParticlePrefab;
+        [Tooltip("Parent the particles spawn under; put it above the HUD so they draw on top.")]
+        [SerializeField] private RectTransform particleRoot;
+        [SerializeField] private int particleBurstCount = 30;
+        [SerializeField] private GameObject questUpdateIndicator;
+
         private UIService uiService;
+        private PlayerService playerService;
 
         private IHUDView currentView;
         #endregion
@@ -46,11 +55,18 @@ namespace Assets.Source.UI.Feature.HUD
         private void Awake()
         {
             uiService = ServiceProvider.Get<UIService>();
+            playerService = ServiceProvider.Get<PlayerService>();
+
+            questUpdateIndicator.SetActive(false);
 
             // UI Service
             uiService.OnUIStateChanged += OnUIStateChanged;
             uiService.OnGlobalInteractableChanged += SetInteractable;
             uiService.OnBackpackToggle += ToggleBackpack;
+            uiService.OnQuestRequested += ClearQuestUpdate;
+
+            // Player Service
+            playerService.OnQuestProgressSync += OnQuestProgressSync;
 
             // Buttons
             closeButton.onClick.AddListener(() => uiService.ToggleBackpack());
@@ -73,6 +89,10 @@ namespace Assets.Source.UI.Feature.HUD
             uiService.OnUIStateChanged -= OnUIStateChanged;
             uiService.OnGlobalInteractableChanged -= SetInteractable;
             uiService.OnBackpackToggle -= ToggleBackpack;
+            uiService.OnQuestRequested -= ClearQuestUpdate;
+
+            // Player Service
+            playerService.OnQuestProgressSync -= OnQuestProgressSync;
 
             // Buttons
             closeButton.onClick.RemoveAllListeners();
@@ -107,6 +127,22 @@ namespace Assets.Source.UI.Feature.HUD
             inventoryViewButton.interactable = interactable;
             characteristicButton.interactable = interactable;
             craftingButton.interactable = interactable;
+        }
+
+        // Server progress changed: burst from the quest button and keep a dot until the quest view opens
+        private void OnQuestProgressSync(
+            bool fromServer)
+        {
+            if (!fromServer)
+                return;
+
+            MushroomParticle.Burst(mushroomParticlePrefab, particleRoot, questButton.transform.position, particleBurstCount);
+            questUpdateIndicator.SetActive(true);
+        }
+
+        private void ClearQuestUpdate()
+        {
+            questUpdateIndicator.SetActive(false);
         }
 
         private void ToggleBackpack()

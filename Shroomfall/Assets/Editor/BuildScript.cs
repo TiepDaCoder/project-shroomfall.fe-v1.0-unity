@@ -27,7 +27,8 @@ public static class BuildScript
         }
 
         // Same version as the itch push, so Application.version shows what players downloaded
-        int v = Array.IndexOf(args, "-version");
+        // Not "-version": Unity.exe takes that as "print the editor version and quit" and never builds
+        int v = Array.IndexOf(args, "-buildVersion");
         if (v >= 0 && v + 1 < args.Length)
             PlayerSettings.bundleVersion = args[v + 1];
 

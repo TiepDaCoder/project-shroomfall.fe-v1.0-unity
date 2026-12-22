@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ace8c97653f44e14a066b99cb8bee433, type: 3}
+  m_Name: QuestTypeCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Data.QuestTypeCatalogSO
+  entries:
+  - type: 0
+    icon: {fileID: 2813695323220557216, guid: 805c9431ce6495a40a6e59d1e9e4330c, type: 3}
+  - type: 1
+    icon: {fileID: -8991787577332093547, guid: 805c9431ce6495a40a6e59d1e9e4330c, type: 3}
+  - type: 2
+    icon: {fileID: 1238043933917498563, guid: 805c9431ce6495a40a6e59d1e9e4330c, type: 3}

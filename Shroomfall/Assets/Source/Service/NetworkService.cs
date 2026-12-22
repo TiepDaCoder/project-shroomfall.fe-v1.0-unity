@@ -13,6 +13,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Serialization;
 using System;
+using System.Collections.Generic;
 using System.Threading.Tasks;
 
 namespace Assets.Source.Service
@@ -211,6 +212,10 @@ namespace Assets.Source.Service
             connection.On<PartyDTO>(
                 NetworkMethod.OnPartyUpdated,
                 dto => { Core.ServiceProvider.Get<PartyService>().OnPartyUpdated(dto); });
+
+            connection.On<List<PartyDTO>>(
+                NetworkMethod.OnPendingPartiesUpdated,
+                dto => { Core.ServiceProvider.Get<PartyService>().OnPendingPartiesUpdated(dto); });
 
             connection.On<PartyRemovedDTO>(
                 NetworkMethod.OnPartyRemoved,

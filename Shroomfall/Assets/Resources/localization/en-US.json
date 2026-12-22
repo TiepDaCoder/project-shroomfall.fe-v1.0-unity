@@ -485,6 +485,10 @@
       "value": "This email is already registered."
     },
     {
+      "key": "application.identity-handler.name-already-exists",
+      "value": "This user name is already taken."
+    },
+    {
       "key": "application.identity-handler.register-email-required",
       "value": "Please enter your email."
     },
@@ -1063,6 +1067,14 @@
     {
       "key": "create-session-view.item-header",
       "value": "Starter pack"
+    },
+    {
+      "key": "create-session-view.customize-guidance-header",
+      "value": "Describe your character!"
+    },
+    {
+      "key": "create-session-view.customize-guidance-subtitle",
+      "value": "Every adventurer has their own identity! Choose your name and customize your appearance with different outfits, hairstyles, skin tones, shoes, and accessories to create a look that suits the character class you've chosen:"
     },
     {
       "key": "create-session-view.name-header",
@@ -1793,10 +1805,6 @@
       "value": "Rewards"
     },
     {
-      "key": "quest-progress-item.reward-header",
-      "value": "Rewards"
-    },
-    {
       "key": "quest-view.identification-btn",
       "value": "Identifying challenge"
     },
@@ -1811,6 +1819,18 @@
     {
       "key": "quest-view.quest-header",
       "value": "Quest"
+    },
+    {
+      "key": "quest-view.progress-reward-header",
+      "value": "Rewards"
+    },
+    {
+      "key": "quest-view.quest-tab-btn",
+      "value": "Quest"
+    },
+    {
+      "key": "quest-view.progress-tab-btn",
+      "value": "Progress"
     },
     {
       "key": "report-view.report-header",
@@ -2026,7 +2046,19 @@
     },
     {
       "key": "travel-board-view.join-party-btn",
-      "value": "Join"
+      "value": "Join party"
+    },
+    {
+      "key": "travel-board-view.join-by-code-header",
+      "value": "Join room by code:"
+    },
+    {
+      "key": "travel-board-view.run-header",
+      "value": "Storyline - Adventure"
+    },
+    {
+      "key": "travel-board-view.level-header",
+      "value": "Level - Area"
     },
     {
       "key": "travel-board-view.leave-party-btn",
@@ -2045,12 +2077,24 @@
       "value": "6-digit code"
     },
     {
-      "key": "travel-board-view.party-summary",
-      "value": "{0} · level {1}/{2} · {3}/{4} players"
+      "key": "party-member-icon.level",
+      "value": "Lv {0}"
+    },
+    {
+      "key": "party-entry.code",
+      "value": "Code: {0}"
+    },
+    {
+      "key": "travel-board-view.my-party-code",
+      "value": "My room code: {0}"
+    },
+    {
+      "key": "travel-board-view.party-level",
+      "value": "{1} · Lv {0}"
     },
     {
       "key": "travel-board-view.member-line",
-      "value": "Lv {0}{1}{2}"
+      "value": "{3} · {4} · Lv {0}{1}{2}"
     },
     {
       "key": "travel-board-view.member-owner",
