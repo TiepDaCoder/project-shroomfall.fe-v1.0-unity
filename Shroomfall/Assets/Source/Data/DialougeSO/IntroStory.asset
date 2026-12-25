@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ddf6c0758e34692a7c98ef046d72a3b, type: 3}
+  m_Name: IntroStory
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Data.DialogueSO
+  pages:
+  - image: {fileID: 21300000, guid: 241aa43ca89b34746b884c203b74af41, type: 3}
+    lineKeys:
+    - story.intro.1-1
+    - story.intro.1-2
+    - story.intro.1-3
+  - image: {fileID: 21300000, guid: 5b87208f24e8fed479d77115eb1861f4, type: 3}
+    lineKeys:
+    - story.intro.2-1
+  - image: {fileID: 21300000, guid: 8e865446677144f49b21211ba36fa578, type: 3}
+    lineKeys:
+    - story.intro.3-1
+  - image: {fileID: 21300000, guid: e0e4ceebd621a4d459de8bedd1683ec9, type: 3}
+    lineKeys:
+    - story.intro.4-1
+  - image: {fileID: 21300000, guid: cec25c824065e3f40b17e84711ce3ef9, type: 3}
+    lineKeys:
+    - story.intro.5-1
+  - image: {fileID: 21300000, guid: 039a32a9a7dc6ad4085749adfa2c8a50, type: 3}
+    lineKeys:
+    - story.intro.6-1
+  - image: {fileID: 21300000, guid: a757f41e3346353499d65c1d10ffef90, type: 3}
+    lineKeys:
+    - story.intro.7-1
+  - image: {fileID: 21300000, guid: 9ccf854ed50b90549b5e6ae2b256234c, type: 3}
+    lineKeys:
+    - story.intro.8-1
+  - image: {fileID: 21300000, guid: f29d3a32d3b21fc4b9ea44db729f4a32, type: 3}
+    lineKeys:
+    - story.intro.9-1
+  - image: {fileID: 21300000, guid: ea5acc8c308db3e4da533757be8301e6, type: 3}
+    lineKeys:
+    - story.intro.10-1
+  - image: {fileID: 21300000, guid: 175fd05c6f7c83746bfc583dbbc5ef93, type: 3}
+    lineKeys:
+    - story.intro.11-1
+  - image: {fileID: 21300000, guid: 1189dcac47684d442bb3dc710d570ccd, type: 3}
+    lineKeys:
+    - story.intro.12-1
+    - story.intro.12-2
+  - image: {fileID: 21300000, guid: b228689225957ac4695448529d12b6bb, type: 3}
+    lineKeys:
+    - story.intro.13-1
+  - image: {fileID: 21300000, guid: 8eb15e1ab8bcfed4d8dd53dcdcf1d291, type: 3}
+    lineKeys:
+    - story.intro.14-1
+  - image: {fileID: 21300000, guid: e49ba874be9f0a84388cd265d47bbdc2, type: 3}
+    lineKeys:
+    - story.intro.15-1
+    - story.intro.15-2
+  - image: {fileID: 21300000, guid: 05e82ab987d3e6041b269588838913a5, type: 3}
+    lineKeys:
+    - story.intro.16-1
+  - image: {fileID: 21300000, guid: bd4d34baf470cd848936249029eca6f4, type: 3}
+    lineKeys:
+    - story.intro.17-1
+  - image: {fileID: 21300000, guid: 39bc760b341f6c94ead1395b93565b70, type: 3}
+    lineKeys:
+    - story.intro.18-1
+  - image: {fileID: 21300000, guid: 79be861ecb936ed47a9ea5cf898e2a36, type: 3}
+    lineKeys:
+    - story.intro.19-1
+  - image: {fileID: 21300000, guid: 87a2743df256ff943841c1cbbdec4a58, type: 3}
+    lineKeys:
+    - story.intro.20-1
+  - image: {fileID: 21300000, guid: 5e87998e7da32ae40813a416bea54fa4, type: 3}
+    lineKeys:
+    - story.intro.21-1
+    - story.intro.21-2

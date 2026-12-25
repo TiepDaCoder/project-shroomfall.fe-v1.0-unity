@@ -4,8 +4,8 @@
     "Type": 0,
     "Presentation": {
       "LocalizedText": {
-        "NameKey": "room.witch-house.name",
-        "DescriptionKey": "room.witch-house.description"
+        "NameKey": "",
+        "DescriptionKey": ""
       },
       "IconID": ""
     }
@@ -45738,7 +45738,7 @@
   ],
   "entitySpawnRules": [
     {
-      "ID": "efebb24c-1415-4045-a2a3-cadaf9d2ced3",
+      "ID": "0cf3928b-bad9-48a0-a2fa-da05a2335530",
       "Type": 0,
       "MinX": 30,
       "MinY": -27,
@@ -45751,7 +45751,7 @@
       "FromRoomDefinitionID": null
     },
     {
-      "ID": "f2383b76-1bfe-46ca-9ccd-ce326ee72ad1",
+      "ID": "5d8fd056-7d45-4e4c-b8e4-a3697c133ebc",
       "Type": 0,
       "MinX": 20,
       "MinY": -51,

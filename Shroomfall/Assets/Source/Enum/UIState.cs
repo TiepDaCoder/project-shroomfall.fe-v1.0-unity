@@ -9,5 +9,6 @@ namespace Assets.Source.Enum
         ListSession,
         HUD,
         Introduction,
+        Story,
     }
 }

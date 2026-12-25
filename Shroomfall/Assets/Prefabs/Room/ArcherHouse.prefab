@@ -4749,10 +4749,10 @@ GameObject:
   - component: {fileID: 2870924871022997703}
   - component: {fileID: 9106091759520074093}
   - component: {fileID: 1266957266324965078}
-  - component: {fileID: 5191611886741844684}
   - component: {fileID: 633754393961151354}
   - component: {fileID: 6647174925593603129}
   - component: {fileID: 3719653415542562416}
+  - component: {fileID: 7107134002012307591}
   m_Layer: 0
   m_Name: VillageDoor
   m_TagString: Untagged
@@ -4789,6 +4789,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Gameplay.Component.Input.TriggerView
   type: 1
   hubRoomSpatialId: village
+  meetDialogue: {fileID: 0}
+  notYetDialogue: {fileID: 0}
+  thanksDialogue: {fileID: 0}
 --- !u!61 &9106091759520074093
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4884,7 +4887,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -7562375059619231382, guid: 91cc082c75b486543ba5c76b557fd76e, type: 3}
+  m_Sprite: {fileID: -5703582912644315797, guid: ab775c2202ad6fc42a7ee0c969d4a1ff, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4895,28 +4898,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!95 &5191611886741844684
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 540523221584528620}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: -7752780712439331747, guid: 91cc082c75b486543ba5c76b557fd76e, type: 3}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &633754393961151354
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4956,6 +4937,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Gameplay.Component.Visual.YSortView
   layer: 0
+--- !u!114 &7107134002012307591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 540523221584528620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caeb1af0eda532a45aadc10a12de5173, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Gameplay.Component.Visual.GuideTarget
+  steps: 0a000000
 --- !u!1 &558168228346141725
 GameObject:
   m_ObjectHideFlags: 0

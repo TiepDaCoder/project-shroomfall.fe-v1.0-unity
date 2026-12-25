@@ -19,6 +19,7 @@ namespace Assets.Source.Service
         private EntityService entityService;
         private DefinitionService definitionService;
         private NetworkService networkService;
+        private TutorialService tutorialService;
 
         private WorldBuilder worldBuilder;
         #endregion
@@ -43,6 +44,7 @@ namespace Assets.Source.Service
             entityService = ServiceProvider.Get<EntityService>();
             definitionService = ServiceProvider.Get<DefinitionService>();
             networkService = ServiceProvider.Get<NetworkService>();
+            tutorialService = ServiceProvider.Get<TutorialService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -105,6 +107,7 @@ namespace Assets.Source.Service
         #region World
         public void DestructWorld()
         {
+            CloseMap();
             playerService.UnloadPlayerData();
             entityService.UnloadEntitiesData();
             worldBuilder.UnloadRoom();
@@ -117,6 +120,7 @@ namespace Assets.Source.Service
         public void ConstructWorld(
             SaveGameDTO saveGame)
         {
+            CloseMap();
             playerService.UnloadPlayerData();
             playerService.LoadPlayerData(saveGame.PlayerData);
 
@@ -132,6 +136,15 @@ namespace Assets.Source.Service
             CurrentRoomId = saveGame.RoomData.Room.DefinitionID;
             CurrentRoomSpatialId = saveGame.RoomData.Room.Id;
             worldBuilder.LoadRoom(CurrentRoomId);
+
+            tutorialService.CheckStep();
+        }
+
+        // Before the room changes, so the next room starts from the normal camera size
+        private void CloseMap()
+        {
+            if (uiService.IsMapOpen)
+                uiService.ToggleMap();
         }
         #endregion
 

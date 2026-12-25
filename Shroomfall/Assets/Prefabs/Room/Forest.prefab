@@ -195370,6 +195370,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Gameplay.Component.Input.TriggerView
   type: 0
   hubRoomSpatialId: 
+  meetDialogue: {fileID: 0}
+  notYetDialogue: {fileID: 0}
+  thanksDialogue: {fileID: 0}
 --- !u!61 &9198175010455702706
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -224919,6 +224922,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Gameplay.Component.Input.TriggerView
   type: 1
   hubRoomSpatialId: village
+  meetDialogue: {fileID: 0}
+  notYetDialogue: {fileID: 0}
+  thanksDialogue: {fileID: 0}
 --- !u!61 &4330603880651261197
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -397,6 +397,30 @@
       "value": "Your game session could not be found. Please rejoin."
     },
     {
+      "key": "application.game-handler.tutorial-enemies-remaining",
+      "value": "Some mushroom creatures are still out there."
+    },
+    {
+      "key": "application.game-handler.tutorial-not-on-boat",
+      "value": "Stand on the boat first."
+    },
+    {
+      "key": "application.game-handler.tutorial-ownership-missing",
+      "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.game-handler.tutorial-player-instance-not-found",
+      "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.tutorial-session-not-found",
+      "value": "Your game session could not be found. Please rejoin."
+    },
+    {
+      "key": "application.game-handler.tutorial-step-invalid",
+      "value": "That part of the tutorial is not available yet."
+    },
+    {
       "key": "application.game-handler.update-appearance-component-missing",
       "value": "Game data error. Please try again later."
     },
@@ -451,6 +475,14 @@
     {
       "key": "application.game-handler.upgrade-item-session-not-found",
       "value": "Your session has ended. Please enter the game again."
+    },
+    {
+      "key": "application.game-handler.fetch-top-players-count-invalid",
+      "value": "The leaderboard request asks for too many or too few players."
+    },
+    {
+      "key": "application.game-handler.fetch-top-players-class-invalid",
+      "value": "That class has no leaderboard."
     },
     {
       "key": "application.identity-handler.gooogle-auth-payload-missing",
@@ -925,6 +957,98 @@
       "value": "You have been banned!"
     },
     {
+      "key": "beginner-quest-view.move",
+      "value": "Press WASD or the arrow keys to move."
+    },
+    {
+      "key": "beginner-quest-view.board-boat",
+      "value": "Say goodbye to your family, then head south and stand on the wharf. Press Space to set sail. (Tip: follow the arrow!)"
+    },
+    {
+      "key": "beginner-quest-view.meet-old-man",
+      "value": "Someone is calling for help to the north. Find them and press Space to talk. (Tip: follow the arrow!)"
+    },
+    {
+      "key": "beginner-quest-view.defeat-enemies-1",
+      "value": "Defeat all the mushroom creatures. To do that, scroll the mouse wheel to select the weapon on your toolbar."
+    },
+    {
+      "key": "beginner-quest-view.defeat-enemies-2",
+      "value": "Click toward an enemy to attack it. Be careful, enemies can hurt you back!"
+    },
+    {
+      "key": "beginner-quest-view.pick-up-drop",
+      "value": "Walk over an item they dropped to pick it up."
+    },
+    {
+      "key": "beginner-quest-view.toggle-inventory",
+      "value": "Press E to open your inventory."
+    },
+    {
+      "key": "beginner-quest-view.inspect-drop",
+      "value": "Click a mushroom in your inventory to inspect it. You can inspect other items the same way. Press E again to close."
+    },
+    {
+      "key": "beginner-quest-view.use-energy-potion-1",
+      "value": "Attacking uses energy, and weapons break at 0 durability. No energy, no attack!"
+    },
+    {
+      "key": "beginner-quest-view.use-energy-potion-2",
+      "value": "Select the Energy Potion, then left-click to drink it."
+    },
+    {
+      "key": "beginner-quest-view.back-home",
+      "value": "Go back to the old man and press Space to talk. Then you can return home."
+    },
+    {
+      "key": "beginner-quest-view.visit-village",
+      "value": "Leave your house and go to the village."
+    },
+    {
+      "key": "beginner-quest-view.open-map",
+      "value": "In the village, press M to zoom out and see the whole map."
+    },
+    {
+      "key": "beginner-quest-view.visit-grocery-1",
+      "value": "Find the grocery on the map then go to it. Its icon looks like this:"
+    },
+    {
+      "key": "beginner-quest-view.visit-grocery-2",
+      "value": "Find your current position on the map. Your icon looks like this:"
+    },
+    {
+      "key": "beginner-quest-view.sell-item-1",
+      "value": "Walk to the shop and press Space to open it."
+    },
+    {
+      "key": "beginner-quest-view.sell-item-2",
+      "value": "Select the plus button tab at the top left of the trading book to switch to sell mode."
+    },
+    {
+      "key": "beginner-quest-view.sell-item-3",
+      "value": "Click the row of the item you want to sell. (Tip: sell items you can't use, and inspect each item carefully before selling it!)"
+    },
+    {
+      "key": "beginner-quest-view.buy-item-1",
+      "value": "Select the minus button tab at the top left of the trading book to switch to buy mode."
+    },
+    {
+      "key": "beginner-quest-view.buy-item-2",
+      "value": "Use your money to buy an item from the shop."
+    },
+    {
+      "key": "beginner-quest-view.open-map-again-1",
+      "value": "Follow the arrow back to the village."
+    },
+    {
+      "key": "beginner-quest-view.open-map-again-2",
+      "value": "Press M to open the map and find the travel board. Its icon looks like this:"
+    },
+    {
+      "key": "beginner-quest-view.visit-travel-board",
+      "value": "Walk to the travel board and press Space to open it. Join a party or create your own! You can go alone, but it's more fun with friends~ This is the final guide, so good luck on your way to becoming a Legendary Guardian!"
+    },
+    {
       "key": "characteristic-view.resistance-header",
       "value": "Resistance"
     },
@@ -1223,6 +1347,70 @@
     {
       "key": "customize-view.password-success-toast",
       "value": "Password changed successfully!"
+    },
+    {
+      "key": "dialogue.family-farewell.mother-1",
+      "value": "So you have really decided to set out? Adventuring is not as easy as it sounds in fairy tales, my child. And to think you want to become a Legendary Guardian, no less..."
+    },
+    {
+      "key": "dialogue.family-farewell.mother-2",
+      "value": "...Very well. If this is the path you have chosen, I will not stand in your way. I only hope you stay safe and find happiness on your journey."
+    },
+    {
+      "key": "dialogue.family-farewell.mother-3",
+      "value": "Take care, my dear. May peace always be with you."
+    },
+    {
+      "key": "dialogue.family-farewell.younger-brother-1",
+      "value": "When I grow up, I want to be an adventurer too!"
+    },
+    {
+      "key": "dialogue.mother.name",
+      "value": "Mother"
+    },
+    {
+      "key": "dialogue.old-man.meet-1",
+      "value": "Oh, thank goodness, a traveler! Please, help this old man."
+    },
+    {
+      "key": "dialogue.old-man.meet-2",
+      "value": "Ever since Fungos rose again, the mushrooms around here have woken up angry ONCE AGAIN. I was just picking some edible mushrooms when they blocked my way home!"
+    },
+    {
+      "key": "dialogue.old-man.meet-3",
+      "value": "Please, drive them away for me. They are just across the river. Come back when they are gone."
+    },
+    {
+      "key": "dialogue.old-man.name",
+      "value": "Old Man"
+    },
+    {
+      "key": "dialogue.old-man.not-yet-1",
+      "value": "There are still some of them out there. Be careful!"
+    },
+    {
+      "key": "dialogue.old-man.thanks-1",
+      "value": "You did it! The path is clear at last. Thank you, young one."
+    },
+    {
+      "key": "dialogue.old-man.thanks-2",
+      "value": "I keep a shop in the village. Come see me there whenever you need to buy or sell."
+    },
+    {
+      "key": "dialogue.old-man.thanks-3",
+      "value": "Oh, by the way, you look new around here, kid."
+    },
+    {
+      "key": "dialogue.old-man.thanks-4",
+      "value": "There is an empty plot of land nearby. You can live there and rest whenever you need to, adventurer."
+    },
+    {
+      "key": "dialogue.old-man.thanks-5",
+      "value": "See you later, young one!"
+    },
+    {
+      "key": "dialogue.younger-brother.name",
+      "value": "Younger Brother"
     },
     {
       "key": "domain.characteristic-instance.not-a-core-attribute",
@@ -1773,6 +1961,26 @@
       "value": "Subscribe our Youtube!"
     },
     {
+      "key": "map-view.grocery",
+      "value": "Grocery"
+    },
+    {
+      "key": "map-view.guild",
+      "value": "Guild"
+    },
+    {
+      "key": "map-view.home",
+      "value": "Home"
+    },
+    {
+      "key": "map-view.tarvern",
+      "value": "Tavern"
+    },
+    {
+      "key": "map-view.travel-board",
+      "value": "Travel Board"
+    },
+    {
       "key": "notification-view.notification-header",
       "value": "Notification"
     },
@@ -2037,6 +2245,110 @@
       "value": "Autumn <sprite name=\"autumn-season\">"
     },
     {
+      "key": "story.intro.1-1",
+      "value": "Deep beneath the earth, an ancient fungus survived for millions of years and grew intelligent."
+    },
+    {
+      "key": "story.intro.1-2",
+      "value": "Through a vast underground network, it controlled mushroom creatures as extensions of itself."
+    },
+    {
+      "key": "story.intro.1-3",
+      "value": "It wanted to make all living things part of itself. People would come to call it Fungos."
+    },
+    {
+      "key": "story.intro.2-1",
+      "value": "One day, a wizard studying fungi found a strange underground area filled with mushroom creatures."
+    },
+    {
+      "key": "story.intro.3-1",
+      "value": "They were all moving toward something deep below. Curious, he followed them."
+    },
+    {
+      "key": "story.intro.4-1",
+      "value": "Fungos sensed him. Its spores invaded his body, turning him into its first host."
+    },
+    {
+      "key": "story.intro.5-1",
+      "value": "Through the wizard, Fungos turned the mushroom creatures against humans."
+    },
+    {
+      "key": "story.intro.6-1",
+      "value": "Soon, they were attacking villages across the kingdom."
+    },
+    {
+      "key": "story.intro.7-1",
+      "value": "The army could not stop them. Even the royal castle fell, and the kingdom was close to destruction."
+    },
+    {
+      "key": "story.intro.8-1",
+      "value": "Two brothers, both great generals, gathered the surviving soldiers and fought back."
+    },
+    {
+      "key": "story.intro.9-1",
+      "value": "After many fierce battles, Fungos was close to defeat and began searching for a new host."
+    },
+    {
+      "key": "story.intro.10-1",
+      "value": "In the final battle, the younger brother let his guard down."
+    },
+    {
+      "key": "story.intro.11-1",
+      "value": "Fungos seized the chance, leaving the wizard's body to take control of him."
+    },
+    {
+      "key": "story.intro.12-1",
+      "value": "Before it could fully take over, the older brother killed him to stop it."
+    },
+    {
+      "key": "story.intro.12-2",
+      "value": "With its host dead, Fungos lost its power and fell dormant."
+    },
+    {
+      "key": "story.intro.13-1",
+      "value": "He buried his brother at home and carried the grief and guilt for the rest of his life."
+    },
+    {
+      "key": "story.intro.14-1",
+      "value": "He led the surviving soldiers to reclaim the castle and was later crowned King Edric."
+    },
+    {
+      "key": "story.intro.15-1",
+      "value": "Fearing Fungos might return, he wrote the Mushroom Handbook to warn future generations."
+    },
+    {
+      "key": "story.intro.15-2",
+      "value": "Before he died, he left a prophecy: \"When Fungos rises again, new guardians shall protect the kingdom.\""
+    },
+    {
+      "key": "story.intro.16-1",
+      "value": "When Edric grew old, he passed the throne to his eldest son, trusting him to keep the peace."
+    },
+    {
+      "key": "story.intro.17-1",
+      "value": "His younger son grew jealous. Hungry for power, he secretly joined a cult that worshipped Fungos."
+    },
+    {
+      "key": "story.intro.18-1",
+      "value": "Together, they dug up the body of his late uncle, Fungos's former host."
+    },
+    {
+      "key": "story.intro.19-1",
+      "value": "In a hidden chamber, they used the body in a dark ritual to awaken Fungos."
+    },
+    {
+      "key": "story.intro.20-1",
+      "value": "Fungos took the younger son as its third host, giving him the power he had always desired."
+    },
+    {
+      "key": "story.intro.21-1",
+      "value": "The cult killed his brother, the king, for refusing to serve Fungos, and he took the throne."
+    },
+    {
+      "key": "story.intro.21-2",
+      "value": "The kingdom needs Legendary Guardians like King Edric. Now it is time to write your own legend!"
+    },
+    {
       "key": "travel-board-view.travel-board-header",
       "value": "Travel board"
     },
@@ -2103,6 +2415,10 @@
     {
       "key": "travel-board-view.member-offline",
       "value": " · offline"
+    },
+    {
+      "key": "top-player.experience",
+      "value": "EXP {0}%"
     },
     {
       "key": "version-label.label",

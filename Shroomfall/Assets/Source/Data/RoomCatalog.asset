@@ -13,9 +13,13 @@ MonoBehaviour:
   m_Name: RoomCatalog
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Data.RoomCatalogSO
   rooms:
-  - id: tutorial-room
+  - id: tutorial-home
     icon: {fileID: 0}
-    roomPrefab: {fileID: 7468768719126800074, guid: 7d1522de19177e5448f344e4d1eecde7, type: 3}
+    roomPrefab: {fileID: 715861513295369482, guid: 7d1522de19177e5448f344e4d1eecde7, type: 3}
+    playerClassId: 
+  - id: tutorial-land
+    icon: {fileID: 0}
+    roomPrefab: {fileID: 5173555249567562582, guid: 5fb6dffc466e1434dbabb7a92a652d61, type: 3}
     playerClassId: 
   - id: witch-house
     icon: {fileID: 3137622165845021295, guid: 1312181b2c9b950489cb7612ad68f850, type: 3}

@@ -115,8 +115,12 @@ namespace Assets.Source.UI.Feature.HUD
             bool visible = service.ShowHUD;
             canvas.SetActive(visible);
 
-            if (visible)
-                Open(inventoryView, inventoryViewButton);
+            if (!visible)
+                return;
+
+            // Opened once so the slots render their items, then the backpack starts closed
+            Open(inventoryView, inventoryViewButton);
+            Close();
         }
 
         private void SetInteractable(

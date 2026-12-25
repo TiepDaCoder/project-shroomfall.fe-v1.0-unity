@@ -195,7 +195,8 @@ namespace Assets.Source.UI.Feature
                 if (room.Type != RoomType.PersonalSpace)
                     continue;
 
-                if (!roomCatalog.TryGet(room.Id, out var asset))
+                // Personal rooms without a class (tutorial rooms) are not selectable
+                if (!roomCatalog.TryGet(room.Id, out var asset) || string.IsNullOrWhiteSpace(asset.playerClassId))
                     continue;
 
                 models.Add(new IconModel
@@ -307,8 +308,6 @@ namespace Assets.Source.UI.Feature
             {
                 await sessionService.CreateSession(roomId, name, chosen);
                 uiService.ShowToast(ToastType.Information, localizeService.Get("create-session-view.create-success-toast"));
-
-                // Back to the list, where the new session shows its NEW badge
                 uiService.SetState(UIState.ListSession);
             });
         }

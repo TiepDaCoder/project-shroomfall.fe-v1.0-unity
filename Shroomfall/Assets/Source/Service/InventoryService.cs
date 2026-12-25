@@ -3,6 +3,7 @@ using Assets.Source.Utility;
 using Contract.DTO.Feature.Game.Command;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.DTO.Runtime.MetaDomain;
+using Contract.Enum.EntityDomain;
 using Contract.Enum.MetaDomain.Effect;
 using Contract.Enum.MetaDomain.Item;
 using System;
@@ -17,7 +18,9 @@ namespace Assets.Source.Service
     {
         #region Attributes
         private const int MAX_INVENTORY_SLOTS = 96;
+        public const string ENERGY_POTION_ID = "potion-energy";
         private PlayerService playerService;
+        private TutorialService tutorialService;
         #endregion
 
         #region Properties
@@ -35,6 +38,7 @@ namespace Assets.Source.Service
         public Task InitializeAsync()
         {
             playerService = ServiceProvider.Get<PlayerService>();
+            tutorialService = ServiceProvider.Get<TutorialService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -49,6 +53,12 @@ namespace Assets.Source.Service
         {
             ReindexInventory();
             OnChanged?.Invoke();
+        }
+
+        public bool HasItem(
+            Func<string, bool> matchesDefinitionId)
+        {
+            return IndexedInventory.Any(x => x?.DefinitionID != null && matchesDefinitionId(x.DefinitionID));
         }
 
         public ItemInstanceDTO GetInventoryItem(
@@ -191,6 +201,8 @@ namespace Assets.Source.Service
 
             await HttpCaller.PostAsync<BuyItemDTO, VoidResponse>(
                 $"{Configuration.GAME_CONTROLLER}buy-item", dto);
+
+            await tutorialService.CompleteStep(TutorialStep.BuyItem);
         }
 
         public async Task SellItem(
@@ -206,6 +218,8 @@ namespace Assets.Source.Service
 
             await HttpCaller.PostAsync<SellItemDTO, VoidResponse>(
                 $"{Configuration.GAME_CONTROLLER}sell-item", dto);
+
+            await tutorialService.CompleteStep(TutorialStep.SellItem);
         }
 
         public async Task DestroyWorldObject(
@@ -241,6 +255,8 @@ namespace Assets.Source.Service
             if (string.IsNullOrEmpty(SelectedItemID))
                 return;
 
+            await CompletePotionStep(SelectedItemID);
+
             var dto = new UseItemDTO
             {
                 ItemInstanceID = SelectedItemID,
@@ -263,6 +279,8 @@ namespace Assets.Source.Service
             if (string.IsNullOrEmpty(itemInstanceId))
                 return;
 
+            await CompletePotionStep(itemInstanceId);
+
             var dto = new UseItemDTO
             {
                 ItemInstanceID = itemInstanceId,
@@ -274,6 +292,15 @@ namespace Assets.Source.Service
 
             await HttpCaller.PostAsync<UseItemDTO, VoidResponse>(
                 $"{Configuration.GAME_CONTROLLER}use-item", dto);
+        }
+
+        private async Task CompletePotionStep(
+            string itemInstanceId)
+        {
+            if (IndexedInventory.FirstOrDefault(x => x?.ID == itemInstanceId)?.DefinitionID != ENERGY_POTION_ID)
+                return;
+
+            await tutorialService.CompleteStep(TutorialStep.UseEnergyPotion);
         }
         #endregion
 

@@ -64,6 +64,7 @@ MonoBehaviour:
   savedText: {fileID: 2110017465232935234}
   newBadge: {fileID: 8916794582857439650}
   loadButton: {fileID: 8481585701380287399}
+  farewellDialogue: {fileID: 11400000, guid: b5ffcb7ac78f425f8be6bde480a56397, type: 2}
 --- !u!222 &7334124379040953700
 CanvasRenderer:
   m_ObjectHideFlags: 0

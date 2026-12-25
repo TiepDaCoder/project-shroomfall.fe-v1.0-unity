@@ -278,12 +278,12 @@
                 "EntityDefinitionID": "bow-wooden-projectile",
                 "CollisionRole": 2,
                 "ShapeType": 1,
-                "Width": 0.25,
+                "Width": 0.5,
                 "Height": 0.25,
                 "Radius": 0,
                 "IsBlocking": false,
                 "OffsetX": 0,
-                "OffsetY": 0
+                "OffsetY": 0.5
             },
             {
                 "ComponentType": "AppearanceDefinitionDTO",
@@ -297,7 +297,7 @@
             {
                 "ComponentType": "ProjectileDefinitionDTO",
                 "EntityDefinitionID": "bow-wooden-projectile",
-                "Velocity": 18,
+                "Velocity": 25,
                 "OnImpactSpawnEntityDefinitionID": null
             },
             {

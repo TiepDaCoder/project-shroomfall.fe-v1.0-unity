@@ -101,6 +101,12 @@ namespace Assets.Source.Service
             musicPlayer.PlayPlaylist();
         }
 
+        // The playlist moves on to another song by itself once the current one stops
+        public void SkipMusic()
+        {
+            musicSource.Stop();
+        }
+
         public void StopMusic()
         {
             musicPlayer.StopPlaylist();

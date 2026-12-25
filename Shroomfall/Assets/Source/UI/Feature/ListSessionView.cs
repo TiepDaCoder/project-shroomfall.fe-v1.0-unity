@@ -129,6 +129,7 @@ namespace Assets.Source.UI.Feature
                 CreatedText = $"{localize.Get("session-entry.created")} {FormatDate(dto.CreatedAt)}",
                 SavedText = $"{localize.Get("session-entry.saved")} {FormatDate(dto.LastSavedAt)}",
                 IsNew = dto.IsNew,
+                TutorialStep = dto.TutorialStep,
             };
 
             if (entityCatalog.TryGet(dto.PlayerAppearance.SkinID, out var entityAsset))

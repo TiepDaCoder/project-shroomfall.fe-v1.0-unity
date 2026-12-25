@@ -1573,8 +1573,8 @@
     "Category": 4,
     "MaxStack": 1,
     "MaxDurability": 80,
-    "Cooldown": 1.0,
-    "EnergyConsume": 5,
+    "Cooldown": 0.5,
+    "EnergyConsume": 2,
     "TriggeredAction": 4,
     "Presentation": {
       "LocalizedText": {

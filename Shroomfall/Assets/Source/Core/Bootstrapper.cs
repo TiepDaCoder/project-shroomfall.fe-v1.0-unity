@@ -121,6 +121,10 @@ namespace Assets.Source.Core
             var screenService = new ScreenService(screenEffectSpawner);
             ServiceProvider.Register<ScreenService>(screenService);
 
+            // Tutorial service
+            var tutorialService = new TutorialService();
+            ServiceProvider.Register<TutorialService>(tutorialService);
+
             // UI service
             var uiService = new UIService();
             ServiceProvider.Register<UIService>(uiService);

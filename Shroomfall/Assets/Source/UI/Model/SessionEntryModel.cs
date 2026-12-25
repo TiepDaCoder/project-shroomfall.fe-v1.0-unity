@@ -1,4 +1,5 @@
 ﻿using Assets.Source.Data;
+using Contract.Enum.EntityDomain;
 using UnityEngine;
 
 namespace Assets.Source.UI.Model
@@ -14,5 +15,6 @@ namespace Assets.Source.UI.Model
         public string CreatedText;
         public string SavedText;
         public bool IsNew;
+        public TutorialStep TutorialStep;
     }
 }

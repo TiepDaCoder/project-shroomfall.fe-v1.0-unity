@@ -32,6 +32,7 @@ namespace Assets.Source.Gameplay.Component.Input
         private PlayerService playerService;
         private InventoryService inventoryService;
         private UIService uiService;
+        private TutorialService tutorialService;
         private EntityService entityService;
         private GameService gameService;
         private CursorService cursorService;
@@ -55,6 +56,7 @@ namespace Assets.Source.Gameplay.Component.Input
             playerService = ServiceProvider.Get<PlayerService>();
             inventoryService = ServiceProvider.Get<InventoryService>();
             uiService = ServiceProvider.Get<UIService>();
+            tutorialService = ServiceProvider.Get<TutorialService>();
             entityService = ServiceProvider.Get<EntityService>();
             gameService = ServiceProvider.Get<GameService>();
             cursorService = ServiceProvider.Get<CursorService>();
@@ -67,7 +69,7 @@ namespace Assets.Source.Gameplay.Component.Input
 
         private void Update()
         {
-            if (uiService.IsTransitioning)
+            if (uiService.IsTransitioning || uiService.IsDialogueOpen)
             {
                 StopMovement();
                 return;
@@ -96,6 +98,9 @@ namespace Assets.Source.Gameplay.Component.Input
                 StopMovement();
                 return;
             }
+
+            if (keyboard.mKey.wasPressedThisFrame && uiService.MapRoomIds.Contains(gameService.CurrentRoomId))
+                uiService.ToggleMap();
 
             UpdateDestroyCursor(mouse);
 
@@ -127,6 +132,10 @@ namespace Assets.Source.Gameplay.Component.Input
             Vector2 dir = new Vector2(GetHorizontalInput(keyboard), GetVerticalInput(keyboard)).normalized;
             bool isClicked = mouse != null && mouse.leftButton.wasPressedThisFrame;
             bool isMoving = dir != Vector2.zero;
+
+            // Beginner quest "move with WASD or the arrow keys": any first step completes it
+            if (isMoving && tutorialService.Step == TutorialStep.Move)
+                AsyncHelper.Run(() => tutorialService.CompleteStep(TutorialStep.Move));
 
             bool isInteract = keyboard.spaceKey.wasPressedThisFrame;
             if (isInteract)

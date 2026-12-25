@@ -129,6 +129,10 @@ namespace Assets.Source.UI.Feature.Common
                 yield break;
             }
 
+            // Wiped into the intro story: no room to announce yet
+            if (!uiService.ShowHUD)
+                yield break;
+
             var room = definitionService.Snapshot?.Rooms?.FirstOrDefault(r => r.Id == gameService.CurrentRoomId);
             roomText.text = definitionService.GetLocalizedText(room?.Presentation?.LocalizedText?.NameKey);
             toastCoroutine = StartCoroutine(PlayRoomToast());

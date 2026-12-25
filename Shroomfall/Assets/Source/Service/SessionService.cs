@@ -67,6 +67,22 @@ namespace Assets.Source.Service
             gameService.ConstructWorld(data);
         }
 
+        public async Task BoardTutorialBoatAsync()
+        {
+            var data = await HttpCaller.PostAsync<object, SaveGameDTO>(
+                $"{Configuration.GAME_CONTROLLER}tutorial/board-boat", new { });
+
+            gameService.ConstructWorld(data);
+        }
+
+        public async Task FinishTutorialLandAsync()
+        {
+            var data = await HttpCaller.PostAsync<object, SaveGameDTO>(
+                $"{Configuration.GAME_CONTROLLER}tutorial/finish-land", new { });
+
+            gameService.ConstructWorld(data);
+        }
+
         public async Task LoadSession(
             string playerInstanceId)
         {
@@ -84,7 +100,6 @@ namespace Assets.Source.Service
             AsyncHelper.Run(() => partyService.RefreshMyParty());
         }
 
-        // After an automatic reconnect: rebuild the current room, every broadcast during the drop was missed
         public async Task ResyncSession()
         {
             var data = await HttpCaller.PostAsync<object, SaveGameDTO>(

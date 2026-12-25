@@ -1,3 +1,5 @@
+using Assets.Source.Core;
+using Assets.Source.Service;
 using UnityEngine;
 
 namespace Assets.Source.Gameplay.Component.Visual
@@ -9,6 +11,8 @@ namespace Assets.Source.Gameplay.Component.Visual
         #region Attributes
         private BoxCollider2D box;
         private Camera mainCamera;
+        private UIService uiService;
+        private float normalSize;
         #endregion
 
         #region Unity Lifecycle
@@ -19,6 +23,19 @@ namespace Assets.Source.Gameplay.Component.Visual
 
             // The box only marks the area; keep it out of physics/trigger events
             box.enabled = false;
+
+            if (mainCamera == null)
+                return;
+
+            normalSize = mainCamera.orthographicSize;
+            uiService = ServiceProvider.Get<UIService>();
+            uiService.OnMapToggle += OnMapToggle;
+        }
+
+        private void OnDestroy()
+        {
+            if (uiService != null)
+                uiService.OnMapToggle -= OnMapToggle;
         }
 
         private void LateUpdate()
@@ -43,6 +60,15 @@ namespace Assets.Source.Gameplay.Component.Visual
         #endregion
 
         #region Methods
+        // The map is the camera zoomed out until the whole room fits
+        private void OnMapToggle()
+        {
+            Vector2 size = Vector2.Scale(box.size, transform.lossyScale);
+            float roomSize = Mathf.Max(Mathf.Abs(size.y), Mathf.Abs(size.x) / mainCamera.aspect) / 2f;
+
+            mainCamera.orthographicSize = uiService.IsMapOpen ? Mathf.Max(normalSize, roomSize) : normalSize;
+        }
+
         private static float ClampAxis(float value, float center, float halfBound, float halfView)
         {
             if (halfBound <= halfView)

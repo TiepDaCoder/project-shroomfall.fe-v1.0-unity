@@ -38,13 +38,13 @@ namespace Assets.Source.Gameplay.Factory
             ID = id;
             collisionInstance = collision;
 
+            if (direction.HasValue && direction.Value != Vector2.zero)
+                ApplyRotation(direction.Value);
+
             ApplyPosition(startPosition);
             ApplyAppearance(entity, color, name);
             SetDirection(dir);
             SetAction(action);
-
-            if (direction.HasValue && direction.Value != Vector2.zero)
-                ApplyRotation(direction.Value);
         }
 
         public void SetDirection(
@@ -69,6 +69,14 @@ namespace Assets.Source.Gameplay.Factory
             Vector2 pos)
         {
             Vector3 targetPos = new Vector3(pos.x, pos.y, 0);
+
+            // Rotated projectiles turn around their collision center, where the server has them, not around the sprite pivot
+            if (collisionInstance != null)
+            {
+                Vector3 offset = new Vector3(collisionInstance.CollisionOffset.X, collisionInstance.CollisionOffset.Y, 0f);
+                targetPos += offset - transform.rotation * offset;
+            }
+
             transform.position = targetPos;
         }
 

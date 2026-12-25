@@ -110,7 +110,6 @@ namespace Assets.Source.Service
             {
                 IsConnected = true;
 
-                // In the world (not on the menus): the room went stale while disconnected
                 if (playerService.Runtime != null)
                     AsyncHelper.Run(uiService, () => Core.ServiceProvider.Get<SessionService>().ResyncSession());
             });

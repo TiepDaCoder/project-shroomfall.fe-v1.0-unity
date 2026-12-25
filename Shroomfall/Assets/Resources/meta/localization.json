@@ -856,6 +856,26 @@
                 "LocaleCode": "en-US"
             },
             {
+                "Key": "room.tutorial-home.name",
+                "Value": "Seaside Home",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.tutorial-home.description",
+                "Value": "The quiet village by the sea where you grew up. Your boat is waiting.",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.tutorial-land.name",
+                "Value": "Distant Shore",
+                "LocaleCode": "en-US"
+            },
+            {
+                "Key": "room.tutorial-land.description",
+                "Value": "A strange new land across the water, where restless mushrooms roam.",
+                "LocaleCode": "en-US"
+            },
+            {
                 "Key": "room.village.name",
                 "Value": "Village",
                 "LocaleCode": "en-US"
@@ -867,12 +887,12 @@
             },
             {
                 "Key": "room.forest.name",
-                "Value": "Forest",
+                "Value": "Infected Forest",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.forest.description",
-                "Value": "Dense woods full of wild shrooms. Watch your step.",
+                "Value": "Fungos's spores have spread through these woods. The mushrooms here attack anyone who enters.",
                 "LocaleCode": "en-US"
             },
             {
@@ -907,82 +927,82 @@
             },
             {
                 "Key": "room.forest-deepwood.name",
-                "Value": "Deepwood",
+                "Value": "Wizard's Deepwood",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.forest-deepwood.description",
-                "Value": "The trees grow old and tall here, and the light barely reaches the ground.",
+                "Value": "Long ago, a wizard came this way to study fungi. He never returned as himself.",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.forest-mossy-hollow.name",
-                "Value": "Mossy Hollow",
+                "Value": "Fungos's Hollow",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.forest-mossy-hollow.description",
-                "Value": "A damp hollow carpeted in moss. Something stirs beneath the roots.",
+                "Value": "Beneath this moss, Fungos took its first host. Something still stirs under the roots.",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.village-outskirts.name",
-                "Value": "Village Outskirts",
+                "Value": "Ravaged Outskirts",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.village-outskirts.description",
-                "Value": "Quiet fields at the edge of the village, where the wild starts creeping in.",
+                "Value": "The mushroom creatures struck these fields first. Now nothing stands between them and the village.",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.village-market.name",
-                "Value": "Village Market",
+                "Value": "Abandoned Market",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.village-market.description",
-                "Value": "Empty stalls and scattered crates. The traders fled, but trouble stayed.",
+                "Value": "The traders fled when the mushroom creatures came. Only empty stalls and enemies remain.",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.village-mill.name",
-                "Value": "Old Mill",
+                "Value": "Spore Mill",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.village-mill.description",
-                "Value": "The mill wheel still creaks in the wind. Mind the flour and the foes.",
+                "Value": "Spores now drift where flour once did. Beyond the old mill lies the road to the castle.",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.castle-gate.name",
-                "Value": "Castle Gate",
+                "Value": "Edric's Gate",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.castle-gate.description",
-                "Value": "The great gate looms ahead. Its guards do not welcome visitors.",
+                "Value": "King Edric once reclaimed this castle from Fungos. Now the cult guards its gate.",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.castle-courtyard.name",
-                "Value": "Castle Courtyard",
+                "Value": "Fallen Courtyard",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.castle-courtyard.description",
-                "Value": "Cracked stone and fallen banners. The castle’s defenders regroup here.",
+                "Value": "The murdered king's banners lie in the dirt. The new king's followers gather here.",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.castle-throne-hall.name",
-                "Value": "Throne Hall",
+                "Value": "Usurper's Throne Hall",
                 "LocaleCode": "en-US"
             },
             {
                 "Key": "room.castle-throne-hall.description",
-                "Value": "The final hall. Whoever sits on the throne will not give it up easily.",
+                "Value": "Edric's younger son sits on the stolen throne, but Fungos rules his body. End its reign.",
                 "LocaleCode": "en-US"
             },
             {
@@ -2054,6 +2074,26 @@
                 "LocaleCode": "vi-VN"
             },
             {
+                "Key": "room.tutorial-home.name",
+                "Value": "Quê Nhà Ven Biển",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.tutorial-home.description",
+                "Value": "Ngôi làng yên bình bên bờ biển, nơi bạn lớn lên. Con thuyền đang chờ bạn.",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.tutorial-land.name",
+                "Value": "Bờ Biển Xa Lạ",
+                "LocaleCode": "vi-VN"
+            },
+            {
+                "Key": "room.tutorial-land.description",
+                "Value": "Vùng đất lạ bên kia biển, nơi những cây nấm hung hăng lang thang.",
+                "LocaleCode": "vi-VN"
+            },
+            {
                 "Key": "room.village.name",
                 "Value": "Ngôi Làng",
                 "LocaleCode": "vi-VN"
@@ -2065,12 +2105,12 @@
             },
             {
                 "Key": "room.forest.name",
-                "Value": "Khu Rừng",
+                "Value": "Rừng Nhiễm Bào Tử",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.forest.description",
-                "Value": "Rừng rậm đầy nấm hoang dã. Hãy cẩn thận từng bước.",
+                "Value": "Bào tử của Fungos đã lan khắp khu rừng. Lũ nấm ở đây tấn công bất cứ ai bước vào.",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -2105,82 +2145,82 @@
             },
             {
                 "Key": "room.forest-deepwood.name",
-                "Value": "Rừng Sâu",
+                "Value": "Rừng Sâu Phù Thủy",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.forest-deepwood.description",
-                "Value": "Cây cối già cỗi vươn cao, ánh sáng hiếm khi chạm tới mặt đất.",
+                "Value": "Thuở xưa, một phù thủy đi qua đây để nghiên cứu nấm. Ông không bao giờ trở về là chính mình nữa.",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.forest-mossy-hollow.name",
-                "Value": "Hõm Rêu",
+                "Value": "Hõm Đất Fungos",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.forest-mossy-hollow.description",
-                "Value": "Hõm đất ẩm phủ đầy rêu. Có thứ gì đó đang cựa quậy dưới rễ cây.",
+                "Value": "Bên dưới lớp rêu này, Fungos đã chiếm lấy vật chủ đầu tiên. Có thứ gì đó vẫn cựa quậy dưới rễ cây.",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.village-outskirts.name",
-                "Value": "Ngoại Ô Làng",
+                "Value": "Ngoại Ô Hoang Tàn",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.village-outskirts.description",
-                "Value": "Những cánh đồng yên tĩnh ở rìa làng, nơi thiên nhiên hoang dã bắt đầu lấn vào.",
+                "Value": "Các sinh vật nấm tấn công những cánh đồng này trước tiên. Giờ chẳng còn gì ngăn chúng tiến vào làng.",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.village-market.name",
-                "Value": "Chợ Làng",
+                "Value": "Chợ Bỏ Hoang",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.village-market.description",
-                "Value": "Quầy hàng trống trơn, thùng gỗ ngổn ngang. Thương nhân đã bỏ chạy, nhưng rắc rối thì ở lại.",
+                "Value": "Thương nhân đã bỏ chạy khi các sinh vật nấm kéo đến. Chỉ còn lại quầy hàng trống và kẻ thù.",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.village-mill.name",
-                "Value": "Cối Xay Cũ",
+                "Value": "Cối Xay Bào Tử",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.village-mill.description",
-                "Value": "Bánh xe cối xay vẫn kẽo kẹt trong gió. Coi chừng bột mì và cả kẻ thù.",
+                "Value": "Bào tử bay lơ lửng thay cho bột mì ngày trước. Qua khỏi cối xay cũ là con đường đến lâu đài.",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.castle-gate.name",
-                "Value": "Cổng Lâu Đài",
+                "Value": "Cổng Thành Edric",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.castle-gate.description",
-                "Value": "Cánh cổng lớn sừng sững phía trước. Lính gác ở đây không chào đón khách lạ.",
+                "Value": "Vua Edric từng giành lại lâu đài này từ tay Fungos. Giờ đây, giáo phái canh giữ cánh cổng của nó.",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.castle-courtyard.name",
-                "Value": "Sân Lâu Đài",
+                "Value": "Sân Thành Thất Thủ",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.castle-courtyard.description",
-                "Value": "Đá nứt vỡ và cờ hiệu đổ rạp. Quân phòng thủ lâu đài đang tập hợp lại ở đây.",
+                "Value": "Cờ hiệu của vị vua bị sát hại nằm vùi trong đất. Những kẻ theo vị vua mới tập hợp tại đây.",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.castle-throne-hall.name",
-                "Value": "Đại Sảnh",
+                "Value": "Đại Sảnh Kẻ Soán Ngôi",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "room.castle-throne-hall.description",
-                "Value": "Đại sảnh cuối cùng. Kẻ ngồi trên ngai vàng sẽ không dễ dàng nhường lại.",
+                "Value": "Con trai thứ của Edric ngồi trên ngai vàng cướp được, nhưng Fungos mới là kẻ điều khiển hắn. Hãy chấm dứt ách thống trị của nó.",
                 "LocaleCode": "vi-VN"
             },
             {

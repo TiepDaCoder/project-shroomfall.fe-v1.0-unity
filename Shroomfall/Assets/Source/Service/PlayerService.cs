@@ -29,7 +29,12 @@ namespace Assets.Source.Service
 
         // Item instance id -> (start time, duration), filled by the server's cooldown messages
         private readonly Dictionary<string, (float start, float duration)> cooldowns = new();
+
+        private readonly Dictionary<(string classId, TopPlayerType type), Task<List<TopPlayerDTO>>> topPlayerRequests = new();
         #endregion
+
+        // One request brings every rank a TopPlayerView can show
+        public const int TOP_PLAYER_RANKS = 3;
 
         #region Properties
         public bool IsInitialized { get; private set; } = false;
@@ -39,6 +44,7 @@ namespace Assets.Source.Service
         public event Action OnEffectSync;
         public event Action OnEconomicSync;
         public event Action<bool> OnQuestProgressSync;
+        public event Action OnOwnershipSync;
         #endregion
 
         public PlayerService() { }
@@ -69,11 +75,13 @@ namespace Assets.Source.Service
             OnEffectSync?.Invoke();
             OnEconomicSync?.Invoke();
             OnQuestProgressSync?.Invoke(false);
+            OnOwnershipSync?.Invoke();
         }
 
         public void UnloadPlayerData()
         {
             Runtime = null;
+            OnOwnershipSync?.Invoke();
         }
 
         #region Senders
@@ -122,6 +130,22 @@ namespace Assets.Source.Service
 
             await HttpCaller.PutAsync<UpdatePlayerOwnershipDTO, VoidResponse>(
                 $"{Configuration.GAME_CONTROLLER}ownership", dto);
+        }
+
+        // Views loading together share the request still in flight; a later load asks again
+        public Task<List<TopPlayerDTO>> FetchTopPlayersAsync(
+            string classId,
+            TopPlayerType type)
+        {
+            var key = (classId ?? string.Empty, type);
+            if (!topPlayerRequests.TryGetValue(key, out var request) || request.IsCompleted)
+            {
+                request = HttpCaller.GetAsync<List<TopPlayerDTO>>(
+                    $"{Configuration.GAME_CONTROLLER}top-players?playerDefinitionID={Uri.EscapeDataString(key.Item1)}&type={type}&count={TOP_PLAYER_RANKS}");
+                topPlayerRequests[key] = request;
+            }
+
+            return request;
         }
 
         public async Task ReportPlayerAsync(
@@ -254,7 +278,10 @@ namespace Assets.Source.Service
                 }
 
                 if (affectedItem != null)
+                {
                     inventoryService.SyncInventory();
+                    ServiceProvider.Get<TutorialService>().CheckStep();
+                }
             });
         }
 

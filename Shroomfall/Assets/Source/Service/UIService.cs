@@ -1,4 +1,5 @@
 ﻿using Assets.Source.Core;
+using Assets.Source.Data;
 using Assets.Source.Enum;
 using System;
 using System.Collections.Generic;
@@ -24,17 +25,24 @@ namespace Assets.Source.Service
         public bool ShowHUD { get; private set; }
         public bool ShowInGame { get; private set; }
         public bool ShowIntroduction { get; private set; }
+        public bool ShowStory { get; private set; }
         public UIState State { get; private set; }
         public CursorType CurrentCursor { get; private set; }
         public bool IsBackpackOpen { get; private set; }
+        public bool IsMapOpen { get; private set; }
+        public HashSet<string> MapRoomIds { get; } = new();
         public bool IsReportCapturing { get; set; }
         public bool IsTransitioning { get; set; }
+        public bool IsDialogueOpen { get; set; }
 
         public event Action<UIService> OnUIStateChanged;
         public event Action OnBackpackToggle;
+        public event Action OnMapToggle;
         public event Action<(ToastType type, string message)> OnToastRequested;
         public event Action<bool> OnLoadingRequested;
         public event Action<Func<Task>> OnRoomTransitionRequested;
+        public event Action<Func<Task>> OnIntroStoryRequested;
+        public event Action<DialogueSO, Func<Task>, bool> OnDialogueRequested;
         public event Action OnSettingRequested;
         public event Action OnTravelBoardRequested;
         public event Action OnShopRequested;
@@ -76,7 +84,13 @@ namespace Assets.Source.Service
                 return;
 
             if (State == UIState.HUD)
+            {
                 CloseAllPopups();
+
+                // The HUD always comes back with the backpack closed
+                if (IsBackpackOpen)
+                    ToggleBackpack();
+            }
 
             ShowMainMenu = state == UIState.MainMenu;
             ShowCreateSession = state == UIState.CreateSession;
@@ -85,6 +99,7 @@ namespace Assets.Source.Service
             ShowSignUp = state == UIState.SignUp;
             ShowHUD = state == UIState.HUD;
             ShowIntroduction = state == UIState.Introduction;
+            ShowStory = state == UIState.Story;
 
             State = state;
             OnUIStateChanged?.Invoke(this);
@@ -94,6 +109,12 @@ namespace Assets.Source.Service
         {
             IsBackpackOpen = !IsBackpackOpen;
             OnBackpackToggle?.Invoke();
+        }
+
+        public void ToggleMap()
+        {
+            IsMapOpen = !IsMapOpen;
+            OnMapToggle?.Invoke();
         }
 
         public void ShowToast(
@@ -113,6 +134,21 @@ namespace Assets.Source.Service
             Func<Task> changeRoom)
         {
             OnRoomTransitionRequested?.Invoke(changeRoom);
+        }
+
+        public void PlayIntroStory(
+            Func<Task> afterStory)
+        {
+            SetState(UIState.Story);
+            OnIntroStoryRequested?.Invoke(afterStory);
+        }
+
+        public void PlayDialogue(
+            DialogueSO dialogue,
+            Func<Task> afterDialogue = null,
+            bool fadeOut = false)
+        {
+            OnDialogueRequested?.Invoke(dialogue, afterDialogue, fadeOut);
         }
 
         public void ShowSetting()

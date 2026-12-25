@@ -199,6 +199,12 @@ namespace Assets.Source.Service
             entity.Components.Add(dto.Ownership);
         }
 
+        public EntityView GetView(
+            string id)
+        {
+            return id != null && entityViews.TryGetValue(id, out var view) ? view : null;
+        }
+
         public string FindPlayerAt(
             Vector2 worldPosition)
         {
@@ -212,6 +218,12 @@ namespace Assets.Source.Service
             }
 
             return null;
+        }
+
+        public bool HasCreatures()
+        {
+            var definitionService = ServiceProvider.Get<DefinitionService>();
+            return entities.Values.Any(e => definitionService.GetEntityDefinition(e.DefinitionID)?.Type == EntityType.Creature);
         }
 
         public string FindWorldObjectAt(
@@ -258,6 +270,7 @@ namespace Assets.Source.Service
             CoroutineRunner.Instance.Schedule(() =>
             {
                 DestroyEntity(id);
+                ServiceProvider.Get<TutorialService>().CheckStep();
             });
         }
 
@@ -298,7 +311,7 @@ namespace Assets.Source.Service
                 UpdateEntityOwnership(entity, dto);
 
                 if (entityViews.TryGetValue(dto.EntityInstanceID, out var view))
-                    view.SetName($"{EntityFactory.GetGenderIcon(dto.Ownership.Gender)} {dto.Ownership.Name}");
+                    view.SetName(dto.Ownership.Name);
             });
         }
 

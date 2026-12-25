@@ -45,6 +45,7 @@ namespace Assets.Source.UI.Feature.HUD
         private InventoryService inventoryService;
         private DefinitionService definitionService;
         private AudioService audioService;
+        private TutorialService tutorialService;
 
         private int selectedIndex;
         private Dictionary<EquipmentSlot, SlotEquipment> equipmentIndicators = new();
@@ -59,6 +60,7 @@ namespace Assets.Source.UI.Feature.HUD
             inventoryService = ServiceProvider.Get<InventoryService>();
             definitionService = ServiceProvider.Get<DefinitionService>();
             audioService = ServiceProvider.Get<AudioService>();
+            tutorialService = ServiceProvider.Get<TutorialService>();
 
             InitializeSlots();
             InitializeEquipmentIndicators();
@@ -302,6 +304,8 @@ namespace Assets.Source.UI.Feature.HUD
                 ClearInspection();
                 return;
             }
+
+            tutorialService.OnItemInspected(item.DefinitionID);
 
             // Display the inspected item information
             if (inspectedNameText != null)

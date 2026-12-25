@@ -16,11 +16,11 @@
         "CollisionRole": 0,
         "ShapeType": 1,
         "Width": 0.8,
-        "Height": 0.4,
+        "Height": 0.8,
         "Radius": 0,
         "IsBlocking": true,
         "OffsetX": 0,
-        "OffsetY": 0.2
+        "OffsetY": 0.4
       },
       {
         "ComponentType": "CharacteristicDefinitionDTO",
@@ -408,11 +408,11 @@
         "CollisionRole": 0,
         "ShapeType": 1,
         "Width": 0.8,
-        "Height": 0.4,
+        "Height": 0.8,
         "Radius": 0,
         "IsBlocking": true,
         "OffsetX": 0,
-        "OffsetY": 0.2
+        "OffsetY": 0.4
       },
       {
         "ComponentType": "CharacteristicDefinitionDTO",
@@ -800,11 +800,11 @@
         "CollisionRole": 0,
         "ShapeType": 1,
         "Width": 0.8,
-        "Height": 0.4,
+        "Height": 0.8,
         "Radius": 0,
         "IsBlocking": true,
         "OffsetX": 0,
-        "OffsetY": 0.2
+        "OffsetY": 0.4
       },
       {
         "ComponentType": "CharacteristicDefinitionDTO",
@@ -1192,11 +1192,11 @@
         "CollisionRole": 0,
         "ShapeType": 1,
         "Width": 0.8,
-        "Height": 0.4,
+        "Height": 0.8,
         "Radius": 0,
         "IsBlocking": true,
         "OffsetX": 0,
-        "OffsetY": 0.2
+        "OffsetY": 0.4
       },
       {
         "ComponentType": "CharacteristicDefinitionDTO",

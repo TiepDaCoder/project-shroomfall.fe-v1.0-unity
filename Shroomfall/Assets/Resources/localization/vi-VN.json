@@ -397,6 +397,30 @@
       "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
     },
     {
+      "key": "application.game-handler.tutorial-enemies-remaining",
+      "value": "Vẫn còn sinh vật nấm ở ngoài kia."
+    },
+    {
+      "key": "application.game-handler.tutorial-not-on-boat",
+      "value": "Hãy đứng lên thuyền trước."
+    },
+    {
+      "key": "application.game-handler.tutorial-ownership-missing",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.tutorial-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.tutorial-session-not-found",
+      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.tutorial-step-invalid",
+      "value": "Phần hướng dẫn này chưa thể thực hiện."
+    },
+    {
       "key": "application.game-handler.update-appearance-component-missing",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
@@ -451,6 +475,14 @@
     {
       "key": "application.game-handler.upgrade-item-session-not-found",
       "value": "Phiên chơi của bạn đã kết thúc. Vui lòng vào lại trò chơi."
+    },
+    {
+      "key": "application.game-handler.fetch-top-players-count-invalid",
+      "value": "Số người chơi yêu cầu trên bảng xếp hạng không hợp lệ."
+    },
+    {
+      "key": "application.game-handler.fetch-top-players-class-invalid",
+      "value": "Lớp nhân vật này không có bảng xếp hạng."
     },
     {
       "key": "application.identity-handler.gooogle-auth-payload-missing",
@@ -925,6 +957,98 @@
       "value": "Bạn đã bị ban!"
     },
     {
+      "key": "beginner-quest-view.move",
+      "value": "Nhấn WASD hoặc các phím mũi tên để di chuyển."
+    },
+    {
+      "key": "beginner-quest-view.board-boat",
+      "value": "Chào tạm biệt gia đình, rồi đi về phía nam và đứng trên bến tàu. Nhấn Space để ra khơi. (Mẹo: hãy đi theo mũi tên!)"
+    },
+    {
+      "key": "beginner-quest-view.meet-old-man",
+      "value": "Có người đang kêu cứu ở phía bắc. Hãy tìm họ và nhấn Space để trò chuyện. (Mẹo: hãy đi theo mũi tên!)"
+    },
+    {
+      "key": "beginner-quest-view.defeat-enemies-1",
+      "value": "Đánh bại tất cả sinh vật nấm. Để làm vậy, hãy lăn con lăn chuột để chọn vũ khí trên thanh công cụ."
+    },
+    {
+      "key": "beginner-quest-view.defeat-enemies-2",
+      "value": "Nhấn chuột về phía kẻ địch để tấn công. Cẩn thận, chúng cũng có thể đánh trả bạn!"
+    },
+    {
+      "key": "beginner-quest-view.pick-up-drop",
+      "value": "Đến gần vật phẩm rơi ra từ kẻ địch và nhặt lấy."
+    },
+    {
+      "key": "beginner-quest-view.toggle-inventory",
+      "value": "Nhấn E để mở túi đồ."
+    },
+    {
+      "key": "beginner-quest-view.inspect-drop",
+      "value": "Nhấn vào một cây nấm trong túi đồ để xem thông tin. Bạn cũng có thể kiểm tra các vật phẩm khác theo cách tương tự. Nhấn E lần nữa để đóng."
+    },
+    {
+      "key": "beginner-quest-view.use-energy-potion-1",
+      "value": "Tấn công sẽ tốn năng lượng, và vũ khí sẽ hỏng khi hết độ bền. Hết năng lượng thì không thể tấn công!"
+    },
+    {
+      "key": "beginner-quest-view.use-energy-potion-2",
+      "value": "Chọn Thuốc Hồi Năng Lượng, rồi nhấn chuột trái để uống."
+    },
+    {
+      "key": "beginner-quest-view.back-home",
+      "value": "Quay lại gặp ông lão và nhấn Space để trò chuyện. Sau đó bạn có thể về nhà."
+    },
+    {
+      "key": "beginner-quest-view.visit-village",
+      "value": "Rời khỏi nhà và đi đến ngôi làng."
+    },
+    {
+      "key": "beginner-quest-view.open-map",
+      "value": "Trong làng, nhấn M để thu nhỏ và xem toàn bộ bản đồ."
+    },
+    {
+      "key": "beginner-quest-view.visit-grocery-1",
+      "value": "Tìm biểu tượng của tiệm tạp hóa trên bản đồ và rồi hãy đến đó, tiệm tạp hóa có biểu tượng:"
+    },
+    {
+      "key": "beginner-quest-view.visit-grocery-2",
+      "value": "Xác định vị trí hiện tại của bạn trên bản đồ qua biểu tượng:"
+    },
+    {
+      "key": "beginner-quest-view.sell-item-1",
+      "value": "Đi đến cửa hàng và nhấn Space để mở."
+    },
+    {
+      "key": "beginner-quest-view.sell-item-2",
+      "value": "Chọn thẻ có nút dấu cộng ở góc trên bên trái của sổ giao dịch để chuyển sang chế độ bán."
+    },
+    {
+      "key": "beginner-quest-view.sell-item-3",
+      "value": "Nhấn vào hàng của vật phẩm bạn muốn bán. (Mẹo: hãy bán những vật phẩm bạn không dùng được, và xem kỹ từng vật phẩm trước khi bán!)"
+    },
+    {
+      "key": "beginner-quest-view.buy-item-1",
+      "value": "Chọn thẻ có nút dấu trừ ở góc trên bên trái của sổ giao dịch để chuyển sang chế độ mua."
+    },
+    {
+      "key": "beginner-quest-view.buy-item-2",
+      "value": "Dùng tiền của bạn để mua một vật phẩm từ cửa hàng."
+    },
+    {
+      "key": "beginner-quest-view.open-map-again-1",
+      "value": "Theo dấu mũi tên để quay lại ngôi làng"
+    },
+    {
+      "key": "beginner-quest-view.open-map-again-2",
+      "value": "Nhấn M để mở bản đồ và tìm bảng du hành có biểu tượng:"
+    },
+    {
+      "key": "beginner-quest-view.visit-travel-board",
+      "value": "Đi đến bảng du hành và nhấn Space để mở. Hãy tham gia vào một tổ đội hoặc tự tạo tổ đội cho riêng mình nhé! Bạn có thể đi một mình nhưng nếu đi cùng bạn bè thì sẽ thú vị hơn đấy~... Đây là hướng dẫn cuối cùng rồi, chúc bạn sẽ trở thành Vệ Binh Huyền Thoại!"
+    },
+    {
       "key": "characteristic-view.resistance-header",
       "value": "Sức Kháng"
     },
@@ -1223,6 +1347,70 @@
     {
       "key": "customize-view.password-success-toast",
       "value": "Đổi mật khẩu thành công!"
+    },
+    {
+      "key": "dialogue.family-farewell.mother-1",
+      "value": "Vậy là con đã quyết định lên đường thật sao? Phiêu lưu chẳng phải chuyện dễ dàng như những câu chuyện cổ tích đâu, con à. Huống hồ, con còn muốn trở thành một Vệ Binh Huyền Thoại..."
+    },
+    {
+      "key": "dialogue.family-farewell.mother-2",
+      "value": "...Thôi được. Nếu đó là con đường con đã chọn, mẹ sẽ không ngăn cản. Mẹ chỉ mong con luôn được bình an và tìm thấy hạnh phúc trên hành trình của mình."
+    },
+    {
+      "key": "dialogue.family-farewell.mother-3",
+      "value": "Hãy bảo trọng nhé, con yêu. Nguyện cầu bình an luôn đồng hành cùng con."
+    },
+    {
+      "key": "dialogue.family-farewell.younger-brother-1",
+      "value": "Khi lớn lên, em cũng muốn trở thành một nhà phiêu lưu!"
+    },
+    {
+      "key": "dialogue.mother.name",
+      "value": "Mẹ"
+    },
+    {
+      "key": "dialogue.old-man.meet-1",
+      "value": "Ôi, may quá, có người lữ khách! Xin hãy giúp lão già này."
+    },
+    {
+      "key": "dialogue.old-man.meet-2",
+      "value": "Từ khi Fungos trỗi dậy, lũ nấm quanh đây LẠI MỘT LẦN NỮA thức tỉnh và nổi giận. Lão chỉ đang hái ít nấm ăn được thì bị chúng chặn mất đường về nhà!"
+    },
+    {
+      "key": "dialogue.old-man.meet-3",
+      "value": "Xin hãy đánh đuổi chúng giúp lão. Chúng ở ngay bên kia sông thôi. Khi xong thì quay lại gặp lão nhé."
+    },
+    {
+      "key": "dialogue.old-man.name",
+      "value": "Ông Lão"
+    },
+    {
+      "key": "dialogue.old-man.not-yet-1",
+      "value": "Vẫn còn vài con ở ngoài kia đấy. Cẩn thận nhé!"
+    },
+    {
+      "key": "dialogue.old-man.thanks-1",
+      "value": "Cháu làm được rồi! Con đường cuối cùng cũng thông. Cảm ơn cháu nhiều lắm."
+    },
+    {
+      "key": "dialogue.old-man.thanks-2",
+      "value": "Lão có một cửa hàng trong làng. Khi nào cần mua hoặc bán đồ thì cứ đến tìm lão nhé."
+    },
+    {
+      "key": "dialogue.old-man.thanks-3",
+      "value": "À mà này, trông cháu có vẻ mới đến đây nhỉ."
+    },
+    {
+      "key": "dialogue.old-man.thanks-4",
+      "value": "Gần đây có một mảnh đất trống. Cháu có thể sống ở đó và nghỉ ngơi bất cứ khi nào cần, nhà phiêu lưu trẻ à."
+    },
+    {
+      "key": "dialogue.old-man.thanks-5",
+      "value": "Hẹn gặp lại nhé, cháu!"
+    },
+    {
+      "key": "dialogue.younger-brother.name",
+      "value": "Em Trai"
     },
     {
       "key": "domain.characteristic-instance.not-a-core-attribute",
@@ -1773,6 +1961,26 @@
       "value": "Đăng ký Youtube của chúng tôi!"
     },
     {
+      "key": "map-view.grocery",
+      "value": "Tiệm Tạp Hóa"
+    },
+    {
+      "key": "map-view.guild",
+      "value": "Hội Quán"
+    },
+    {
+      "key": "map-view.home",
+      "value": "Nhà"
+    },
+    {
+      "key": "map-view.tarvern",
+      "value": "Quán Rượu"
+    },
+    {
+      "key": "map-view.travel-board",
+      "value": "Bảng Du Hành"
+    },
+    {
       "key": "notification-view.notification-header",
       "value": "Thông báo"
     },
@@ -2037,6 +2245,110 @@
       "value": "Thu <sprite name=\"autumn-season\">"
     },
     {
+      "key": "story.intro.1-1",
+      "value": "Sâu dưới lòng đất, một loài nấm cổ xưa đã tồn tại hàng triệu năm và dần có trí tuệ."
+    },
+    {
+      "key": "story.intro.1-2",
+      "value": "Qua một mạng lưới ngầm rộng lớn, nó điều khiển các sinh vật nấm như một phần cơ thể mình."
+    },
+    {
+      "key": "story.intro.1-3",
+      "value": "Nó muốn biến mọi sinh vật thành một phần của nó. Về sau, người ta gọi nó là Fungos."
+    },
+    {
+      "key": "story.intro.2-1",
+      "value": "Một ngày nọ, một phù thủy nghiên cứu nấm phát hiện một vùng ngầm kỳ lạ đầy những sinh vật nấm."
+    },
+    {
+      "key": "story.intro.3-1",
+      "value": "Tất cả đều tiến về một thứ gì đó sâu bên dưới. Vì tò mò, ông đi theo chúng."
+    },
+    {
+      "key": "story.intro.4-1",
+      "value": "Fungos cảm nhận được ông. Bào tử của nó xâm nhập cơ thể ông, biến ông thành vật chủ đầu tiên."
+    },
+    {
+      "key": "story.intro.5-1",
+      "value": "Thông qua phù thủy, Fungos khiến các sinh vật nấm trở nên hung hãn với con người."
+    },
+    {
+      "key": "story.intro.6-1",
+      "value": "Chẳng bao lâu, chúng tấn công những ngôi làng khắp vương quốc."
+    },
+    {
+      "key": "story.intro.7-1",
+      "value": "Quân đội không thể ngăn cản chúng. Cả lâu đài hoàng gia cũng thất thủ, vương quốc đứng bên bờ diệt vong."
+    },
+    {
+      "key": "story.intro.8-1",
+      "value": "Hai anh em, đều là những vị tướng tài ba, tập hợp những người lính còn sống sót và vùng lên chống trả."
+    },
+    {
+      "key": "story.intro.9-1",
+      "value": "Sau nhiều trận chiến ác liệt, Fungos gần như bại trận và bắt đầu tìm kiếm vật chủ mới."
+    },
+    {
+      "key": "story.intro.10-1",
+      "value": "Trong trận chiến cuối cùng, người em đã mất cảnh giác."
+    },
+    {
+      "key": "story.intro.11-1",
+      "value": "Fungos chớp lấy cơ hội, rời bỏ cơ thể phù thủy để chiếm lấy anh."
+    },
+    {
+      "key": "story.intro.12-1",
+      "value": "Trước khi nó hoàn toàn khống chế em trai mình, người anh đã giết em để ngăn nó lại."
+    },
+    {
+      "key": "story.intro.12-2",
+      "value": "Vật chủ đã chết, Fungos mất đi sức mạnh và chìm vào giấc ngủ."
+    },
+    {
+      "key": "story.intro.13-1",
+      "value": "Ông an táng em trai ở quê nhà và mang theo nỗi đau cùng sự day dứt suốt phần đời còn lại."
+    },
+    {
+      "key": "story.intro.14-1",
+      "value": "Ông dẫn những người lính còn sống giành lại lâu đài, và về sau lên ngôi, trở thành Vua Edric."
+    },
+    {
+      "key": "story.intro.15-1",
+      "value": "Lo sợ Fungos có thể trở lại, ông viết cuốn Sổ Tay Nấm để cảnh báo các thế hệ sau."
+    },
+    {
+      "key": "story.intro.15-2",
+      "value": "Trước khi qua đời, ông để lại lời tiên tri: \"Khi Fungos trỗi dậy lần nữa, những vệ binh mới sẽ bảo vệ vương quốc.\""
+    },
+    {
+      "key": "story.intro.16-1",
+      "value": "Khi về già, Vua Edric truyền ngôi cho con trai cả, tin rằng anh sẽ gìn giữ hòa bình."
+    },
+    {
+      "key": "story.intro.17-1",
+      "value": "Người con thứ sinh lòng ganh tị. Khao khát quyền lực, hắn bí mật gia nhập một giáo phái tôn thờ Fungos."
+    },
+    {
+      "key": "story.intro.18-1",
+      "value": "Chúng cùng nhau đào mộ người chú quá cố của hắn, vật chủ cũ của Fungos."
+    },
+    {
+      "key": "story.intro.19-1",
+      "value": "Trong một căn phòng bí mật, chúng dùng thi thể ấy để thực hiện nghi lễ hắc ám đánh thức Fungos."
+    },
+    {
+      "key": "story.intro.20-1",
+      "value": "Fungos chiếm lấy người con thứ làm vật chủ thứ ba, cho hắn sức mạnh hằng khao khát."
+    },
+    {
+      "key": "story.intro.21-1",
+      "value": "Giáo phái sát hại nhà vua, anh trai hắn, vì không chịu phục tùng Fungos, và hắn chiếm lấy ngai vàng."
+    },
+    {
+      "key": "story.intro.21-2",
+      "value": "Vương quốc cần những Vệ Binh Huyền Thoại như ngài Edric. Giờ là lúc bạn viết nên huyền thoại của riêng mình!"
+    },
+    {
       "key": "travel-board-view.travel-board-header",
       "value": "Bản đồ"
     },
@@ -2103,6 +2415,10 @@
     {
       "key": "travel-board-view.member-offline",
       "value": " · ngoại tuyến"
+    },
+    {
+      "key": "top-player.experience",
+      "value": "EXP {0}%"
     },
     {
       "key": "version-label.label",

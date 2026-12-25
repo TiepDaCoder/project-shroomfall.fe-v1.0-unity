@@ -6,5 +6,7 @@
         EnterHub,
         TravelBoard,
         Shop,
+        TutorialBoat,
+        TutorialOldMan,
     }
 }
