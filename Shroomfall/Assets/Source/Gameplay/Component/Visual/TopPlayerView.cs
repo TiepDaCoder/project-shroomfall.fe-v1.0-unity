@@ -15,13 +15,11 @@ namespace Assets.Source.Gameplay.Component.Visual
     {
         #region Attributes
         [Header("Ranking")]
-        [Tooltip("Player definition id (witch, berserker, knight, archer). Empty = any class")]
         [SerializeField] private string classId;
         [SerializeField, Range(1, PlayerService.TOP_PLAYER_RANKS)] private int top = 1;
         [SerializeField] private TopPlayerType type;
 
         [Header("View")]
-        [Tooltip("Child object holding the visual and texts. Hidden while this rank has no player")]
         [SerializeField] private GameObject content;
         [SerializeField] private VisualView visualView;
         [SerializeField] private TMP_Text classText;
@@ -78,7 +76,6 @@ namespace Assets.Source.Gameplay.Component.Visual
             }
             catch (Exception ex)
             {
-                // Decoration only: stay hidden instead of bothering the player
                 Debug.LogWarning($"Top player could not be loaded: {ex.Message}");
             }
         }

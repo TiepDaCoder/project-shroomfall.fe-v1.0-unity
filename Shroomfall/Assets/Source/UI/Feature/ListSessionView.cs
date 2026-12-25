@@ -125,7 +125,7 @@ namespace Assets.Source.UI.Feature
                 SkinColor = ColorHelper.ToColor(dto.PlayerAppearance.SkinColor),
                 Layers = ServiceProvider.Get<EntityService>().ResolveLayers(dto.PlayerAppearance),
                 PlayerName = dto.PlayerName,
-                ClassName = $"{localize.Get("session-entry.class-label")} {ClassName(dto.PlayerDefinitionID)}",
+                ClassName = $"{localize.Get("session-entry.class-label")} {ClassName(dto.PlayerDefinitionID)} {string.Format(localize.Get("party-member-icon.level"), dto.CurrentLevel)}",
                 CreatedText = $"{localize.Get("session-entry.created")} {FormatDate(dto.CreatedAt)}",
                 SavedText = $"{localize.Get("session-entry.saved")} {FormatDate(dto.LastSavedAt)}",
                 IsNew = dto.IsNew,

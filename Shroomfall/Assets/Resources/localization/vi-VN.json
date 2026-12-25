@@ -94,7 +94,7 @@
     },
     {
       "key": "application.connection-handler.load-session-unauthorized-player",
-      "value": "Bạn không có quyền tham gia phiên chơi này."
+      "value": "Bạn không có quyền sử dụng nhân vật này."
     },
     {
       "key": "application.connection-handler.unload-session-player-instance-not-found",
@@ -114,7 +114,7 @@
     },
     {
       "key": "application.connection-handler.resync-session-not-loaded",
-      "value": "Phiên chơi của bạn đã kết thúc. Vui lòng vào lại trò chơi."
+      "value": "Nhân vật của bạn đã rời trò chơi. Vui lòng vào lại trò chơi."
     },
     {
       "key": "application.definition-component-factory.component-dto-mapping-failed",
@@ -294,7 +294,7 @@
     },
     {
       "key": "application.game-handler.back-home-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.buy-item-player-instance-not-found",
@@ -302,7 +302,7 @@
     },
     {
       "key": "application.game-handler.buy-item-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.chat-message-invalid",
@@ -318,7 +318,7 @@
     },
     {
       "key": "application.game-handler.chat-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.chat-too-frequent",
@@ -330,7 +330,7 @@
     },
     {
       "key": "application.game-handler.craft-item-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.destroy-world-object-not-personal-room",
@@ -346,7 +346,7 @@
     },
     {
       "key": "application.game-handler.destroy-world-object-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.destroy-world-object-target-not-found",
@@ -358,7 +358,7 @@
     },
     {
       "key": "application.game-handler.drop-item-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.drop-item-transform-missing",
@@ -374,7 +374,7 @@
     },
     {
       "key": "application.game-handler.enter-hub-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.move-player-instance-not-found",
@@ -382,7 +382,7 @@
     },
     {
       "key": "application.game-handler.move-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.move-transform-missing",
@@ -394,7 +394,7 @@
     },
     {
       "key": "application.game-handler.sell-item-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.tutorial-enemies-remaining",
@@ -414,7 +414,7 @@
     },
     {
       "key": "application.game-handler.tutorial-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.tutorial-step-invalid",
@@ -430,7 +430,7 @@
     },
     {
       "key": "application.game-handler.update-appearance-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.update-appearance-transform-missing",
@@ -446,7 +446,7 @@
     },
     {
       "key": "application.game-handler.update-ownership-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.update-ownership-transform-missing",
@@ -462,7 +462,7 @@
     },
     {
       "key": "application.game-handler.use-item-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.game-handler.update-appearance-layer-invalid",
@@ -474,7 +474,7 @@
     },
     {
       "key": "application.game-handler.upgrade-item-session-not-found",
-      "value": "Phiên chơi của bạn đã kết thúc. Vui lòng vào lại trò chơi."
+      "value": "Nhân vật của bạn đã rời trò chơi. Vui lòng vào lại trò chơi."
     },
     {
       "key": "application.game-handler.fetch-top-players-count-invalid",
@@ -770,7 +770,7 @@
     },
     {
       "key": "application.payment-handler.credit-currency-session-not-found",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "application.payment-handler.currency-bundle-expired",
@@ -1174,7 +1174,7 @@
     },
     {
       "key": "create-session-view.create-session-header",
-      "value": "Tạo Phiên Chơi Mới"
+      "value": "Tạo Nhân Vật Mới"
     },
     {
       "key": "create-session-view.class-guidance-header",
@@ -1218,7 +1218,7 @@
     },
     {
       "key": "create-session-view.create-success-toast",
-      "value": "Tạo phiên chơi thành công!"
+      "value": "Tạo nhân vật thành công!"
     },
     {
       "key": "currency-shop-view.currency-shop-header",
@@ -1367,6 +1367,18 @@
     {
       "key": "dialogue.mother.name",
       "value": "Mẹ"
+    },
+    {
+      "key": "dialogue.old-man-guild.guardians-1",
+      "value": "Đó chính là bốn Vệ Binh Huyền Thoại vĩ đại nhất từng đứng trong hàng ngũ bảo vệ vương quốc!"
+    },
+    {
+      "key": "dialogue.old-man-guild.guardians-2",
+      "value": "Bên trái là Đại Pháp Sư, bậc thầy ma thuật tối thượng, và Thánh Kỵ Sĩ, chiến binh mang trên mình lời thề bảo hộ vương quốc!"
+    },
+    {
+      "key": "dialogue.old-man-guild.guardians-3",
+      "value": "Bên phải là Thần Tiễn Thủ, thiện xạ bách phát bách trúng, và Chiến Thần, sức mạnh vô song trên chiến trường!"
     },
     {
       "key": "dialogue.old-man.meet-1",
@@ -1774,7 +1786,7 @@
     },
     {
       "key": "infrastructure.session-manager.session-created",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "infrastructure.session-manager.session-overwritten",
@@ -1782,7 +1794,7 @@
     },
     {
       "key": "infrastructure.session-manager.session-removed",
-      "value": "Không tìm thấy phiên chơi của bạn. Vui lòng vào lại."
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
       "key": "infrastructure.triggered-effect-cache.duplicate-triggered-effect-component",
@@ -1914,7 +1926,7 @@
     },
     {
       "key": "list-session-view.list-session-header",
-      "value": "Phiên chơi"
+      "value": "Nhân vật"
     },
     {
       "key": "list-session-view.create-session-btn",
@@ -1922,7 +1934,7 @@
     },
     {
       "key": "main-menu-view.sessions-btn",
-      "value": "Phiên Của Tôi"
+      "value": "Nhân Vật Của Tôi"
     },
     {
       "key": "main-menu-view.sign-in-btn",

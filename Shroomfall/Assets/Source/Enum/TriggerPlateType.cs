@@ -8,5 +8,6 @@
         Shop,
         TutorialBoat,
         TutorialOldMan,
+        Dialogue,
     }
 }

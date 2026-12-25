@@ -20451,6 +20451,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Gameplay.Component.Input.TriggerView
   type: 1
   hubRoomSpatialId: village
+  dialogue: {fileID: 0}
   meetDialogue: {fileID: 0}
   notYetDialogue: {fileID: 0}
   thanksDialogue: {fileID: 0}

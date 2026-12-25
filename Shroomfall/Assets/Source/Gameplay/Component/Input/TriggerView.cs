@@ -12,6 +12,8 @@ namespace Assets.Source.Gameplay.Component.Input
         #region Attributes
         [SerializeField] private TriggerPlateType type;
         [SerializeField] private string hubRoomSpatialId;
+        [Tooltip("Only used by the Dialogue type")]
+        [SerializeField] private DialogueSO dialogue;
 
         [Header("Tutorial Old Man")]
         [SerializeField] private DialogueSO meetDialogue;
@@ -60,6 +62,10 @@ namespace Assets.Source.Gameplay.Component.Input
 
                 case TriggerPlateType.TutorialOldMan:
                     TalkToOldMan();
+                    break;
+
+                case TriggerPlateType.Dialogue:
+                    uiService.PlayDialogue(dialogue);
                     break;
             }
         }

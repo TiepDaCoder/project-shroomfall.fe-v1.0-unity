@@ -87,7 +87,8 @@ namespace Assets.Source.UI.Component.Inventory
                 // Set icon
                 itemImage.sprite = asset.icon;
 
-                // Set quality
+                // Set quality, only shown on items that can be upgraded
+                qualityImage.enabled = definition?.UpgradeConfig?.Steps?.Count > 0;
                 switch (item.Quality)
                 {
                     case ItemQuality.Low: qualityImage.sprite = lowQuality; break;

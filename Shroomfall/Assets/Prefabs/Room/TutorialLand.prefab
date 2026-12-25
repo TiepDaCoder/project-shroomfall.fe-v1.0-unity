@@ -60920,6 +60920,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Gameplay.Component.Input.TriggerView
   type: 5
   hubRoomSpatialId: village
+  dialogue: {fileID: 0}
   meetDialogue: {fileID: 11400000, guid: fb127636dc8d4ca3bec6227219b98847, type: 2}
   notYetDialogue: {fileID: 11400000, guid: f021c7431b604a8da708373861b0d7fc, type: 2}
   thanksDialogue: {fileID: 11400000, guid: 5c3c8e636d0547ee83d2ec679899b7fe, type: 2}

@@ -132,7 +132,6 @@ namespace Assets.Source.Service
                 $"{Configuration.GAME_CONTROLLER}ownership", dto);
         }
 
-        // Views loading together share the request still in flight; a later load asks again
         public Task<List<TopPlayerDTO>> FetchTopPlayersAsync(
             string classId,
             TopPlayerType type)

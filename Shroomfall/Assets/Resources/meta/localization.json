@@ -2065,7 +2065,7 @@
             },
             {
                 "Key": "room.berserker-house.name",
-                "Value": "Nhà Chiến Binh Cuồng Nộ",
+                "Value": "Nhà Chiến Binh",
                 "LocaleCode": "vi-VN"
             },
             {
@@ -2395,12 +2395,12 @@
             },
             {
                 "Key": "entity.berserker.name",
-                "Value": "Chiến Binh Cuồng Nộ",
+                "Value": "Chiến Binh",
                 "LocaleCode": "vi-VN"
             },
             {
                 "Key": "entity.berserker.description",
-                "Value": "Chậm chạp nhưng hủy diệt, Chiến Binh Cuồng Nộ tung những đòn nặng thiên về chí mạng, đánh đổi tốc độ lấy sát thương khổng lồ có thể kết thúc trận chỉ trong một nhát.",
+                "Value": "Chậm chạp nhưng hủy diệt, Chiến Binh tung những đòn nặng thiên về chí mạng, đánh đổi tốc độ lấy sát thương khổng lồ có thể kết thúc trận chỉ trong một nhát.",
                 "LocaleCode": "vi-VN"
             },
             {
