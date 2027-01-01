@@ -368,8 +368,12 @@
         "AggroRadius": 6,
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "fire-shroom-weapon",
-        "AttackRange": 1.5,
+        "Attacks": [
+          { "ItemDefinitionID": "fire-shroom-weapon", "Range": 1.5, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 1.5,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -744,8 +748,12 @@
         "AggroRadius": 7,
         "ThinkInterval": 0.25,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "ice-shroom-weapon",
-        "AttackRange": 3,
+        "Attacks": [
+          { "ItemDefinitionID": "ice-shroom-weapon", "Range": 3, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 3,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -1120,8 +1128,12 @@
         "AggroRadius": 5,
         "ThinkInterval": 0.3,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "earth-shroom-weapon",
-        "AttackRange": 2,
+        "Attacks": [
+          { "ItemDefinitionID": "earth-shroom-weapon", "Range": 2, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 2,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -1496,8 +1508,12 @@
         "AggroRadius": 8,
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "dark-shroom-weapon",
-        "AttackRange": 2.5,
+        "Attacks": [
+          { "ItemDefinitionID": "dark-shroom-weapon", "Range": 2.5, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 2.5,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -1872,8 +1888,12 @@
         "AggroRadius": 6,
         "ThinkInterval": 0.25,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "light-shroom-weapon",
-        "AttackRange": 3,
+        "Attacks": [
+          { "ItemDefinitionID": "light-shroom-weapon", "Range": 3, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 3,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -2248,8 +2268,12 @@
         "AggroRadius": 8,
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "amanita-muscaria-weapon",
-        "AttackRange": 2.5,
+        "Attacks": [
+          { "ItemDefinitionID": "amanita-muscaria-weapon", "Range": 2.5, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 2.5,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -2624,8 +2648,12 @@
         "AggroRadius": 6,
         "ThinkInterval": 0.2,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "marasmius-haematocephalus-weapon",
-        "AttackRange": 1.5,
+        "Attacks": [
+          { "ItemDefinitionID": "marasmius-haematocephalus-weapon", "Range": 1.5, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 1.5,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -3000,8 +3028,12 @@
         "AggroRadius": 6,
         "ThinkInterval": 0.25,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "mycena-chlorophos-weapon",
-        "AttackRange": 3,
+        "Attacks": [
+          { "ItemDefinitionID": "mycena-chlorophos-weapon", "Range": 3, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 3,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -3376,8 +3408,12 @@
         "AggroRadius": 5,
         "ThinkInterval": 0.3,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "pink-oyster-weapon",
-        "AttackRange": 2,
+        "Attacks": [
+          { "ItemDefinitionID": "pink-oyster-weapon", "Range": 2, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 2,
         "IsBoss": false,
         "ExperienceReward": 20
       }
@@ -3752,8 +3788,12 @@
         "AggroRadius": 5,
         "ThinkInterval": 0.3,
         "IsAIControlled": true,
-        "EquippedItemDefinitionID": "coprinus-comatus-weapon",
-        "AttackRange": 2,
+        "Attacks": [
+          { "ItemDefinitionID": "coprinus-comatus-weapon", "Range": 2, "WindupSeconds": 0 }
+        ],
+        "AttackRecoverySeconds": 0,
+        "MovementStyle": 0,
+        "PreferredDistance": 2,
         "IsBoss": false,
         "ExperienceReward": 20
       }

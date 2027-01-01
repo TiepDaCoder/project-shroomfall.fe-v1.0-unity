@@ -56,6 +56,13 @@ namespace Assets.Source.Service
                 $"{Configuration.QUEST_CONTROLLER}accept", questInstanceId);
         }
 
+        public async Task DeliverQuest(
+            string questInstanceId)
+        {
+            await HttpCaller.PostAsync<string, object>(
+                $"{Configuration.QUEST_CONTROLLER}deliver", questInstanceId);
+        }
+
         public async Task<ItemInstanceDTO> ClaimReward(
             string questInstanceId)
         {

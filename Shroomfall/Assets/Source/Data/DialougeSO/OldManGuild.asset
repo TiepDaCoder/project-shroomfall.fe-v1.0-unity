@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: OldManGuild
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Data.DialogueSO
   speakerNameKey: dialogue.old-man.name
-  speakerSprite: {fileID: 3389878632737625939, guid: ac6b58eac6f5e634db783c0be4af0901, type: 3}
+  speakerSprite: {fileID: -2864156969400103012, guid: 57c8b2bcd2dd2ad459111da111cb1d9b, type: 3}
   pages:
   - image: {fileID: 0}
     lineKeys:

@@ -168,6 +168,8 @@ MonoBehaviour:
   collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
   exitLayer: {fileID: 2064537705}
   exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
   spawnContainer: {fileID: 2062243768021262656}
   catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
 --- !u!114 &109584617
@@ -191,535 +193,7 @@ Tilemap:
   m_CorrespondingSourceObject: {fileID: 7751272106568516548, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
   m_PrefabInstance: {fileID: 830032646}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &230865216
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 230865217}
-  - component: {fileID: 230865219}
-  - component: {fileID: 230865218}
-  m_Layer: 0
-  m_Name: ForestMapManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &230865217
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 230865216}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1132931652}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &230865218
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 230865216}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
-  collisionLayer: {fileID: 830032649}
-  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
-  exitLayer: {fileID: 121085903}
-  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
-  spawnContainer: {fileID: 830032648}
-  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
---- !u!114 &230865219
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 230865216}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
-  worldBuilder: {fileID: 230865218}
-  roomId: forest
-  fileName: forest.json
-  roomType: 2
---- !u!1 &239240788
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 239240789}
-  - component: {fileID: 239240791}
-  - component: {fileID: 239240790}
-  m_Layer: 0
-  m_Name: CastleGateMapManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &239240789
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 239240788}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1132931652}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &239240790
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 239240788}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
-  collisionLayer: {fileID: 1604343045}
-  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
-  exitLayer: {fileID: 1604343044}
-  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
-  spawnContainer: {fileID: 1604343043}
-  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
---- !u!114 &239240791
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 239240788}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
-  worldBuilder: {fileID: 239240790}
-  roomId: castle-gate
-  fileName: castle-gate.json
-  roomType: 2
---- !u!1 &401422926
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 401422927}
-  - component: {fileID: 401422929}
-  - component: {fileID: 401422928}
-  m_Layer: 0
-  m_Name: VillageMillMapManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &401422927
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 401422926}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1132931652}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &401422928
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 401422926}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
-  collisionLayer: {fileID: 6592511244864645758}
-  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
-  exitLayer: {fileID: 1841479818}
-  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
-  spawnContainer: {fileID: 2062243767378124022}
-  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
---- !u!114 &401422929
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 401422926}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
-  worldBuilder: {fileID: 401422928}
-  roomId: village-mill
-  fileName: village-mill.json
-  roomType: 2
---- !u!1 &733303162
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 733303163}
-  - component: {fileID: 733303165}
-  - component: {fileID: 733303164}
-  m_Layer: 0
-  m_Name: ForestMossyHollowMapManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &733303163
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 733303162}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1132931652}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &733303164
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 733303162}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
-  collisionLayer: {fileID: 2783859002932639679}
-  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
-  exitLayer: {fileID: 4764120582967521218}
-  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
-  spawnContainer: {fileID: 5370561605415714389}
-  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
---- !u!114 &733303165
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 733303162}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
-  worldBuilder: {fileID: 733303164}
-  roomId: forest-mossy-hollow
-  fileName: forest-mossy-hollow.json
-  roomType: 2
---- !u!1001 &830032646
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1132931652}
-    m_Modifications:
-    - target: {fileID: 6056241005994587341, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_Name
-      value: Forest
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
---- !u!4 &830032647 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-  m_PrefabInstance: {fileID: 830032646}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &830032648 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2062243766952068513, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-  m_PrefabInstance: {fileID: 830032646}
-  m_PrefabAsset: {fileID: 0}
---- !u!1839735485 &830032649 stripped
-Tilemap:
-  m_CorrespondingSourceObject: {fileID: 6592511244937982761, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
-  m_PrefabInstance: {fileID: 830032646}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1071817959
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1071817960}
-  - component: {fileID: 1071817962}
-  - component: {fileID: 1071817961}
-  m_Layer: 0
-  m_Name: VillageMarketMapManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1071817960
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1071817959}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1132931652}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1071817961
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1071817959}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
-  collisionLayer: {fileID: 6592511244177215088}
-  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
-  exitLayer: {fileID: 1155498502}
-  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
-  spawnContainer: {fileID: 2062243766722984184}
-  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
---- !u!114 &1071817962
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1071817959}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
-  worldBuilder: {fileID: 1071817961}
-  roomId: village-market
-  fileName: village-market.json
-  roomType: 2
---- !u!1 &1132931651
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1132931652}
-  m_Layer: 0
-  m_Name: Run
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1132931652
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1132931651}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 230865217}
-  - {fileID: 830032647}
-  - {fileID: 109584615}
-  - {fileID: 6742670693065008830}
-  - {fileID: 733303163}
-  - {fileID: 9154583826048630637}
-  - {fileID: 1333495163}
-  - {fileID: 6742670693321498974}
-  - {fileID: 1071817960}
-  - {fileID: 6742670691754147590}
-  - {fileID: 401422927}
-  - {fileID: 6742670692139801352}
-  - {fileID: 239240789}
-  - {fileID: 1604343042}
-  - {fileID: 2119344862}
-  - {fileID: 2321857175356643457}
-  - {fileID: 1466422555}
-  - {fileID: 1616193299320014493}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1839735485 &1155498502 stripped
-Tilemap:
-  m_CorrespondingSourceObject: {fileID: 6572966313681955864, guid: d7604012a199a9942b7cf0fc0d39dadc, type: 3}
-  m_PrefabInstance: {fileID: 4057756914116210343}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1333495162
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1333495163}
-  - component: {fileID: 1333495165}
-  - component: {fileID: 1333495164}
-  m_Layer: 0
-  m_Name: VillageOutskirtsMapManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1333495163
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1333495162}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1132931652}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1333495164
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1333495162}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
-  collisionLayer: {fileID: 6592511243613868072}
-  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
-  exitLayer: {fileID: 2005716501}
-  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
-  spawnContainer: {fileID: 2062243768276706976}
-  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
---- !u!114 &1333495165
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1333495162}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
-  worldBuilder: {fileID: 1333495164}
-  roomId: village-outskirts
-  fileName: village-outskirts.json
-  roomType: 2
---- !u!213 &1417366626
+--- !u!213 &128284493
 Sprite:
   serializedVersion: 2
   m_ObjectHideFlags: 0
@@ -939,6 +413,550 @@ Sprite:
   m_Bones: []
   m_ScriptableObjects: []
   m_SpriteID: 
+--- !u!1 &230865216
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 230865217}
+  - component: {fileID: 230865219}
+  - component: {fileID: 230865218}
+  m_Layer: 0
+  m_Name: ForestMapManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &230865217
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230865216}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1132931652}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &230865218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230865216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
+  collisionLayer: {fileID: 830032649}
+  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
+  exitLayer: {fileID: 121085903}
+  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
+  spawnContainer: {fileID: 830032648}
+  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
+--- !u!114 &230865219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230865216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
+  worldBuilder: {fileID: 230865218}
+  roomId: forest
+  fileName: forest.json
+  roomType: 2
+--- !u!1 &239240788
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 239240789}
+  - component: {fileID: 239240791}
+  - component: {fileID: 239240790}
+  m_Layer: 0
+  m_Name: CastleGateMapManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &239240789
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 239240788}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1132931652}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &239240790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 239240788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
+  collisionLayer: {fileID: 1604343045}
+  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
+  exitLayer: {fileID: 1604343044}
+  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
+  spawnContainer: {fileID: 1604343043}
+  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
+--- !u!114 &239240791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 239240788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
+  worldBuilder: {fileID: 239240790}
+  roomId: castle-gate
+  fileName: castle-gate.json
+  roomType: 2
+--- !u!1 &401422926
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 401422927}
+  - component: {fileID: 401422929}
+  - component: {fileID: 401422928}
+  m_Layer: 0
+  m_Name: VillageMillMapManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &401422927
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 401422926}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1132931652}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &401422928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 401422926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
+  collisionLayer: {fileID: 6592511244864645758}
+  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
+  exitLayer: {fileID: 1841479818}
+  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
+  spawnContainer: {fileID: 2062243767378124022}
+  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
+--- !u!114 &401422929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 401422926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
+  worldBuilder: {fileID: 401422928}
+  roomId: village-mill
+  fileName: village-mill.json
+  roomType: 2
+--- !u!1 &733303162
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 733303163}
+  - component: {fileID: 733303165}
+  - component: {fileID: 733303164}
+  m_Layer: 0
+  m_Name: ForestMossyHollowMapManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &733303163
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733303162}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1132931652}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &733303164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733303162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
+  collisionLayer: {fileID: 2783859002932639679}
+  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
+  exitLayer: {fileID: 4764120582967521218}
+  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
+  spawnContainer: {fileID: 5370561605415714389}
+  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
+--- !u!114 &733303165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733303162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
+  worldBuilder: {fileID: 733303164}
+  roomId: forest-mossy-hollow
+  fileName: forest-mossy-hollow.json
+  roomType: 2
+--- !u!1001 &830032646
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1132931652}
+    m_Modifications:
+    - target: {fileID: 6056241005994587341, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_Name
+      value: Forest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6056241005994587341, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+--- !u!4 &830032647 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6742670691994763871, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+  m_PrefabInstance: {fileID: 830032646}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &830032648 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2062243766952068513, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+  m_PrefabInstance: {fileID: 830032646}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1839735485 &830032649 stripped
+Tilemap:
+  m_CorrespondingSourceObject: {fileID: 6592511244937982761, guid: b351457fdd46f474bbb8e8b6a3eece16, type: 3}
+  m_PrefabInstance: {fileID: 830032646}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1071817959
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1071817960}
+  - component: {fileID: 1071817962}
+  - component: {fileID: 1071817961}
+  m_Layer: 0
+  m_Name: VillageMarketMapManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1071817960
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071817959}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1132931652}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1071817961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071817959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
+  collisionLayer: {fileID: 6592511244177215088}
+  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
+  exitLayer: {fileID: 1155498502}
+  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
+  spawnContainer: {fileID: 2062243766722984184}
+  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
+--- !u!114 &1071817962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071817959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
+  worldBuilder: {fileID: 1071817961}
+  roomId: village-market
+  fileName: village-market.json
+  roomType: 2
+--- !u!1 &1132931651
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1132931652}
+  m_Layer: 0
+  m_Name: Run
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1132931652
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132931651}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 230865217}
+  - {fileID: 830032647}
+  - {fileID: 109584615}
+  - {fileID: 6742670693065008830}
+  - {fileID: 733303163}
+  - {fileID: 9154583826048630637}
+  - {fileID: 1333495163}
+  - {fileID: 6742670693321498974}
+  - {fileID: 1071817960}
+  - {fileID: 6742670691754147590}
+  - {fileID: 401422927}
+  - {fileID: 6742670692139801352}
+  - {fileID: 239240789}
+  - {fileID: 1604343042}
+  - {fileID: 2119344862}
+  - {fileID: 2321857175356643457}
+  - {fileID: 1466422555}
+  - {fileID: 1616193299320014493}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1839735485 &1155498502 stripped
+Tilemap:
+  m_CorrespondingSourceObject: {fileID: 6572966313681955864, guid: d7604012a199a9942b7cf0fc0d39dadc, type: 3}
+  m_PrefabInstance: {fileID: 4057756914116210343}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1333495162
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1333495163}
+  - component: {fileID: 1333495165}
+  - component: {fileID: 1333495164}
+  m_Layer: 0
+  m_Name: VillageOutskirtsMapManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1333495163
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1333495162}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -979.2537, y: -851.7541, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1132931652}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1333495164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1333495162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c15da59c8a348494aa05db7b2e7ed0c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.WorldBuilder
+  collisionLayer: {fileID: 6592511243613868072}
+  collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
+  exitLayer: {fileID: 2005716501}
+  exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
+  spawnContainer: {fileID: 2062243768276706976}
+  catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
+--- !u!114 &1333495165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1333495162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ae7ca329222df34a907c2fd6147a205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Source.Utility.Map.MapManager
+  worldBuilder: {fileID: 1333495164}
+  roomId: village-outskirts
+  fileName: village-outskirts.json
+  roomType: 2
 --- !u!1 &1466422554
 GameObject:
   m_ObjectHideFlags: 0
@@ -988,6 +1006,8 @@ MonoBehaviour:
   collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
   exitLayer: {fileID: 6461900455371335192}
   exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
   spawnContainer: {fileID: 800968465631120623}
   catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
 --- !u!114 &1466422557
@@ -1017,10 +1037,6 @@ PrefabInstance:
     - target: {fileID: 2256060913632097891, guid: fb369e6d388f49b4884de54d06c49e2e, type: 3}
       propertyPath: m_Name
       value: CastleGate
-      objectReference: {fileID: 0}
-    - target: {fileID: 2256060913632097891, guid: fb369e6d388f49b4884de54d06c49e2e, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2321857176863430386, guid: fb369e6d388f49b4884de54d06c49e2e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1156,7 +1172,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 11.25
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1181,7 +1197,7 @@ Transform:
   m_GameObject: {fileID: 1865896747}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1012, y: 894, z: -10}
+  m_LocalPosition: {x: 32.3, y: 66.5, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1246,6 +1262,8 @@ MonoBehaviour:
   collisionMetaTile: {fileID: 11400000, guid: c5e1791b9ad5d284f853572b7c39d5c4, type: 2}
   exitLayer: {fileID: 5047012762324860611}
   exitMetaTile: {fileID: 11400000, guid: 59c02c11ed2e84a449c88dbfbbe7e20a, type: 2}
+  soilLayer: {fileID: 0}
+  soilMetaTile: {fileID: 0}
   spawnContainer: {fileID: 5325973189989434858}
   catalog: {fileID: 11400000, guid: 9de3ca204ebb4224392a750f9384015b, type: 2}
 --- !u!114 &2119344864
@@ -1397,10 +1415,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5028755815699585403, guid: c923da5412627f14a85155af123c7532, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c923da5412627f14a85155af123c7532, type: 3}
 --- !u!4 &2062243766722984184 stripped
 Transform:
@@ -1639,10 +1654,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 942999658065004362, guid: dd8e5740cd522384cb31b6c3deae5c05, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dd8e5740cd522384cb31b6c3deae5c05, type: 3}
 --- !u!1839735485 &6461900455371335192 stripped
 Tilemap:

@@ -3,6 +3,7 @@ using Assets.Source.Service;
 using Assets.Source.UI.Component.Crafting;
 using Contract.DTO.Definition.MetaDomain;
 using Contract.DTO.Feature.Design.Response;
+using Contract.Enum.MetaDomain.Item;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -18,6 +19,12 @@ namespace Assets.Source.UI.Feature.HUD
         [Header("Root")]
         [SerializeField] private GameObject root;
 
+        [Header("Type")]
+        [Tooltip("Crafting is opened by the HUD. Upgrading and Cooking are popups opened by a TriggerView.")]
+        [SerializeField] private CraftType craftType;
+        [Tooltip("Only used by Upgrading and Cooking")]
+        [SerializeField] private Button closeButton;
+
         [Header("References")]
         [SerializeField] private Transform content;
         [SerializeField] private RecipeContainer recipePrefab;
@@ -32,6 +39,7 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private TMP_InputField searchTextField;
 
         private DefinitionService definitionService;
+        private UIService uiService;
 
         private readonly List<ItemDefinitionDTO> recipes = new();
         private readonly List<ItemDefinitionDTO> filteredRecipes = new();
@@ -40,12 +48,14 @@ namespace Assets.Source.UI.Feature.HUD
         #endregion
 
         #region Properties
+        private bool IsPopup => craftType != CraftType.Crafting;
         #endregion
 
         #region Methods
         private void Awake()
         {
             definitionService = ServiceProvider.Get<DefinitionService>();
+            uiService = ServiceProvider.Get<UIService>();
 
             // Definition Service
             definitionService.OnChanged += RefreshRecipes;
@@ -58,6 +68,15 @@ namespace Assets.Source.UI.Feature.HUD
             searchTextField.onValueChanged.AddListener(OnSearchChanged);
 
             RefreshRecipes();
+
+            // Popup
+            if (IsPopup)
+            {
+                uiService.OnCraftingRequested += Open;
+                uiService.OnCloseAllPopupsRequested += Hide;
+                closeButton.onClick.AddListener(Hide);
+                Hide();
+            }
         }
 
         private void OnDestroy()
@@ -68,6 +87,14 @@ namespace Assets.Source.UI.Feature.HUD
             // Pagination
             previousButton.onClick.RemoveListener(PreviousPage);
             nextButton.onClick.RemoveListener(NextPage);
+
+            // Popup
+            if (IsPopup)
+            {
+                uiService.OnCraftingRequested -= Open;
+                uiService.OnCloseAllPopupsRequested -= Hide;
+                closeButton.onClick.RemoveListener(Hide);
+            }
 
             // Search
             searchTextField.onValueChanged.RemoveListener(OnSearchChanged);
@@ -87,6 +114,13 @@ namespace Assets.Source.UI.Feature.HUD
             root.SetActive(false);
         }
         #endregion
+
+        private void Open(
+            CraftType type)
+        {
+            if (type == craftType)
+                Show();
+        }
 
         private void OnSearchChanged(
             string searchText)
@@ -142,7 +176,7 @@ namespace Assets.Source.UI.Feature.HUD
             if (snapshot?.Items != null)
             {
                 recipes.AddRange(snapshot.Items
-                    .Where(item => item != null && item.RequiredMaterials != null && item.RequiredMaterials.Count > 0)
+                    .Where(item => item != null && item.CraftType == craftType && item.RequiredMaterials != null && item.RequiredMaterials.Count > 0)
                     .OrderBy(item => item.Id));
             }
 

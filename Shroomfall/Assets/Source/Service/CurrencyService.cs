@@ -1,5 +1,6 @@
 ﻿using Assets.Source.Utility;
 using Contract.DTO.Definition.MetaDomain;
+using Contract.DTO.Feature.Game.Response;
 using Contract.DTO.Feature.Payment.Response;
 using System;
 using System.Collections.Generic;
@@ -43,6 +44,19 @@ namespace Assets.Source.Service
             // Endpoint takes the id from the route only; the body is ignored
             return await HttpCaller.PostAsync<object, CurrencyBundlePaymentDTO>(
                 $"{Configuration.PAYMENT_CONTROLLER}currency-bundle/{Uri.EscapeDataString(currencyBundleId)}/buy", null);
+        }
+
+        public async Task<DailyRewardStatusDTO> FetchDailyReward()
+        {
+            return await HttpCaller.GetAsync<DailyRewardStatusDTO>(
+                $"{Configuration.GAME_CONTROLLER}daily-reward");
+        }
+
+        // The new balance arrives through the economic update, not in this response
+        public async Task<DailyRewardStatusDTO> ClaimDailyReward()
+        {
+            return await HttpCaller.PostAsync<object, DailyRewardStatusDTO>(
+                $"{Configuration.GAME_CONTROLLER}daily-reward/claim", null);
         }
         #endregion
 

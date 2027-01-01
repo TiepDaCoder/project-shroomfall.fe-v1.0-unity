@@ -2,7 +2,6 @@
 using Assets.Source.Service;
 using Assets.Source.UI.Component.Shop;
 using Assets.Source.Utility;
-using Contract;
 using Contract.DTO.Definition.MetaDomain;
 using Contract.DTO.Runtime.MetaDomain;
 using System;
@@ -181,11 +180,11 @@ namespace Assets.Source.UI.Feature.Common
                 return;
 
             foreach (ItemDefinitionDTO definition in items
-                .Where(item => item?.TradingConfig != null)
+                .Where(item => item?.TradingConfig != null && (item.TradingConfig.BuyMoney > 0 || item.TradingConfig.BuyDiamond > 0))
                 .OrderBy(item => item.Id))
             {
                 string definitionId = definition.Id;
-                AddTradingItem(definition, definition.TradingConfig.Price, () =>
+                AddTradingItem(definition, () =>
                     AsyncHelper.Run(uiService, async () => await inventoryService.BuyItem(definitionId)));
             }
         }
@@ -195,37 +194,29 @@ namespace Assets.Source.UI.Feature.Common
             if (inventoryService.IndexedInventory == null)
                 return;
 
-            // Equipped items can't be sold, same rule as the server
+            // Equipped items and items without a sell price can't be sold, same rules as the server
             foreach (ItemInstanceDTO item in inventoryService.IndexedInventory
                 .Where(item => item != null && !item.EquippedSlot.HasValue))
             {
                 ItemDefinitionDTO definition = definitionService.GetItemDefinition(item.DefinitionID);
-                if (definition?.TradingConfig == null)
+                if (definition?.TradingConfig == null || (definition.TradingConfig.SellMoney <= 0 && definition.TradingConfig.SellDiamond <= 0))
                     continue;
 
                 string itemInstanceId = item.ID;
-                AddTradingItem(definition, GetSellPrice(definition.TradingConfig.Price), () =>
+                AddTradingItem(definition, () =>
                     AsyncHelper.Run(uiService, async () => await inventoryService.SellItem(itemInstanceId)));
             }
         }
 
-        // Must match the server's ItemService.Sell rounding (floor)
-        private static int GetSellPrice(
-            int price)
-        {
-            return Mathf.FloorToInt(price * (1f - Constraint.SELL_PRICE_REDUCTION));
-        }
-
         private void AddTradingItem(
             ItemDefinitionDTO definition,
-            int price,
             Action onTrade)
         {
             if (!MatchesSearch(definition))
                 return;
 
             TradingItem tradingItem = Instantiate(tradingItemPrefab, content);
-            tradingItem.Render(definition, price, isSellMode, onTrade);
+            tradingItem.Render(definition, isSellMode, onTrade);
             tradingItem.SetInteractable(isInteractable);
             tradingItem.OnHovered += ShowDescription;
             tradingItem.OnUnhovered += ClearDescription;

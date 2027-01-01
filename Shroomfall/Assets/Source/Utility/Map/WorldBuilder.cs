@@ -27,6 +27,8 @@ namespace Assets.Source.Utility.Map
         [SerializeField] private TileBase collisionMetaTile;
         [SerializeField] private Tilemap exitLayer;
         [SerializeField] private TileBase exitMetaTile;
+        [SerializeField] private Tilemap soilLayer;
+        [SerializeField] private TileBase soilMetaTile;
         [SerializeField] private Transform spawnContainer;
 
         [Header("Client Metadata")]
@@ -112,18 +114,21 @@ namespace Assets.Source.Utility.Map
             collisionLayer.CompressBounds();
             BoundsInt bounds = collisionLayer.cellBounds;
 
-            // Exits may sit outside the collision bounds: cover both layers
+            // Exits and soil may sit outside the collision bounds: cover every layer
             int xMin = bounds.xMin, xMax = bounds.xMax, yMin = bounds.yMin, yMax = bounds.yMax;
-            if (exitLayer != null)
+            foreach (var layer in new[] { exitLayer, soilLayer })
             {
-                exitLayer.CompressBounds();
-                BoundsInt exitBounds = exitLayer.cellBounds;
-                if (exitBounds.size.x > 0 && exitBounds.size.y > 0)
+                if (layer == null)
+                    continue;
+
+                layer.CompressBounds();
+                BoundsInt layerBounds = layer.cellBounds;
+                if (layerBounds.size.x > 0 && layerBounds.size.y > 0)
                 {
-                    xMin = Mathf.Min(xMin, exitBounds.xMin);
-                    xMax = Mathf.Max(xMax, exitBounds.xMax);
-                    yMin = Mathf.Min(yMin, exitBounds.yMin);
-                    yMax = Mathf.Max(yMax, exitBounds.yMax);
+                    xMin = Mathf.Min(xMin, layerBounds.xMin);
+                    xMax = Mathf.Max(xMax, layerBounds.xMax);
+                    yMin = Mathf.Min(yMin, layerBounds.yMin);
+                    yMax = Mathf.Max(yMax, layerBounds.yMax);
                 }
             }
 
@@ -146,7 +151,9 @@ namespace Assets.Source.Utility.Map
                             ? CellType.NonWalkable
                             : exitLayer != null && exitLayer.HasTile(pos)
                                 ? CellType.Exit
-                                : CellType.Walkable
+                                : soilLayer != null && soilLayer.HasTile(pos)
+                                    ? CellType.Soil
+                                    : CellType.Walkable
                     });
                 }
             }
@@ -245,6 +252,10 @@ namespace Assets.Source.Utility.Map
                     exitLayer.SetTile(
                         new Vector3Int(cell.X, cell.Y, 0),
                         exitMetaTile);
+                else if (cell.Type == CellType.Soil && soilLayer != null)
+                    soilLayer.SetTile(
+                        new Vector3Int(cell.X, cell.Y, 0),
+                        soilMetaTile);
             }
         }
 
@@ -298,6 +309,8 @@ namespace Assets.Source.Utility.Map
             collisionLayer?.ClearAllTiles();
             if (exitLayer != null)
                 exitLayer.ClearAllTiles();
+            if (soilLayer != null)
+                soilLayer.ClearAllTiles();
 
             if (clearSpawns && spawnContainer != null)
             {

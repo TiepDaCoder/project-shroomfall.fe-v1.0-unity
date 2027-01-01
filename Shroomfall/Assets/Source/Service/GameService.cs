@@ -74,23 +74,23 @@ namespace Assets.Source.Service
         }
         #endregion
 
-        #region Authentication & Session
+        #region Authentication & Character
         public void Start()
         {
             AsyncHelper.Run(uiService, async () =>
             {
                 await networkService.ConnectAsync();
                 await definitionService.RefreshDefinitions();
-                uiService.SetState(UIState.ListSession);
+                uiService.SetState(UIState.ListCharacter);
             });
         }
 
-        public async Task ReturnToSessionList()
+        public async Task ReturnToCharacterList()
         {
             DestructWorld();
             await networkService.DisconnectAsync();
             await networkService.ConnectAsync();
-            uiService.SetState(UIState.ListSession);
+            uiService.SetState(UIState.ListCharacter);
         }
 
         public void End()

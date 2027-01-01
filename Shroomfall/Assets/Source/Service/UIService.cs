@@ -1,6 +1,7 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Data;
 using Assets.Source.Enum;
+using Contract.Enum.MetaDomain.Item;
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
@@ -18,8 +19,8 @@ namespace Assets.Source.Service
         #region Properties
         public bool IsInitialized { get; private set; } = false;
         public bool ShowMainMenu { get; private set; }
-        public bool ShowCreateSession { get; private set; }
-        public bool ShowListSession { get; private set; }
+        public bool ShowCreateCharacter { get; private set; }
+        public bool ShowListCharacter { get; private set; }
         public bool ShowSignIn { get; private set; }
         public bool ShowSignUp { get; private set; }
         public bool ShowHUD { get; private set; }
@@ -46,9 +47,12 @@ namespace Assets.Source.Service
         public event Action OnSettingRequested;
         public event Action OnTravelBoardRequested;
         public event Action OnShopRequested;
+        public event Action<CraftType> OnCraftingRequested;
+        public event Action OnStorageRequested;
         public event Action OnQuestRequested;
         public event Action OnReportRequested;
         public event Action OnCurrencyShopRequested;
+        public event Action OnDailyRewardRequested;
         public event Action OnChatRequested;
         public event Action OnNotificationRequested;
         public event Action<string> OnBannedRequested;
@@ -93,8 +97,8 @@ namespace Assets.Source.Service
             }
 
             ShowMainMenu = state == UIState.MainMenu;
-            ShowCreateSession = state == UIState.CreateSession;
-            ShowListSession = state == UIState.ListSession;
+            ShowCreateCharacter = state == UIState.CreateCharacter;
+            ShowListCharacter = state == UIState.ListCharacter;
             ShowSignIn = state == UIState.SignIn;
             ShowSignUp = state == UIState.SignUp;
             ShowHUD = state == UIState.HUD;
@@ -166,6 +170,17 @@ namespace Assets.Source.Service
             OnShopRequested?.Invoke();
         }
 
+        public void ShowCrafting(
+            CraftType type)
+        {
+            OnCraftingRequested?.Invoke(type);
+        }
+
+        public void ShowStorage()
+        {
+            OnStorageRequested?.Invoke();
+        }
+
         public void ShowQuest()
         {
             OnQuestRequested?.Invoke();
@@ -179,6 +194,11 @@ namespace Assets.Source.Service
         public void ShowCurrencyShop()
         {
             OnCurrencyShopRequested?.Invoke();
+        }
+
+        public void ShowDailyReward()
+        {
+            OnDailyRewardRequested?.Invoke();
         }
 
         public void ShowChat()

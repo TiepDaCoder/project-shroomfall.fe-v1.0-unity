@@ -53,6 +53,7 @@ namespace Assets.Source.Utility
                 "InventoryInstanceDTO" => new InventoryInstanceDTO(),
                 "LifetimeInstanceDTO" => new LifetimeInstanceDTO(),
                 "OwnershipInstanceDTO" => new OwnershipInstanceDTO(),
+                "PlantInstanceDTO" => new PlantInstanceDTO(),
                 "ProjectileInstanceDTO" => new ProjectileInstanceDTO(),
                 "QuestProgressInstanceDTO" => new QuestProgressInstanceDTO(),
                 "TransformInstanceDTO" => new TransformInstanceDTO(),

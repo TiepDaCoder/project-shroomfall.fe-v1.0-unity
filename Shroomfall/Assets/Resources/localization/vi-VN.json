@@ -93,27 +93,27 @@
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
-      "key": "application.connection-handler.load-session-unauthorized-player",
+      "key": "application.connection-handler.load-character-unauthorized-player",
       "value": "Bạn không có quyền sử dụng nhân vật này."
     },
     {
-      "key": "application.connection-handler.unload-session-player-instance-not-found",
+      "key": "application.connection-handler.unload-character-player-instance-not-found",
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
-      "key": "application.connection-handler.unload-session-transform-missing",
+      "key": "application.connection-handler.unload-character-transform-missing",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
     {
-      "key": "application.connection-handler.create-session-appearance-invalid",
+      "key": "application.connection-handler.create-character-appearance-invalid",
       "value": "Ngoại hình này không khả dụng. Vui lòng chọn cái khác."
     },
     {
-      "key": "application.connection-handler.create-session-room-invalid",
+      "key": "application.connection-handler.create-character-room-invalid",
       "value": "Khu vực bắt đầu hiện không khả dụng. Vui lòng thử lại sau."
     },
     {
-      "key": "application.connection-handler.resync-session-not-loaded",
+      "key": "application.connection-handler.resync-character-not-loaded",
       "value": "Nhân vật của bạn đã rời trò chơi. Vui lòng vào lại trò chơi."
     },
     {
@@ -155,6 +155,14 @@
     {
       "key": "application.design-handler.currency-bundle-definition-not-found",
       "value": "Không tìm thấy gói tiền tệ."
+    },
+    {
+      "key": "application.design-handler.daily-reward-item-not-found",
+      "value": "Không tìm thấy vật phẩm."
+    },
+    {
+      "key": "application.design-handler.daily-reward-definition-not-found",
+      "value": "Không tìm thấy phần thưởng hằng ngày."
     },
     {
       "key": "application.design-handler.effect-file-invalid-json",
@@ -325,6 +333,34 @@
       "value": "Bạn gửi tin nhắn quá nhanh. Vui lòng chậm lại."
     },
     {
+      "key": "application.game-handler.claim-daily-reward-already-claimed",
+      "value": "Bạn đã nhận thưởng hôm nay rồi."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-economic-missing",
+      "value": "Đã xảy ra lỗi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-item-not-found",
+      "value": "Không tìm thấy vật phẩm phần thưởng."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-not-configured",
+      "value": "Hiện chưa có phần thưởng hằng ngày."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật. Vui lòng vào lại trò chơi."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-session-not-found",
+      "value": "Không tìm thấy phiên chơi. Vui lòng vào lại trò chơi."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-transform-missing",
+      "value": "Nhân vật chưa sẵn sàng. Vui lòng vào lại trò chơi."
+    },
+    {
       "key": "application.game-handler.craft-item-player-instance-not-found",
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
@@ -339,6 +375,10 @@
     {
       "key": "application.game-handler.destroy-world-object-not-pickable",
       "value": "Không thể nhặt đồ vật này."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-plant-not-ripe",
+      "value": "Cây này vẫn đang lớn."
     },
     {
       "key": "application.game-handler.destroy-world-object-player-instance-not-found",
@@ -469,14 +509,6 @@
       "value": "Không thể lưu trang phục này. Vui lòng chọn món khác."
     },
     {
-      "key": "application.game-handler.upgrade-item-player-instance-not-found",
-      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
-    },
-    {
-      "key": "application.game-handler.upgrade-item-session-not-found",
-      "value": "Nhân vật của bạn đã rời trò chơi. Vui lòng vào lại trò chơi."
-    },
-    {
       "key": "application.game-handler.fetch-top-players-count-invalid",
       "value": "Số người chơi yêu cầu trên bảng xếp hạng không hợp lệ."
     },
@@ -601,12 +633,16 @@
       "value": "Dữ liệu định nghĩa không hợp lệ."
     },
     {
-      "key": "application.item-definition-service.invalid-upgrade-config",
+      "key": "application.item-definition-service.invalid-trading-config",
       "value": "Dữ liệu định nghĩa không hợp lệ."
     },
     {
       "key": "application.item-service.buy-missing-transform",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.buy-not-enough-diamond",
+      "value": "Không đủ kim cương."
     },
     {
       "key": "application.item-service.buy-not-enough-money",
@@ -627,6 +663,10 @@
     {
       "key": "application.item-service.craft-missing-transform",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.item-service.craft-not-at-home",
+      "value": "Bạn chỉ có thể làm món này ở nhà."
     },
     {
       "key": "application.item-service.craft-not-enough-materials",
@@ -667,34 +707,6 @@
     {
       "key": "application.item-service.trade-missing-economic",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
-    },
-    {
-      "key": "application.item-service.upgrade-item-equipped",
-      "value": "Hãy tháo vật phẩm ra trước khi nâng cấp."
-    },
-    {
-      "key": "application.item-service.upgrade-item-not-found",
-      "value": "Không tìm thấy vật phẩm."
-    },
-    {
-      "key": "application.item-service.upgrade-item-not-upgradable",
-      "value": "Vật phẩm này không thể nâng cấp thêm."
-    },
-    {
-      "key": "application.item-service.upgrade-missing-inventory",
-      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
-    },
-    {
-      "key": "application.item-service.upgrade-missing-transform",
-      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
-    },
-    {
-      "key": "application.item-service.upgrade-not-enough-materials",
-      "value": "Không đủ nguyên liệu."
-    },
-    {
-      "key": "application.item-service.upgrade-not-enough-money",
-      "value": "Không đủ tiền."
     },
     {
       "key": "application.party-service.player-already-in-run",
@@ -789,8 +801,8 @@
       "value": "Bạn không thể nhận phần thưởng này."
     },
     {
-      "key": "application.quest-handler.can-not-submit-quest",
-      "value": "Chưa thể nộp nhiệm vụ này."
+      "key": "application.quest-handler.can-not-deliver-quest",
+      "value": "Hãy mang đủ vật phẩm yêu cầu đến cửa hàng của Ông Lão để giao nhiệm vụ này."
     },
     {
       "key": "application.quest-handler.player-instance-id-not-found-accept-quest",
@@ -801,7 +813,7 @@
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
-      "key": "application.quest-handler.player-instance-id-not-found-submit",
+      "key": "application.quest-handler.player-instance-id-not-found-deliver",
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
@@ -813,8 +825,12 @@
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
     },
     {
-      "key": "application.quest-handler.player-instance-not-found-submit",
+      "key": "application.quest-handler.player-instance-not-found-deliver",
       "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.quest-handler.quest-config-invalid",
+      "value": "Nhiệm vụ này thiếu thiết lập bắt buộc hoặc có thiết lập không hợp lệ."
     },
     {
       "key": "application.report-handler.image-missing",
@@ -1425,6 +1441,50 @@
       "value": "Em Trai"
     },
     {
+      "key": "application.game-handler.use-storage-player-instance-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.game-handler.use-storage-session-not-found",
+      "value": "Không tìm thấy nhân vật của bạn. Vui lòng vào lại."
+    },
+    {
+      "key": "application.storage-service.action-invalid",
+      "value": "Thao tác không hợp lệ."
+    },
+    {
+      "key": "application.storage-service.inventory-full",
+      "value": "Túi đồ đã đầy."
+    },
+    {
+      "key": "application.storage-service.item-equipped",
+      "value": "Hãy tháo vật phẩm này trước khi cất."
+    },
+    {
+      "key": "application.storage-service.item-not-found",
+      "value": "Vật phẩm này không còn ở đó."
+    },
+    {
+      "key": "application.storage-service.max-level-reached",
+      "value": "Rương đồ đã được nâng cấp tối đa."
+    },
+    {
+      "key": "application.storage-service.missing-component",
+      "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
+    },
+    {
+      "key": "application.storage-service.not-at-home",
+      "value": "Bạn chỉ có thể dùng rương đồ ở nhà."
+    },
+    {
+      "key": "application.storage-service.not-enough-diamond",
+      "value": "Bạn không có đủ kim cương."
+    },
+    {
+      "key": "application.storage-service.storage-full",
+      "value": "Rương đồ đã đầy."
+    },
+    {
       "key": "domain.characteristic-instance.not-a-core-attribute",
       "value": "Lỗi dữ liệu trò chơi. Vui lòng thử lại sau."
     },
@@ -1475,6 +1535,18 @@
     {
       "key": "domain.currency-bundle-definition.price-negative",
       "value": "Giá gói không được âm."
+    },
+    {
+      "key": "domain.daily-reward-definition.amount-invalid",
+      "value": "Số lượng không hợp lệ."
+    },
+    {
+      "key": "domain.daily-reward-definition.day-invalid",
+      "value": "Ngày phải từ 1 trở lên."
+    },
+    {
+      "key": "domain.daily-reward-definition.reward-empty",
+      "value": "Phần thưởng phải có tiền tệ, vật phẩm hoặc cả hai."
     },
     {
       "key": "domain.effect-definition.core-domain-interval-not-supported",
@@ -1623,6 +1695,90 @@
     {
       "key": "gallery-view.gallery-header",
       "value": "Bộ sưu tập nấm"
+    },
+    {
+      "key": "gallery-view.type-physicaldamage",
+      "value": "<sprite name=\"physical-element\">Vật lý"
+    },
+    {
+      "key": "gallery-view.type-firedamage",
+      "value": "<sprite name=\"fire-element\">Lửa"
+    },
+    {
+      "key": "gallery-view.type-icedamage",
+      "value": "<sprite name=\"ice-element\">Băng"
+    },
+    {
+      "key": "gallery-view.type-earthdamage",
+      "value": "<sprite name=\"earth-element\">Đất"
+    },
+    {
+      "key": "gallery-view.type-darkdamage",
+      "value": "<sprite name=\"dark-element\">Bóng Tối"
+    },
+    {
+      "key": "gallery-view.type-lightdamage",
+      "value": "<sprite name=\"light-element\">Ánh Sáng"
+    },
+    {
+      "key": "gallery-view.type-label",
+      "value": "Hệ sát thương của vũ khí"
+    },
+    {
+      "key": "gallery-view.weapon-label",
+      "value": "Sát thương hệ {0} của vũ khí:"
+    },
+    {
+      "key": "gallery-view.power-label",
+      "value": "Sức Mạnh hệ {0} của người chơi:"
+    },
+    {
+      "key": "gallery-view.penetration-label",
+      "value": "Xuyên Thấu hệ {0} của người chơi:"
+    },
+    {
+      "key": "gallery-view.step-raw",
+      "value": "1. Sát thương vũ khí cộng Sức Mạnh cùng hệ"
+    },
+    {
+      "key": "gallery-view.step-resistance",
+      "value": "2. Xuyên Thấu làm giảm Sức Kháng của mục tiêu, thấp nhất là 0%"
+    },
+    {
+      "key": "gallery-view.step-damage",
+      "value": "3. Sức Kháng còn lại làm giảm sát thương"
+    },
+    {
+      "key": "gallery-view.step-critical",
+      "value": "4. Đòn chí mạng gây nhiều sát thương hơn"
+    },
+    {
+      "key": "gallery-view.step-block",
+      "value": "5. Đòn bị chặn không gây sát thương"
+    },
+    {
+      "key": "gallery-view.step-result",
+      "value": "Số đòn để hạ gục mục tiêu"
+    },
+    {
+      "key": "gallery-view.formula-raw",
+      "value": "{1:0.#} vũ khí + {0:0.#} Sức Mạnh = <b>{2:0.#}</b>"
+    },
+    {
+      "key": "gallery-view.formula-resistance",
+      "value": "{0} Sức Kháng - {1} Xuyên Thấu = <b>{2}</b>"
+    },
+    {
+      "key": "gallery-view.formula-block",
+      "value": "Tỷ lệ chặn: <b>{0}</b>"
+    },
+    {
+      "key": "gallery-view.result-hits",
+      "value": "<b>{0}</b> đòn thường hoặc <b>{1}</b> đòn chí mạng"
+    },
+    {
+      "key": "gallery-view.result-no-damage",
+      "value": "Đòn này không gây sát thương"
     },
     {
       "key": "infrastructure.ai-cache.duplicate-ai-component",
@@ -1869,6 +2025,14 @@
       "value": "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại sau."
     },
     {
+      "key": "hit-text-view.critical",
+      "value": "Chí mạng! {0}"
+    },
+    {
+      "key": "hit-text-view.blocked",
+      "value": "Đã chặn"
+    },
+    {
       "key": "introduction-view.next-btn",
       "value": "Tiếp tục"
     },
@@ -2030,11 +2194,11 @@
     },
     {
       "key": "quest-view.shooting-btn",
-      "value": "Thử thách tiêu diệt"
+      "value": "Thử thách thám hiểm"
     },
     {
       "key": "quest-view.category-btn",
-      "value": "Thử thách sắp xếp"
+      "value": "Thử thách giao hàng"
     },
     {
       "key": "quest-view.quest-header",

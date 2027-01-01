@@ -10,6 +10,8 @@ namespace Assets.Source.Data
         public string id;
         public Sprite icon;
         public AnimatorOverrideController animatorOverride;
+        [Tooltip("Plants only: one picture per growing phase, in order, each shown equally long. The ripe plant uses the animator above.")]
+        public Sprite[] growPhases;
     }
 
     [CreateAssetMenu(fileName = "EntityCatalog", menuName = "Data/Entity Catalog")]

@@ -22,6 +22,7 @@ namespace Assets.Source.UI.Feature.HUD
         [SerializeField] private Button questButton;
         [SerializeField] private Button reportButton;
         [SerializeField] private Button currencyShopButton;
+        [SerializeField] private Button dailyRewardButton;
         [SerializeField] private Button chatButton;
         [SerializeField] private Button notificationButton;
         [SerializeField] private Button galleryButton;
@@ -78,6 +79,8 @@ namespace Assets.Source.UI.Feature.HUD
             questButton.onClick.AddListener(() => uiService.ShowQuest());
             reportButton.onClick.AddListener(() => uiService.ShowReport());
             currencyShopButton.onClick.AddListener(() => uiService.ShowCurrencyShop());
+            if (dailyRewardButton != null) // not in the scene yet
+                dailyRewardButton.onClick.AddListener(() => uiService.ShowDailyReward());
             chatButton.onClick.AddListener(() => uiService.ShowChat());
             notificationButton.onClick.AddListener(() => uiService.ShowNotification());
             galleryButton.onClick.AddListener(() => uiService.ShowGallery());
@@ -104,6 +107,8 @@ namespace Assets.Source.UI.Feature.HUD
             questButton.onClick.RemoveAllListeners();
             reportButton.onClick.RemoveAllListeners();
             currencyShopButton.onClick.RemoveAllListeners();
+            if (dailyRewardButton != null)
+                dailyRewardButton.onClick.RemoveAllListeners();
             chatButton.onClick.RemoveAllListeners();
             notificationButton.onClick.RemoveAllListeners();
             galleryButton.onClick.RemoveAllListeners();

@@ -3,7 +3,6 @@ using Assets.Source.Data;
 using Assets.Source.Service;
 using Contract.DTO.Definition.MetaDomain;
 using Contract.DTO.Runtime.MetaDomain;
-using Contract.Enum.MetaDomain.Item;
 using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -21,16 +20,12 @@ namespace Assets.Source.UI.Component.Inventory
     {
         #region Attributes
         [SerializeField] private Image itemImage;
-        [SerializeField] private Image qualityImage;
         [SerializeField] private NumberImageRenderer quantityRenderer;
         [SerializeField] private Image durabilityBar;
         [SerializeField] private GameObject durabilityContainer;
         [SerializeField] private Image cooldownOverlay;
 
         [SerializeField] private ItemCatalogSO itemCatalog;
-        [SerializeField] private Sprite lowQuality;
-        [SerializeField] private Sprite mediumQuality;
-        [SerializeField] private Sprite highQuality;
 
         private CanvasGroup canvasGroup;
         private RectTransform rectTransform;
@@ -86,15 +81,6 @@ namespace Assets.Source.UI.Component.Inventory
             {
                 // Set icon
                 itemImage.sprite = asset.icon;
-
-                // Set quality, only shown on items that can be upgraded
-                qualityImage.enabled = definition?.UpgradeConfig?.Steps?.Count > 0;
-                switch (item.Quality)
-                {
-                    case ItemQuality.Low: qualityImage.sprite = lowQuality; break;
-                    case ItemQuality.Medium: qualityImage.sprite = mediumQuality; break;
-                    case ItemQuality.High: qualityImage.sprite = highQuality; break;
-                }
 
                 // Set quantity
                 if (item.Amount >= 1)

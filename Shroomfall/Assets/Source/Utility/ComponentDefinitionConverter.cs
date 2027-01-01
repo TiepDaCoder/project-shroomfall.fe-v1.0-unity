@@ -47,6 +47,7 @@ namespace Assets.Source.Utility
                 "CharacteristicDefinitionDTO" => new CharacteristicDefinitionDTO(),
                 "InventoryDefinitionDTO" => new InventoryDefinitionDTO(),
                 "LifetimeDefinitionDTO" => new LifetimeDefinitionDTO(),
+                "PlantDefinitionDTO" => new PlantDefinitionDTO(),
                 "ProjectileDefinitionDTO" => new ProjectileDefinitionDTO(),
                 "TriggeredEffectDefinitionDTO" => new TriggeredEffectDefinitionDTO(),
 

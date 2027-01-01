@@ -3,6 +3,7 @@ using Assets.Source.Data;
 using Assets.Source.Service;
 using Contract.DTO.Definition.MetaDomain;
 using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -27,6 +28,7 @@ namespace Assets.Source.UI.Component.Shop
         [Header("Price Colors")]
         [SerializeField] private Color sellPriceColor = Color.green;
         [SerializeField] private Color buyPriceColor = Color.red;
+        [SerializeField] private Color diamondPriceColor = Color.cyan;
 
         [Header("Data")]
         [SerializeField] private ItemCatalogSO itemCatalog;
@@ -58,7 +60,6 @@ namespace Assets.Source.UI.Component.Shop
 
         public void Render(
             ItemDefinitionDTO definition,
-            int price,
             bool isSell,
             Action onTrade)
         {
@@ -67,14 +68,35 @@ namespace Assets.Source.UI.Component.Shop
 
             itemNameText.text = definitionService.GetLocalizedText(definition.Presentation.LocalizedText.NameKey);
 
-            // Sign shows the effect on the player's money: selling adds, buying spends
-            priceText.text = isSell ? $"+{price}" : $"-{price}";
-            priceText.color = isSell ? sellPriceColor : buyPriceColor;
+            TradingConfigDTO trading = definition.TradingConfig;
+            var prices = new List<string>();
+            if (isSell)
+            {
+                AddPrice(prices, trading.SellMoney, "+", sellPriceColor);
+                AddPrice(prices, trading.SellDiamond, "+", diamondPriceColor);
+            }
+            else
+            {
+                AddPrice(prices, trading.BuyMoney, "-", buyPriceColor);
+                AddPrice(prices, trading.BuyDiamond, "-", diamondPriceColor);
+            }
+            priceText.text = string.Join(" ", prices);
 
             if (itemCatalog.TryGet(definition.Id, out ItemAsset asset))
                 itemIcon.sprite = asset.icon;
             else
                 itemIcon.sprite = null;
+        }
+
+        // Sign shows the effect on the player's wallet: selling adds, buying spends
+        private static void AddPrice(
+            List<string> prices,
+            int amount,
+            string sign,
+            Color color)
+        {
+            if (amount > 0)
+                prices.Add($"<color=#{ColorUtility.ToHtmlStringRGB(color)}>{sign}{amount}</color>");
         }
 
         public void SetInteractable(

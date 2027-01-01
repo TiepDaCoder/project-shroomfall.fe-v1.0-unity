@@ -1,12 +1,15 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Utility;
+using Contract;
 using Contract.DTO.Feature.Game.Command;
+using Contract.DTO.Feature.Game.Response;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.DTO.Runtime.MetaDomain;
 using Contract.Enum.EntityDomain;
 using Contract.Enum.MetaDomain.Effect;
 using Contract.Enum.MetaDomain.Item;
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using UnityEngine;
@@ -21,6 +24,10 @@ namespace Assets.Source.Service
         public const string ENERGY_POTION_ID = "potion-energy";
         private PlayerService playerService;
         private TutorialService tutorialService;
+        private NetworkService networkService;
+        private DefinitionService definitionService;
+        private EntityService entityService;
+        private readonly HashSet<string> itemsInUse = new();
         #endregion
 
         #region Properties
@@ -39,6 +46,9 @@ namespace Assets.Source.Service
         {
             playerService = ServiceProvider.Get<PlayerService>();
             tutorialService = ServiceProvider.Get<TutorialService>();
+            networkService = ServiceProvider.Get<NetworkService>();
+            definitionService = ServiceProvider.Get<DefinitionService>();
+            entityService = ServiceProvider.Get<EntityService>();
 
             IsInitialized = true;
             return Task.CompletedTask;
@@ -222,6 +232,21 @@ namespace Assets.Source.Service
             await tutorialService.CompleteStep(TutorialStep.SellItem);
         }
 
+        // Inventory and diamond changes arrive through their own updates, not in this response
+        public async Task<StorageDTO> UseStorage(
+            StorageAction action,
+            string itemInstanceId = null)
+        {
+            var dto = new UseStorageDTO
+            {
+                Action = action,
+                ItemInstanceID = itemInstanceId,
+            };
+
+            return await HttpCaller.PostAsync<UseStorageDTO, StorageDTO>(
+                $"{Configuration.GAME_CONTROLLER}storage", dto);
+        }
+
         public async Task DestroyWorldObject(
             string entityInstanceId)
         {
@@ -250,30 +275,50 @@ namespace Assets.Source.Service
         public async Task UseItem(
             Vector2 targetDirection)
         {
-            ShowEnoughEnergy();
+            string itemId = SelectedItemID;
 
-            if (string.IsNullOrEmpty(SelectedItemID))
+            if (!networkService.IsConnected)
                 return;
 
-            await CompletePotionStep(SelectedItemID);
+            // Drop clicks the server would refuse: spammed requests queue up and the late ones fire after the cooldown
+            if (playerService.GetCooldownFraction(itemId) > 0f || itemsInUse.Contains(itemId))
+                return;
 
-            var dto = new UseItemDTO
+            ShowEnoughEnergy();
+
+            if (string.IsNullOrEmpty(itemId))
+                return;
+
+            itemsInUse.Add(itemId);
+            try
             {
-                ItemInstanceID = SelectedItemID,
-                ItemUsageAction = ItemUsageAction.Use,
-                UnequippedSlot = null,
-                TargetPositionX = targetDirection.x,
-                TargetPositionY = targetDirection.y
-            };
+                PlayUseAction(itemId);
+                await CompletePotionStep(itemId);
 
-            await HttpCaller.PostAsync<UseItemDTO, VoidResponse>(
-                $"{Configuration.GAME_CONTROLLER}use-item", dto);
+                var dto = new UseItemDTO
+                {
+                    ItemInstanceID = itemId,
+                    ItemUsageAction = ItemUsageAction.Use,
+                    UnequippedSlot = null,
+                    TargetPositionX = targetDirection.x,
+                    TargetPositionY = targetDirection.y
+                };
+
+                await networkService.SendOnce(NetworkMethod.UseItem, dto);
+            }
+            finally
+            {
+                itemsInUse.Remove(itemId);
+            }
         }
 
         public async Task UseEquipmentItem(
             string itemInstanceId,
             EquipmentSlot? unequippedSlot)
         {
+            if (!networkService.IsConnected)
+                return;
+
             ShowEnoughEnergy();
 
             if (string.IsNullOrEmpty(itemInstanceId))
@@ -290,8 +335,23 @@ namespace Assets.Source.Service
                 TargetPositionY = 0f
             };
 
-            await HttpCaller.PostAsync<UseItemDTO, VoidResponse>(
-                $"{Configuration.GAME_CONTROLLER}use-item", dto);
+            await networkService.SendOnce(NetworkMethod.UseItem, dto);
+        }
+
+        // Shows the swing right away; the server plays it for the same uses (EntityTrigger.ApplyItemAction) and still decides the hit
+        private void PlayUseAction(
+            string itemInstanceId)
+        {
+            var item = IndexedInventory.FirstOrDefault(x => x?.ID == itemInstanceId);
+            var action = item == null ? null : definitionService.GetItemDefinition(item.DefinitionID)?.TriggeredAction;
+            var health = playerService.Runtime?.Components?.OfType<CharacteristicInstanceDTO>().FirstOrDefault()
+                ?.Vitals?.FirstOrDefault(x => x.AttributeType == AttributeType.Health);
+
+            // A downed player can't use items
+            if (action == null || health == null || health.Value <= 0f)
+                return;
+
+            entityService.PredictAction(playerService.Runtime.Id, item.DefinitionID, action.Value);
         }
 
         private async Task CompletePotionStep(

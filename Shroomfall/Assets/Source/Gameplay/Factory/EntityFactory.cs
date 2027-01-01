@@ -1,5 +1,6 @@
 using Assets.Source.Data;
 using Assets.Source.Gameplay.Component.Input;
+using Assets.Source.Gameplay.Component.Visual;
 using Assets.Source.Service;
 using Assets.Source.Utility;
 using Contract.DTO.Runtime.EntityDomain;
@@ -46,7 +47,13 @@ namespace Assets.Source.Gameplay.Factory
             var appearanceComp = instance.Components.OfType<AppearanceInstanceDTO>().FirstOrDefault();
             var ownershipComp = instance.Components.OfType<OwnershipInstanceDTO>().FirstOrDefault();
             var collisionComp = instance.Components.OfType<CollisionInstanceDTO>().FirstOrDefault();
+            var projectileComp = instance.Components.OfType<ProjectileInstanceDTO>().FirstOrDefault();
+            var plantComp = instance.Components.OfType<PlantInstanceDTO>().FirstOrDefault();
             var localOwnership = playerService.Runtime?.Components.OfType<OwnershipInstanceDTO>().FirstOrDefault();
+
+            // Projectiles that were already flying when we joined come without a spawn direction
+            if (direction == null && projectileComp?.Direction != null)
+                direction = new Vector2(projectileComp.Direction.X, projectileComp.Direction.Y);
 
             // Decide view to spawn
             EntityView view;
@@ -89,6 +96,12 @@ namespace Assets.Source.Gameplay.Factory
 
             if (appearanceLayerCatalog != null)
                 view.ApplyLayers(appearanceLayerCatalog.Resolve(AppearanceLayerCatalogSO.GetLayerIds(appearanceComp)));
+
+            if (projectileComp != null && (projectileComp.Velocity > 0f || projectileComp.BeamConfig != null))
+                view.gameObject.AddComponent<ProjectileView>().Initialize(projectileComp, collisionComp, ColorHelper.ToColor(appearanceComp.SkinColor));
+
+            if (plantComp != null)
+                view.InitializePlant(plantComp, entity.growPhases);
 
             return view;
         }

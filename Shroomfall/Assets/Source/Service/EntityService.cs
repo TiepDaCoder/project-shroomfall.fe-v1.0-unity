@@ -1,12 +1,14 @@
 ﻿using Assets.Source.Core;
 using Assets.Source.Data;
 using Assets.Source.Gameplay.Component.Input;
+using Assets.Source.Gameplay.Component.Visual;
 using Assets.Source.Gameplay.Factory;
 using Assets.Source.Utility;
 using Contract.DTO.Feature.Game.Response;
 using Contract.DTO.Runtime.EntityDomain;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.Enum.EntityDomain;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -19,6 +21,7 @@ namespace Assets.Source.Service
         #region Attributes
         private Dictionary<string, EntityInstanceDTO> entities = new();
         private Dictionary<string, EntityView> entityViews = new();
+        private readonly List<EntityView> dyingViews = new();
 
         private EntityFactory entityFactory;
 
@@ -32,6 +35,8 @@ namespace Assets.Source.Service
         #region Properties
         public bool IsInitialized { get; private set; } = false;
         public AppearanceLayerCatalogSO AppearanceLayerCatalog => appearanceLayerCatalog;
+
+        public event Action<EntityVitalChangedDTO, Vector2> OnVitalChanged;
         #endregion
 
         public EntityService(
@@ -75,6 +80,11 @@ namespace Assets.Source.Service
         {
             foreach (var id in new List<string>(entities.Keys))
                 DestroyEntity(id);
+
+            foreach (var view in dyingViews)
+                if (view != null)
+                    GameObject.Destroy(view.gameObject);
+            dyingViews.Clear();
         }
 
         private void CreateEntity(
@@ -93,10 +103,15 @@ namespace Assets.Source.Service
         }
 
         private void DestroyEntity(
-            string id)
+            string id,
+            bool playDead = false)
         {
             if (string.IsNullOrEmpty(id))
                 return;
+
+            // Players also despawn when they change room or leave, which is not a death
+            if (playDead && entities.TryGetValue(id, out var entity))
+                playDead = !entity.Components.OfType<OwnershipInstanceDTO>().Any();
 
             entities?.Remove(id);
 
@@ -105,8 +120,17 @@ namespace Assets.Source.Service
 
             entityViews.Remove(id);
 
-            if (view != null && view.gameObject != null)
-                GameObject.Destroy(view.gameObject);
+            if (view == null || view.gameObject == null)
+                return;
+
+            float deadDuration = playDead ? view.PlayDead() : 0f;
+            if (deadDuration > 0f)
+            {
+                dyingViews.RemoveAll(v => v == null);
+                dyingViews.Add(view);
+            }
+
+            GameObject.Destroy(view.gameObject, deadDuration);
         }
 
         private void UpdateEntityActed(
@@ -157,9 +181,12 @@ namespace Assets.Source.Service
                 }
             }
 
-            view.SetAction(dto.Action);
+            view.SetServerAction(dto.Action);
             view.SetDirection(dto.Direction);
             view.ApplyPosition(new Vector2(dto.X, dto.Y));
+
+            if (dto.BeamReach.HasValue && view.TryGetComponent(out ProjectileView projectile))
+                projectile.SetBeamReach(dto.BeamReach.Value);
         }
 
         private void UpdateEntityAppearanceView(
@@ -199,6 +226,21 @@ namespace Assets.Source.Service
             entity.Components.Add(dto.Ownership);
         }
 
+        public void PredictAction(
+            string entityInstanceId,
+            string itemDefinitionId,
+            EntityAction action)
+        {
+            var view = GetView(entityInstanceId);
+            if (view == null)
+                return;
+
+            if (itemCatalog.TryGet(itemDefinitionId, out var item))
+                view.HoldItem(item);
+
+            view.PredictAction(action);
+        }
+
         public EntityView GetView(
             string id)
         {
@@ -216,6 +258,17 @@ namespace Assets.Source.Service
                 if (entities.TryGetValue(id, out var entity) && entity.Components.OfType<OwnershipInstanceDTO>().Any())
                     return id;
             }
+
+            return null;
+        }
+
+        // Plants stand in the middle of their soil cell, where the seed preview also snaps to
+        public string FindPlantAt(
+            Vector2 cellCenter)
+        {
+            foreach (var (id, view) in entityViews)
+                if (view != null && view.GetComponent<PlantView>() != null && Vector2.Distance(view.transform.position, cellCenter) < 0.1f)
+                    return id;
 
             return null;
         }
@@ -269,7 +322,7 @@ namespace Assets.Source.Service
         {
             CoroutineRunner.Instance.Schedule(() =>
             {
-                DestroyEntity(id);
+                DestroyEntity(id, playDead: true);
                 ServiceProvider.Get<TutorialService>().CheckStep();
             });
         }
@@ -320,8 +373,8 @@ namespace Assets.Source.Service
         {
             CoroutineRunner.Instance.Schedule(() =>
             {
-                if (!entities.TryGetValue(dto.EntityInstanceID, out var entity))
-                    return;
+                if (entityViews.TryGetValue(dto.EntityInstanceID, out var view) && view != null)
+                    OnVitalChanged?.Invoke(dto, view.transform.position);
             });
         }
         #endregion

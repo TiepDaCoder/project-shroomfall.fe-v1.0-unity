@@ -61,9 +61,9 @@ namespace Assets.Source.Core
             var networkService = new NetworkService();
             ServiceProvider.Register<NetworkService>(networkService);
 
-            // Session service
-            var sessionService = new SessionService();
-            ServiceProvider.Register<SessionService>(sessionService);
+            // Character service
+            var characterService = new CharacterService();
+            ServiceProvider.Register<CharacterService>(characterService);
 
             // Audio service
             var audioService = new AudioService(musicSource, ambientSource, uiSource, musicPlayer);

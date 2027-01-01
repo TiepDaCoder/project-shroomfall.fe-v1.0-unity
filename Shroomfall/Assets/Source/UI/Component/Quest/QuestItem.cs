@@ -113,8 +113,8 @@ namespace Assets.Source.UI.Component.Quest
             LocaleQuestDTO description = quest.Type switch
             {
                 QuestType.Identification => quest.IdentificationConfig?.Description,
-                QuestType.Categorizing => quest.CategorizingConfig?.Description,
-                QuestType.Shooting => quest.ShootingConfig?.Description,
+                QuestType.Delivery => quest.DeliveryConfig?.Description,
+                QuestType.Expedition => quest.ExpeditionConfig?.Description,
                 _ => null
             };
 

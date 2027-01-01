@@ -3,6 +3,7 @@ using Assets.Source.Data;
 using Assets.Source.Enum;
 using Assets.Source.Service;
 using Contract.Enum.EntityDomain;
+using Contract.Enum.MetaDomain.Item;
 using UnityEngine;
 
 namespace Assets.Source.Gameplay.Component.Input
@@ -20,7 +21,7 @@ namespace Assets.Source.Gameplay.Component.Input
         [SerializeField] private DialogueSO notYetDialogue;
         [SerializeField] private DialogueSO thanksDialogue;
 
-        private SessionService sessionService;
+        private CharacterService characterService;
         private UIService uiService;
         private TutorialService tutorialService;
         #endregion
@@ -31,7 +32,7 @@ namespace Assets.Source.Gameplay.Component.Input
         #region Methods
         private void Awake()
         {
-            sessionService = ServiceProvider.Get<SessionService>();
+            characterService = ServiceProvider.Get<CharacterService>();
             uiService = ServiceProvider.Get<UIService>();
             tutorialService = ServiceProvider.Get<TutorialService>();
         }
@@ -41,11 +42,11 @@ namespace Assets.Source.Gameplay.Component.Input
             switch (type)
             {
                 case TriggerPlateType.BackHome:
-                    uiService.TransitionRoom(() => sessionService.BackHomeAsync());
+                    uiService.TransitionRoom(() => characterService.BackHomeAsync());
                     break;
 
                 case TriggerPlateType.EnterHub:
-                    uiService.TransitionRoom(() => sessionService.EnterHubAsync(hubRoomSpatialId));
+                    uiService.TransitionRoom(() => characterService.EnterHubAsync(hubRoomSpatialId));
                     break;
 
                 case TriggerPlateType.TravelBoard:
@@ -56,8 +57,20 @@ namespace Assets.Source.Gameplay.Component.Input
                     uiService.ShowShop();
                     break;
 
+                case TriggerPlateType.Cooking:
+                    uiService.ShowCrafting(CraftType.Cooking);
+                    break;
+
+                case TriggerPlateType.Upgrading:
+                    uiService.ShowCrafting(CraftType.Upgrading);
+                    break;
+
+                case TriggerPlateType.Storage:
+                    uiService.ShowStorage();
+                    break;
+
                 case TriggerPlateType.TutorialBoat:
-                    uiService.TransitionRoom(() => sessionService.BoardTutorialBoatAsync());
+                    uiService.TransitionRoom(() => characterService.BoardTutorialBoatAsync());
                     break;
 
                 case TriggerPlateType.TutorialOldMan:
@@ -83,7 +96,7 @@ namespace Assets.Source.Gameplay.Component.Input
                     break;
 
                 case TutorialStep.BackHome:
-                    uiService.PlayDialogue(thanksDialogue, () => sessionService.FinishTutorialLandAsync(), fadeOut: true);
+                    uiService.PlayDialogue(thanksDialogue, () => characterService.FinishTutorialLandAsync(), fadeOut: true);
                     break;
             }
         }

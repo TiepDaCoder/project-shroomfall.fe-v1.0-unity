@@ -93,27 +93,27 @@
       "value": "Game data error. Please try again later."
     },
     {
-      "key": "application.connection-handler.load-session-unauthorized-player",
+      "key": "application.connection-handler.load-character-unauthorized-player",
       "value": "You are not allowed to play this character."
     },
     {
-      "key": "application.connection-handler.unload-session-player-instance-not-found",
+      "key": "application.connection-handler.unload-character-player-instance-not-found",
       "value": "Your character could not be found. Please rejoin."
     },
     {
-      "key": "application.connection-handler.unload-session-transform-missing",
+      "key": "application.connection-handler.unload-character-transform-missing",
       "value": "Game data error. Please try again later."
     },
     {
-      "key": "application.connection-handler.create-session-appearance-invalid",
+      "key": "application.connection-handler.create-character-appearance-invalid",
       "value": "This appearance is not available. Please pick another one."
     },
     {
-      "key": "application.connection-handler.create-session-room-invalid",
+      "key": "application.connection-handler.create-character-room-invalid",
       "value": "The starting area is unavailable. Please try again later."
     },
     {
-      "key": "application.connection-handler.resync-session-not-loaded",
+      "key": "application.connection-handler.resync-character-not-loaded",
       "value": "Your character has left the game. Please enter the game again."
     },
     {
@@ -155,6 +155,14 @@
     {
       "key": "application.design-handler.currency-bundle-definition-not-found",
       "value": "Currency bundle not found."
+    },
+    {
+      "key": "application.design-handler.daily-reward-item-not-found",
+      "value": "Item not found."
+    },
+    {
+      "key": "application.design-handler.daily-reward-definition-not-found",
+      "value": "Daily reward not found."
     },
     {
       "key": "application.design-handler.effect-file-invalid-json",
@@ -325,6 +333,34 @@
       "value": "You are sending messages too fast. Please slow down."
     },
     {
+      "key": "application.game-handler.claim-daily-reward-already-claimed",
+      "value": "You already claimed today's reward."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-economic-missing",
+      "value": "An unexpected error occurred. Please try again later."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-item-not-found",
+      "value": "The reward item was not found."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-not-configured",
+      "value": "There are no daily rewards right now."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-player-instance-not-found",
+      "value": "Your character was not found. Please join the game again."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-session-not-found",
+      "value": "Your game session was not found. Please join the game again."
+    },
+    {
+      "key": "application.game-handler.claim-daily-reward-transform-missing",
+      "value": "Your character is not ready. Please join the game again."
+    },
+    {
       "key": "application.game-handler.craft-item-player-instance-not-found",
       "value": "Your character could not be found. Please rejoin."
     },
@@ -339,6 +375,10 @@
     {
       "key": "application.game-handler.destroy-world-object-not-pickable",
       "value": "This object can't be picked up."
+    },
+    {
+      "key": "application.game-handler.destroy-world-object-plant-not-ripe",
+      "value": "This plant is still growing."
     },
     {
       "key": "application.game-handler.destroy-world-object-player-instance-not-found",
@@ -469,14 +509,6 @@
       "value": "This outfit could not be saved. Please pick another item."
     },
     {
-      "key": "application.game-handler.upgrade-item-player-instance-not-found",
-      "value": "Your character could not be found. Please enter again."
-    },
-    {
-      "key": "application.game-handler.upgrade-item-session-not-found",
-      "value": "Your character has left the game. Please enter the game again."
-    },
-    {
       "key": "application.game-handler.fetch-top-players-count-invalid",
       "value": "The leaderboard request asks for too many or too few players."
     },
@@ -601,12 +633,16 @@
       "value": "The definition data is invalid."
     },
     {
-      "key": "application.item-definition-service.invalid-upgrade-config",
+      "key": "application.item-definition-service.invalid-trading-config",
       "value": "The definition data is invalid."
     },
     {
       "key": "application.item-service.buy-missing-transform",
       "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.buy-not-enough-diamond",
+      "value": "Not enough diamonds."
     },
     {
       "key": "application.item-service.buy-not-enough-money",
@@ -627,6 +663,10 @@
     {
       "key": "application.item-service.craft-missing-transform",
       "value": "Game data error. Please try again later."
+    },
+    {
+      "key": "application.item-service.craft-not-at-home",
+      "value": "You can only make this at home."
     },
     {
       "key": "application.item-service.craft-not-enough-materials",
@@ -667,34 +707,6 @@
     {
       "key": "application.item-service.trade-missing-economic",
       "value": "Game data error. Please try again later."
-    },
-    {
-      "key": "application.item-service.upgrade-item-equipped",
-      "value": "Unequip the item before upgrading it."
-    },
-    {
-      "key": "application.item-service.upgrade-item-not-found",
-      "value": "Item not found."
-    },
-    {
-      "key": "application.item-service.upgrade-item-not-upgradable",
-      "value": "This item cannot be upgraded any further."
-    },
-    {
-      "key": "application.item-service.upgrade-missing-inventory",
-      "value": "Game data error. Please try again later."
-    },
-    {
-      "key": "application.item-service.upgrade-missing-transform",
-      "value": "Game data error. Please try again later."
-    },
-    {
-      "key": "application.item-service.upgrade-not-enough-materials",
-      "value": "Not enough materials."
-    },
-    {
-      "key": "application.item-service.upgrade-not-enough-money",
-      "value": "Not enough money."
     },
     {
       "key": "application.party-service.player-already-in-run",
@@ -789,8 +801,8 @@
       "value": "You cannot receive this reward."
     },
     {
-      "key": "application.quest-handler.can-not-submit-quest",
-      "value": "This quest cannot be submitted yet."
+      "key": "application.quest-handler.can-not-deliver-quest",
+      "value": "Bring every requested item to the Old Man's shop to deliver this quest."
     },
     {
       "key": "application.quest-handler.player-instance-id-not-found-accept-quest",
@@ -801,7 +813,7 @@
       "value": "Your character could not be found. Please rejoin."
     },
     {
-      "key": "application.quest-handler.player-instance-id-not-found-submit",
+      "key": "application.quest-handler.player-instance-id-not-found-deliver",
       "value": "Your character could not be found. Please rejoin."
     },
     {
@@ -813,8 +825,12 @@
       "value": "Your character could not be found. Please rejoin."
     },
     {
-      "key": "application.quest-handler.player-instance-not-found-submit",
+      "key": "application.quest-handler.player-instance-not-found-deliver",
       "value": "Your character could not be found. Please rejoin."
+    },
+    {
+      "key": "application.quest-handler.quest-config-invalid",
+      "value": "This quest is missing required settings or has invalid ones."
     },
     {
       "key": "application.report-handler.image-missing",
@@ -1425,6 +1441,50 @@
       "value": "Younger Brother"
     },
     {
+      "key": "application.game-handler.use-storage-player-instance-not-found",
+      "value": "Your character was not found. Please join the game again."
+    },
+    {
+      "key": "application.game-handler.use-storage-session-not-found",
+      "value": "Your game session was not found. Please join the game again."
+    },
+    {
+      "key": "application.storage-service.action-invalid",
+      "value": "This action is not valid."
+    },
+    {
+      "key": "application.storage-service.inventory-full",
+      "value": "Your inventory is full."
+    },
+    {
+      "key": "application.storage-service.item-equipped",
+      "value": "Take this item off before you store it."
+    },
+    {
+      "key": "application.storage-service.item-not-found",
+      "value": "This item is no longer there."
+    },
+    {
+      "key": "application.storage-service.max-level-reached",
+      "value": "Your storage is already fully upgraded."
+    },
+    {
+      "key": "application.storage-service.missing-component",
+      "value": "Your character is not ready. Please join the game again."
+    },
+    {
+      "key": "application.storage-service.not-at-home",
+      "value": "You can only use your storage at home."
+    },
+    {
+      "key": "application.storage-service.not-enough-diamond",
+      "value": "You don't have enough diamonds."
+    },
+    {
+      "key": "application.storage-service.storage-full",
+      "value": "Your storage is full."
+    },
+    {
       "key": "domain.characteristic-instance.not-a-core-attribute",
       "value": "Game data error. Please try again later."
     },
@@ -1475,6 +1535,18 @@
     {
       "key": "domain.currency-bundle-definition.price-negative",
       "value": "Bundle price cannot be negative."
+    },
+    {
+      "key": "domain.daily-reward-definition.amount-invalid",
+      "value": "The amounts are invalid."
+    },
+    {
+      "key": "domain.daily-reward-definition.day-invalid",
+      "value": "The day must be 1 or more."
+    },
+    {
+      "key": "domain.daily-reward-definition.reward-empty",
+      "value": "The reward must give currency, an item or both."
     },
     {
       "key": "domain.effect-definition.core-domain-interval-not-supported",
@@ -1623,6 +1695,90 @@
     {
       "key": "gallery-view.gallery-header",
       "value": "Mushroom gallery"
+    },
+    {
+      "key": "gallery-view.type-physicaldamage",
+      "value": "<sprite name=\"physical-element\">Physical"
+    },
+    {
+      "key": "gallery-view.type-firedamage",
+      "value": "<sprite name=\"fire-element\">Fire"
+    },
+    {
+      "key": "gallery-view.type-icedamage",
+      "value": "<sprite name=\"ice-element\">Ice"
+    },
+    {
+      "key": "gallery-view.type-earthdamage",
+      "value": "<sprite name=\"earth-element\">Earth"
+    },
+    {
+      "key": "gallery-view.type-darkdamage",
+      "value": "<sprite name=\"dark-element\">Dark"
+    },
+    {
+      "key": "gallery-view.type-lightdamage",
+      "value": "<sprite name=\"light-element\">Light"
+    },
+    {
+      "key": "gallery-view.type-label",
+      "value": "Weapon damage element"
+    },
+    {
+      "key": "gallery-view.weapon-label",
+      "value": "Weapon's {0} damage:"
+    },
+    {
+      "key": "gallery-view.power-label",
+      "value": "Player's {0} Power:"
+    },
+    {
+      "key": "gallery-view.penetration-label",
+      "value": "Player's {0} Penetration:"
+    },
+    {
+      "key": "gallery-view.step-raw",
+      "value": "1. Weapon damage plus matching Power"
+    },
+    {
+      "key": "gallery-view.step-resistance",
+      "value": "2. Penetration lowers the target's Resistance, down to 0%"
+    },
+    {
+      "key": "gallery-view.step-damage",
+      "value": "3. The remaining Resistance reduces the damage"
+    },
+    {
+      "key": "gallery-view.step-critical",
+      "value": "4. A critical hit deals more damage"
+    },
+    {
+      "key": "gallery-view.step-block",
+      "value": "5. A blocked hit deals no damage"
+    },
+    {
+      "key": "gallery-view.step-result",
+      "value": "Hits to defeat the target"
+    },
+    {
+      "key": "gallery-view.formula-raw",
+      "value": "{1:0.#} weapon + {0:0.#} Power = <b>{2:0.#}</b>"
+    },
+    {
+      "key": "gallery-view.formula-resistance",
+      "value": "{0} Resistance - {1} Penetration = <b>{2}</b>"
+    },
+    {
+      "key": "gallery-view.formula-block",
+      "value": "Block chance: <b>{0}</b>"
+    },
+    {
+      "key": "gallery-view.result-hits",
+      "value": "<b>{0}</b> normal or <b>{1}</b> critical"
+    },
+    {
+      "key": "gallery-view.result-no-damage",
+      "value": "This attack deals no damage"
     },
     {
       "key": "infrastructure.ai-cache.duplicate-ai-component",
@@ -1869,6 +2025,14 @@
       "value": "Something went wrong. Please try again later."
     },
     {
+      "key": "hit-text-view.critical",
+      "value": "Critical! {0}"
+    },
+    {
+      "key": "hit-text-view.blocked",
+      "value": "Blocked"
+    },
+    {
       "key": "introduction-view.next-btn",
       "value": "Continue"
     },
@@ -2030,11 +2194,11 @@
     },
     {
       "key": "quest-view.shooting-btn",
-      "value": "Shooting challenge"
+      "value": "Expedition challenge"
     },
     {
       "key": "quest-view.category-btn",
-      "value": "Categorizing challenge"
+      "value": "Delivery challenge"
     },
     {
       "key": "quest-view.quest-header",

@@ -59,6 +59,23 @@ namespace Assets.Source.Gameplay.Factory
             visualView.SetAction(action);
         }
 
+        public void SetServerAction(
+            EntityAction action)
+        {
+            visualView.SetServerAction(action);
+        }
+
+        public void PredictAction(
+            EntityAction action)
+        {
+            visualView.PredictAction(action);
+        }
+
+        public float PlayDead()
+        {
+            return visualView.PlayDead();
+        }
+
         public void HoldItem(
             ItemAsset item)
         {
@@ -92,6 +109,13 @@ namespace Assets.Source.Gameplay.Factory
             AnimatorOverrideController[] layers)
         {
             visualView.ApplyLayers(layers);
+        }
+
+        public void InitializePlant(
+            PlantInstanceDTO plant,
+            Sprite[] growPhases)
+        {
+            gameObject.AddComponent<PlantView>().Initialize(plant, growPhases, visualView);
         }
 
         public bool Contains(

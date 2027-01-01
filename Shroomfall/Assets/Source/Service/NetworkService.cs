@@ -111,7 +111,7 @@ namespace Assets.Source.Service
                 IsConnected = true;
 
                 if (playerService.Runtime != null)
-                    AsyncHelper.Run(uiService, () => Core.ServiceProvider.Get<SessionService>().ResyncSession());
+                    AsyncHelper.Run(uiService, () => Core.ServiceProvider.Get<CharacterService>().ResyncCharacter());
             });
 
             return Task.CompletedTask;
@@ -224,10 +224,10 @@ namespace Assets.Source.Service
                 NetworkMethod.OnPartyRoomChanged,
                 dto => { Core.ServiceProvider.Get<PartyService>().OnPartyRoomChanged(dto); });
 
-            // --- Session Service ---
+            // --- Character Service ---
             connection.On<SaveGameDTO>(
                 NetworkMethod.OnPlayerRespawned,
-                dto => { Core.ServiceProvider.Get<SessionService>().OnPlayerRespawned(dto); });
+                dto => { Core.ServiceProvider.Get<CharacterService>().OnPlayerRespawned(dto); });
         }
 
         public async Task Send(
@@ -259,6 +259,17 @@ namespace Assets.Source.Service
                     delay *= 2;
                 }
             }
+        }
+
+        // For requests that must not run twice (using an item): no retry, and dropped while disconnected
+        public async Task SendOnce(
+            string method,
+            params object[] args)
+        {
+            if (!IsConnected || connection?.State != HubConnectionState.Connected)
+                return;
+
+            await connection.InvokeCoreAsync(method, args);
         }
 
         private async Task SendEvent(

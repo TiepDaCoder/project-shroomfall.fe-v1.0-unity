@@ -13,6 +13,7 @@ namespace Assets.Source.UI.Feature.HUD
         #region Attributes
         [Header("References")]
         [SerializeField] private TMP_Text moneyText;
+        [SerializeField] private TMP_Text diamondText;
 
         [Header("Count")]
         [SerializeField] private float secondsPerStep = 0.02f;
@@ -105,6 +106,9 @@ namespace Assets.Source.UI.Feature.HUD
         {
             var economic = playerService?.Runtime?.Components?.OfType<EconomicInstanceDTO>().FirstOrDefault();
             int money = economic?.CurrentMoney ?? 0;
+
+            if (diamondText != null)
+                diamondText.text = (economic?.CurrentDiamond ?? 0).ToString();
 
             // First value (load) shows straight away instead of counting up from 0
             if (!initialized)

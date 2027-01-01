@@ -26,15 +26,10 @@ namespace Assets.Source.Service
         private InventoryService inventoryService;
         private UIService uiService;
         private GameService gameService;
-
-        // Item instance id -> (start time, duration), filled by the server's cooldown messages
         private readonly Dictionary<string, (float start, float duration)> cooldowns = new();
-
         private readonly Dictionary<(string classId, TopPlayerType type), Task<List<TopPlayerDTO>>> topPlayerRequests = new();
-        #endregion
-
-        // One request brings every rank a TopPlayerView can show
         public const int TOP_PLAYER_RANKS = 3;
+        #endregion
 
         #region Properties
         public bool IsInitialized { get; private set; } = false;
@@ -263,7 +258,6 @@ namespace Assets.Source.Service
 
                         existingItem.DefinitionID = dto.Item.DefinitionID;
                         existingItem.Amount = dto.Item.Amount;
-                        existingItem.Quality = dto.Item.Quality;
                         existingItem.Durability = dto.Item.Durability;
                         existingItem.EquippedSlot = dto.Item.EquippedSlot;
 
@@ -296,7 +290,6 @@ namespace Assets.Source.Service
             });
         }
 
-        // 1 right after use, falling to 0 when the item is ready again
         public float GetCooldownFraction(
             string itemInstanceId)
         {
@@ -367,10 +360,14 @@ namespace Assets.Source.Service
                     return;
 
                 var economic = Runtime.Components.OfType<EconomicInstanceDTO>().FirstOrDefault();
-                if (economic != null)
-                    economic.CurrentMoney = dto.CurrentMoney;
-                else
-                    Runtime.Components.Add(new EconomicInstanceDTO { CurrentMoney = dto.CurrentMoney });
+                if (economic == null)
+                {
+                    economic = new EconomicInstanceDTO();
+                    Runtime.Components.Add(economic);
+                }
+
+                economic.CurrentMoney = dto.CurrentMoney;
+                economic.CurrentDiamond = dto.CurrentDiamond;
 
                 OnEconomicSync?.Invoke();
             });

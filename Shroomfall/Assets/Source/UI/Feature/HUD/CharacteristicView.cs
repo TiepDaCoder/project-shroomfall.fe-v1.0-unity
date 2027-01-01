@@ -3,6 +3,7 @@ using Assets.Source.Data;
 using Assets.Source.Service;
 using Assets.Source.UI.Component.Effect;
 using Assets.Source.UI.Model;
+using Contract;
 using Contract.DTO.Definition.EntityDomain.Component;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.Enum.MetaDomain.Effect;
@@ -30,6 +31,10 @@ namespace Assets.Source.UI.Feature.HUD
         [Header("Energy")]
         [SerializeField] private Image energyBar;
         [SerializeField] private TMP_Text energyText;
+
+        [Header("Experience")]
+        [SerializeField] private Image experienceBar;
+        [SerializeField] private TMP_Text experienceText;
 
         [Header("Delta")]
         [SerializeField] private FloatingDeltaText deltaPrefab;
@@ -178,6 +183,7 @@ namespace Assets.Source.UI.Feature.HUD
             // Update health and energy.
             UpdateBar(AttributeType.Health, currentValues, maxValues, healthBar, healthText, healthDeltaAnchor);
             UpdateBar(AttributeType.Energy, currentValues, maxValues, energyBar, energyText, energyDeltaAnchor);
+            UpdateExperience(characteristic);
         }
 
         private void EffectSync()
@@ -236,6 +242,23 @@ namespace Assets.Source.UI.Feature.HUD
 
             if (valueText != null)
                 valueText.text = $"{current:0.##} / {max:0.##}";
+        }
+
+        private void UpdateExperience(
+            CharacteristicInstanceDTO characteristic)
+        {
+            // The fraction of Experience is the progress to the next level
+            float progress = Mathf.Clamp01(characteristic.Experience - characteristic.CurrentLevel);
+
+            if (experienceBar != null)
+                experienceBar.fillAmount = progress;
+
+            if (experienceText == null)
+                return;
+
+            // Same formula as the server's CharacteristicInstance.ExperienceToNextLevel
+            float max = Constraint.EXPERIENCE_BASE * Mathf.Pow(characteristic.CurrentLevel, Constraint.EXPERIENCE_EXPONENT);
+            experienceText.text = $"{Mathf.FloorToInt(progress * max + 0.01f)} / {Mathf.CeilToInt(max)}";
         }
 
         private static string FormatRemaining(

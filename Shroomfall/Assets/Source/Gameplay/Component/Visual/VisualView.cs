@@ -1,8 +1,10 @@
 ﻿using Assets.Source.Data;
 using Assets.Source.Enum;
 using Assets.Source.Utility;
+using Contract;
 using Contract.Enum.EntityDomain;
 using System.Collections;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
@@ -26,6 +28,10 @@ namespace Assets.Source.Gameplay.Component.Visual
         [Tooltip("Time spent solid Red")][SerializeField] private float redStageDuration = 0.05f;
         [Tooltip("Time spent solid Black")][SerializeField] private float blackStageDuration = 0.05f;
 
+        private const float WINDUP_FLASH_SPEED = 4f;
+        private const float WINDUP_FLASH_AMOUNT = 0.7f;
+        private const float SERVER_ECHO_SECONDS = 1f; // longest delay after which the server's copy of a predicted attack is still skipped
+
         private Coroutine damageRoutine;
 
         private static readonly int FlashAmountId = Shader.PropertyToID("_FlashAmount");
@@ -39,9 +45,15 @@ namespace Assets.Source.Gameplay.Component.Visual
 
         private EntityAction currentAction = EntityAction.IDLE;
         private EntityDirection currentDirection = EntityDirection.DOWN;
+
+        private bool isPredicting;
+        private float predictedEnd;
+        private float echoEnd;
+        private EntityAction actionAfterPrediction;
         #endregion
 
         #region Properties
+        public bool IsAttacking => IsAttack(currentAction);
         #endregion
 
         #region Methods
@@ -53,7 +65,12 @@ namespace Assets.Source.Gameplay.Component.Visual
 
         private void Update()
         {
+            if (!isPredicting || Time.time < predictedEnd)
+                return;
 
+            isPredicting = false;
+            if (IsAttacking)
+                SetAction(actionAfterPrediction);
         }
 
         private void LateUpdate()
@@ -169,6 +186,26 @@ namespace Assets.Source.Gameplay.Component.Visual
                 itemRenderer.sortingOrder = skinRenderer.sortingOrder + count + 1;
         }
 
+        // Shows one picture instead of the animation; null goes back to the animation
+        public void SetStillSprite(
+            Sprite sprite)
+        {
+            bool isStill = sprite != null;
+            if (isStill)
+                skinRenderer.sprite = sprite;
+
+            if (skinAnimator.enabled != isStill)
+                return;
+
+            skinAnimator.enabled = !isStill;
+            if (isStill)
+                return;
+
+            // An animator forgets its parameters while it is disabled
+            SetAnimatorAction(skinAnimator, currentAction);
+            SetAnimatorDirection(skinAnimator, DirectionHelper.DirectionToVector(currentDirection));
+        }
+
         public bool Contains(
             Vector2 worldPosition)
         {
@@ -186,8 +223,53 @@ namespace Assets.Source.Gameplay.Component.Visual
         public void HoldItem(
             ItemAsset item)
         {
-            if (itemAnimator != null)
-                itemAnimator.runtimeAnimatorController = item != null ? item.animatorOverride : null;
+            var controller = item != null ? item.animatorOverride : null;
+            if (itemAnimator == null || itemAnimator.runtimeAnimatorController == controller)
+                return;
+
+            // A new controller starts from default parameters: restore the current pose
+            itemAnimator.runtimeAnimatorController = controller;
+            SetAnimatorAction(itemAnimator, currentAction);
+            SetAnimatorDirection(itemAnimator, DirectionHelper.DirectionToVector(currentDirection));
+        }
+
+        // Plays the local player's attack before the server confirms it, for as long as the server will
+        public void PredictAction(
+            EntityAction action)
+        {
+            if (!IsAttack(action))
+                return;
+
+            if (!isPredicting)
+                actionAfterPrediction = IsAttacking ? EntityAction.IDLE : currentAction;
+
+            isPredicting = true;
+            predictedEnd = Time.time + Constraint.LOCK_ACTION_DURATION;
+            echoEnd = Time.time + SERVER_ECHO_SECONDS;
+            SetAction(action);
+        }
+
+        public void SetServerAction(
+            EntityAction action)
+        {
+            // The server's copy of an attack that already played here
+            if (IsAttack(action) && Time.time < echoEnd)
+                return;
+
+            // Sent before the server knew about the attack: must not cut it short
+            if (isPredicting && action is (EntityAction.IDLE or EntityAction.RUN))
+            {
+                actionAfterPrediction = action;
+                return;
+            }
+
+            SetAction(action);
+        }
+
+        private static bool IsAttack(
+            EntityAction action)
+        {
+            return action is EntityAction.SWING or EntityAction.SHOOT or EntityAction.CAST;
         }
 
         public void SetAction(
@@ -211,6 +293,34 @@ namespace Assets.Source.Gameplay.Component.Visual
             if (layerAnimators != null)
                 foreach (var animator in layerAnimators)
                     SetAnimatorAction(animator, action);
+
+            if (action == EntityAction.WINDUP)
+                StartCoroutine(WindupFlashSequence());
+        }
+
+        public float PlayDead()
+        {
+            var clip = FindDeadClip();
+            if (clip == null)
+                return 0f;
+
+            SetAction(EntityAction.DEAD);
+
+            // Every action shares one state whose time keeps running, so a non-looping clip would start on its last frame
+            skinAnimator.Play(skinAnimator.GetCurrentAnimatorStateInfo(0).fullPathHash, 0, 0f);
+            return clip.length;
+        }
+
+        private AnimationClip FindDeadClip()
+        {
+            if (skinAnimator == null || skinAnimator.runtimeAnimatorController is not AnimatorOverrideController controller)
+                return null;
+
+            string clipName = $"dead-{currentDirection.ToString().ToLowerInvariant()}";
+            var overrides = new List<KeyValuePair<AnimationClip, AnimationClip>>(controller.overridesCount);
+            controller.GetOverrides(overrides);
+
+            return overrides.Find(pair => pair.Key != null && pair.Key.name == clipName).Value;
         }
 
         public void SetDirection(
@@ -235,7 +345,8 @@ namespace Assets.Source.Gameplay.Component.Visual
             if (animator == null || animator.runtimeAnimatorController == null)
                 return;
 
-            int actionInt = (int)action;
+            // A windup has no animation of its own, it flashes the idle one
+            int actionInt = (int)(action == EntityAction.WINDUP ? EntityAction.IDLE : action);
 
             animator.SetFloat("Action", actionInt);
         }
@@ -251,9 +362,6 @@ namespace Assets.Source.Gameplay.Component.Visual
             animator.SetFloat("MoveY", direction.y);
         }
 
-        /// <summary>
-        /// Hard-stepped retro pixel color sequence: White -> Red -> Black -> Normal
-        /// </summary>
         private IEnumerator DamageFlashSequence()
         {
             // 1. STAGE WHITE (Full Intensity)
@@ -280,6 +388,30 @@ namespace Assets.Source.Gameplay.Component.Visual
             SetLayerFlash(0f, Color.clear);
 
             damageRoutine = null;
+        }
+
+        private IEnumerator WindupFlashSequence()
+        {
+            float elapsed = 0f;
+            while (currentAction == EntityAction.WINDUP)
+            {
+                // A damage flash in progress goes first
+                if (damageRoutine == null)
+                {
+                    float amount = Mathf.PingPong(elapsed * WINDUP_FLASH_SPEED, WINDUP_FLASH_AMOUNT);
+                    SetFlash(skinRenderer, skinBlock, amount, Color.red);
+                    SetLayerFlash(amount, Color.red);
+                }
+
+                elapsed += Time.deltaTime;
+                yield return null;
+            }
+
+            if (damageRoutine == null)
+            {
+                SetFlash(skinRenderer, skinBlock, 0f, Color.clear);
+                SetLayerFlash(0f, Color.clear);
+            }
         }
 
         private void SetLayerFlash(

@@ -236,7 +236,9 @@ namespace Assets.Source.UI.Feature.Common
         {
             selectedRun = null;
             selectedRunId = null;
-            selectedLevel = 0;
+            runNameText.gameObject.SetActive(false);
+            runDescriptionText.gameObject.SetActive(false);
+            SelectLevel(0);
             runSelectionPage.SetActive(true);
             levelSelectionPage.SetActive(false);
         }
@@ -252,6 +254,8 @@ namespace Assets.Source.UI.Feature.Common
             selectedRunId = runId;
             runNameText.text = definitionService.GetLocalizedText($"run.{runId}.name");
             runDescriptionText.text = definitionService.GetLocalizedText($"run.{runId}.description");
+            runNameText.gameObject.SetActive(true);
+            runDescriptionText.gameObject.SetActive(true);
             foreach (var m in runMaps)
                 m.Map.SetActive(m == map);
 
@@ -297,6 +301,8 @@ namespace Assets.Source.UI.Feature.Common
 
             levelNameText.text = definitionService.GetLocalizedText(text?.NameKey);
             levelDescriptionText.text = definitionService.GetLocalizedText(text?.DescriptionKey);
+            levelNameText.gameObject.SetActive(level > 0);
+            levelDescriptionText.gameObject.SetActive(level > 0);
         }
 
         private LocalizedTextDTO LevelText(

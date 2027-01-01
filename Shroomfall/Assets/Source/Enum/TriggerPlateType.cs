@@ -9,5 +9,8 @@
         TutorialBoat,
         TutorialOldMan,
         Dialogue,
+        Cooking,
+        Upgrading,
+        Storage,
     }
 }

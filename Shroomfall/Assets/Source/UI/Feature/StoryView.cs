@@ -47,7 +47,7 @@ namespace Assets.Source.UI.Feature
         {
             canvas.SetActive(service.ShowStory);
 
-            // Left early (e.g. kicked to the main menu): the story must not go on and load the session
+            // Left early (e.g. kicked to the main menu): the story must not go on and load the character
             if (!service.ShowStory)
                 Stop();
             else
@@ -65,9 +65,9 @@ namespace Assets.Source.UI.Feature
                 }
                 catch
                 {
-                    // The session did not load: back to the list instead of staying on a finished story
+                    // The character did not load: back to the list instead of staying on a finished story
                     if (uiService.State == UIState.Story)
-                        uiService.SetState(UIState.ListSession);
+                        uiService.SetState(UIState.ListCharacter);
                     throw;
                 }
             }));

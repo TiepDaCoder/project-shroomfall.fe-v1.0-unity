@@ -4,6 +4,8 @@ using Assets.Source.Enum;
 using Assets.Source.Gameplay.Component.Visual;
 using Assets.Source.Service;
 using Assets.Source.Utility;
+using Contract;
+using Contract.DTO.Definition.EntityDomain.Component;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.Enum.EntityDomain;
 using Contract.Enum.MetaDomain.Item;
@@ -26,8 +28,6 @@ namespace Assets.Source.Gameplay.Component.Input
         [SerializeField] private EntityCatalogSO entityCatalog;
         [SerializeField] private SpriteRenderer placementPreviewRenderer;
 
-        private const float PLACEMENT_GRID_SIZE = 0.5f;
-
         private DefinitionService definitionService;
         private PlayerService playerService;
         private InventoryService inventoryService;
@@ -43,6 +43,7 @@ namespace Assets.Source.Gameplay.Component.Input
         private Vector2 lastSentDir;
         private bool lastWasMoving = false;
         private bool isPlacementMode;
+        private bool isPlantingSeed;
         private string pendingPickupId;
         #endregion
 
@@ -119,6 +120,15 @@ namespace Assets.Source.Gameplay.Component.Input
                 if (mouse != null && mouse.leftButton.wasPressedThisFrame)
                 {
                     Vector2 snappedPosition = placementPreviewRenderer.transform.position;
+
+                    // A plant already stands here: check or harvest it, and keep the seed in hand
+                    string plantId = isPlantingSeed && IsInPersonalRoom() ? entityService.FindPlantAt(snappedPosition) : null;
+                    if (plantId != null)
+                    {
+                        ClickWorldObject(plantId);
+                        return;
+                    }
+
                     OnItemUsed(snappedPosition);
                     CancelPlacement();
                     // Consume the click: falling through would send a second, unsnapped use
@@ -158,14 +168,13 @@ namespace Assets.Source.Gameplay.Component.Input
                 screenMouse.z = Mathf.Abs(mainCamera.transform.position.z);
                 Vector3 worldMouse = mainCamera.ScreenToWorldPoint(screenMouse);
 
-                // In the player's own room, clicking a placed object picks it back up instead of using the held item
+                // In the player's own room, clicking a placed object picks it up or harvests it instead of using the held item
                 if (IsInPersonalRoom())
                 {
                     string worldObjectId = entityService.FindWorldObjectAt(worldMouse);
                     if (!string.IsNullOrEmpty(worldObjectId))
                     {
-                        if (worldObjectId != pendingPickupId)
-                            PickUpWorldObject(worldObjectId);
+                        ClickWorldObject(worldObjectId);
                         return;
                     }
                 }
@@ -189,12 +198,13 @@ namespace Assets.Source.Gameplay.Component.Input
                 if (visualView != null)
                 {
                     visualView.SetDirection(facing);
-                    visualView.SetAction(action);
+                    if (!visualView.IsAttacking)
+                        visualView.SetAction(action);
                 }
             }
             else
             {
-                if (visualView != null)
+                if (visualView != null && !visualView.IsAttacking)
                 {
                     visualView.SetAction(EntityAction.IDLE);
                 }
@@ -286,7 +296,8 @@ namespace Assets.Source.Gameplay.Component.Input
                 return;
 
             isPlacementMode = true;
-            placementPreviewRenderer.sprite = asset.icon;
+            isPlantingSeed = definitionService.GetEntityDefinition(placedEntityID)?.Components.OfType<PlantDefinitionDTO>().Any() == true;
+            placementPreviewRenderer.sprite = isPlantingSeed && asset.growPhases?.Length > 0 ? asset.growPhases[0] : asset.icon;
             placementPreviewRenderer.enabled = true;
         }
 
@@ -308,10 +319,13 @@ namespace Assets.Source.Gameplay.Component.Input
         private Vector2 GetSnappedPosition(
             Vector2 position)
         {
-            // Must match the server's placement grid (ItemService.PLACEMENT_GRID_SIZE)
+            // Seeds go in the middle of a soil cell (ItemService.SnapToCellCenter)
+            if (isPlantingSeed)
+                return new Vector2(Mathf.Floor(position.x) + 0.5f, Mathf.Floor(position.y) + 0.5f);
+
             return new Vector2(
-                Mathf.Round(position.x / PLACEMENT_GRID_SIZE) * PLACEMENT_GRID_SIZE,
-                Mathf.Round(position.y / PLACEMENT_GRID_SIZE) * PLACEMENT_GRID_SIZE
+                Mathf.Round(position.x / Constraint.PLACEMENT_GRID_SIZE) * Constraint.PLACEMENT_GRID_SIZE,
+                Mathf.Round(position.y / Constraint.PLACEMENT_GRID_SIZE) * Constraint.PLACEMENT_GRID_SIZE
             );
         }
 
@@ -337,6 +351,24 @@ namespace Assets.Source.Gameplay.Component.Input
             {
                 await inventoryService.UseItem(direction);
             });
+        }
+
+        private void ClickWorldObject(
+            string entityInstanceId)
+        {
+            if (IsGrowing(entityInstanceId, out var plant))
+                plant.ShowRemainingTime();
+            else if (entityInstanceId != pendingPickupId)
+                PickUpWorldObject(entityInstanceId);
+        }
+
+        private bool IsGrowing(
+            string entityInstanceId,
+            out PlantView plant)
+        {
+            var view = entityService.GetView(entityInstanceId);
+            plant = view != null ? view.GetComponent<PlantView>() : null;
+            return plant != null && !plant.IsRipe;
         }
 
         private void PickUpWorldObject(
@@ -370,7 +402,8 @@ namespace Assets.Source.Gameplay.Component.Input
             {
                 Vector3 screenMouse = mouse.position.ReadValue();
                 screenMouse.z = Mathf.Abs(mainCamera.transform.position.z);
-                canPick = !string.IsNullOrEmpty(entityService.FindWorldObjectAt(mainCamera.ScreenToWorldPoint(screenMouse)));
+                string worldObjectId = entityService.FindWorldObjectAt(mainCamera.ScreenToWorldPoint(screenMouse));
+                canPick = !string.IsNullOrEmpty(worldObjectId) && !IsGrowing(worldObjectId, out _);
             }
 
             if (canPick)

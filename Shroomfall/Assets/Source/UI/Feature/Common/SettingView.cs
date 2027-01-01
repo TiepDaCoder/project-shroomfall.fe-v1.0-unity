@@ -54,7 +54,7 @@ namespace Assets.Source.UI.Feature.Common
         private AudioService audioService;
         private ScreenService screenService;
         private GameService gameService;
-        private SessionService sessionService;
+        private CharacterService characterService;
 
         public static SettingView Instance { get; private set; }
         #endregion
@@ -82,7 +82,7 @@ namespace Assets.Source.UI.Feature.Common
             audioService = ServiceProvider.Get<AudioService>();
             screenService = ServiceProvider.Get<ScreenService>();
             gameService = ServiceProvider.Get<GameService>();
-            sessionService = ServiceProvider.Get<SessionService>();
+            characterService = ServiceProvider.Get<CharacterService>();
 
             // UI Service
             uiService.OnSettingRequested += Open;
@@ -216,9 +216,9 @@ namespace Assets.Source.UI.Feature.Common
             {
                 try
                 {
-                    // Server releases the session before the client leaves;
-                    await sessionService.UnloadSession();
-                    await gameService.ReturnToSessionList();
+                    // Server releases the character before the client leaves;
+                    await characterService.UnloadCharacter();
+                    await gameService.ReturnToCharacterList();
                 }
                 catch
                 {

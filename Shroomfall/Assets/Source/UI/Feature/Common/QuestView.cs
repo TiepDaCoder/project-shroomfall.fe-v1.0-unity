@@ -13,6 +13,7 @@ using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Serialization;
 using UnityEngine.UI;
 
 namespace Assets.Source.UI.Feature.Common
@@ -32,8 +33,10 @@ namespace Assets.Source.UI.Feature.Common
         [Header("Buttons")]
         [SerializeField] private Button closeButton;
         [SerializeField] private Button identificationTabButton;
-        [SerializeField] private Button categorizingTabButton;
-        [SerializeField] private Button shootingTabButton;
+        [FormerlySerializedAs("categorizingTabButton")]
+        [SerializeField] private Button deliveryTabButton;
+        [FormerlySerializedAs("shootingTabButton")]
+        [SerializeField] private Button expeditionTabButton;
 
         [Header("Search")]
         [SerializeField] private TMP_InputField searchField;
@@ -101,8 +104,8 @@ namespace Assets.Source.UI.Feature.Common
             questTabButton.onClick.AddListener(() => ShowMainTab(false));
             progressTabButton.onClick.AddListener(() => ShowMainTab(true));
             identificationTabButton.onClick.AddListener(() => ShowTab(QuestType.Identification));
-            categorizingTabButton.onClick.AddListener(() => ShowTab(QuestType.Categorizing));
-            shootingTabButton.onClick.AddListener(() => ShowTab(QuestType.Shooting));
+            deliveryTabButton.onClick.AddListener(() => ShowTab(QuestType.Delivery));
+            expeditionTabButton.onClick.AddListener(() => ShowTab(QuestType.Expedition));
             gachaCloseButton.onClick.AddListener(CloseGachaPopup);
 
             // Search on submit/deselect, not per keystroke
@@ -124,8 +127,8 @@ namespace Assets.Source.UI.Feature.Common
             questTabButton.onClick.RemoveAllListeners();
             progressTabButton.onClick.RemoveAllListeners();
             identificationTabButton.onClick.RemoveAllListeners();
-            categorizingTabButton.onClick.RemoveAllListeners();
-            shootingTabButton.onClick.RemoveAllListeners();
+            deliveryTabButton.onClick.RemoveAllListeners();
+            expeditionTabButton.onClick.RemoveAllListeners();
             gachaCloseButton.onClick.RemoveAllListeners();
             searchField.onEndEdit.RemoveAllListeners();
 
@@ -190,8 +193,8 @@ namespace Assets.Source.UI.Feature.Common
             questTabButton.interactable = isInteractable && isProgressTab;
             progressTabButton.interactable = isInteractable && !isProgressTab;
             identificationTabButton.interactable = isInteractable && currentType != QuestType.Identification;
-            categorizingTabButton.interactable = isInteractable && currentType != QuestType.Categorizing;
-            shootingTabButton.interactable = isInteractable && currentType != QuestType.Shooting;
+            deliveryTabButton.interactable = isInteractable && currentType != QuestType.Delivery;
+            expeditionTabButton.interactable = isInteractable && currentType != QuestType.Expedition;
         }
         #endregion
 
@@ -311,7 +314,7 @@ namespace Assets.Source.UI.Feature.Common
                 foreach (var (entry, quest) in rows)
                 {
                     var item = Instantiate(questProgressItemPrefab, progressContent);
-                    item.Render(entry, quest, () => Claim(item, quest));
+                    item.Render(entry, quest, () => Claim(item, entry, quest));
                     progressItems.Add(item);
                 }
             });
@@ -319,6 +322,7 @@ namespace Assets.Source.UI.Feature.Common
 
         private void Claim(
             QuestProgressItem item,
+            QuestProgressEntryDTO entry,
             QuestInstanceDTO quest)
         {
             // Block double claims; the Rewarded sync removes the row on success
@@ -329,6 +333,10 @@ namespace Assets.Source.UI.Feature.Common
             {
                 try
                 {
+                    // A delivery is handed in and rewarded with the same click
+                    if (entry.Status == QuestProgressStatus.InProgress)
+                        await questService.DeliverQuest(quest.Id);
+
                     var reward = await questService.ClaimReward(quest.Id);
 
                     // The view may have closed while the claim was in flight
@@ -428,7 +436,7 @@ namespace Assets.Source.UI.Feature.Common
             gachaItemIcon.sprite = itemCatalog.TryGet(result.DefinitionID, out ItemAsset resultAsset)
                 ? resultAsset.icon
                 : null;
-            gachaResultText.text = $"x{result.Amount} ({result.Quality})";
+            gachaResultText.text = $"x{result.Amount}";
             gachaCloseButton.gameObject.SetActive(true);
             gachaCoroutine = null;
         }

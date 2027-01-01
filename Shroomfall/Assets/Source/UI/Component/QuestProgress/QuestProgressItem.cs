@@ -2,11 +2,13 @@
 using Assets.Source.Data;
 using Assets.Source.Service;
 using Assets.Source.UI.Component.Quest;
+using Contract;
 using Contract.DTO.Runtime.EntityDomain.Component;
 using Contract.DTO.Runtime.MetaDomain;
 using Contract.Enum.EntityDomain;
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -39,6 +41,8 @@ namespace Assets.Source.UI.Component.QuestProgress
         [SerializeField] private UnityEngine.UI.Button claimButton;
 
         private LocalizeService localizeService;
+        private InventoryService inventoryService;
+        private GameService gameService;
         private QuestInstanceDTO quest;
         private QuestProgressEntryDTO entry;
         private DateTime createdAtUtc;
@@ -54,9 +58,12 @@ namespace Assets.Source.UI.Component.QuestProgress
         private void Awake()
         {
             localizeService = ServiceProvider.Get<LocalizeService>();
+            inventoryService = ServiceProvider.Get<InventoryService>();
+            gameService = ServiceProvider.Get<GameService>();
 
             // Services
             localizeService.OnLocaleChanged += RenderDescription;
+            inventoryService.OnChanged += RenderProgress;
 
             // Buttons
             claimButton.onClick.AddListener(() => onClaim?.Invoke());
@@ -66,6 +73,7 @@ namespace Assets.Source.UI.Component.QuestProgress
         {
             // Services
             localizeService.OnLocaleChanged -= RenderDescription;
+            inventoryService.OnChanged -= RenderProgress;
 
             // Buttons
             claimButton.onClick.RemoveAllListeners();
@@ -88,7 +96,6 @@ namespace Assets.Source.UI.Component.QuestProgress
             this.quest = quest;
             this.onClaim = onClaim;
 
-            claimButton.gameObject.SetActive(entry.Status == QuestProgressStatus.Completed);
             claimButton.interactable = true;
 
             createdAtUtc = QuestItem.ToUtc(quest.CreatedAt);
@@ -133,20 +140,47 @@ namespace Assets.Source.UI.Component.QuestProgress
 
         private void RenderProgress()
         {
+            if (entry == null || quest == null)
+                return;
+
             var identification = entry.IdentificationProgress;
+            var expedition = entry.ExpeditionProgress;
+            var deliveryItems = quest.DeliveryConfig?.Items;
             bool completed = entry.Status == QuestProgressStatus.Completed || entry.Status == QuestProgressStatus.Rewarded;
+            bool canDeliver = false;
 
             if (identification != null)
             {
                 progressBar.fillAmount = identification.Percentage / 100f;
                 progressText.text = $"{identification.CorrectDefeatCount}/{identification.RequiredDefeatCount}";
             }
-            else
+            else if (expedition != null)
             {
-                // Categorizing/Shooting have no partial progress: done or not
-                progressBar.fillAmount = completed ? 1f : 0f;
-                progressText.text = entry.Status.ToString();
+                progressBar.fillAmount = (float)expedition.ClearedLevelCount / Mathf.Max(1, expedition.RequiredLevelCount);
+                progressText.text = $"{expedition.ClearedLevelCount}/{expedition.RequiredLevelCount}";
             }
+            else if (deliveryItems != null)
+            {
+                // Items already handed in have left the inventory
+                int required = deliveryItems.Sum(x => x.Quantity);
+                int held = completed ? required : deliveryItems.Sum(x => Mathf.Min(x.Quantity, CountHeld(x.ItemDefinitionId)));
+                progressBar.fillAmount = (float)held / Mathf.Max(1, required);
+                progressText.text = $"{held}/{required}";
+                canDeliver = entry.Status == QuestProgressStatus.InProgress
+                    && held >= required
+                    && gameService.CurrentRoomId == Constraint.DELIVERY_ROOM_DEFINITION_ID;
+            }
+
+            claimButton.gameObject.SetActive(entry.Status == QuestProgressStatus.Completed || canDeliver);
+        }
+
+        // Equipped items can't be delivered, same rule as the server
+        private int CountHeld(
+            string itemDefinitionId)
+        {
+            return inventoryService.IndexedInventory
+                .Where(x => x != null && x.DefinitionID == itemDefinitionId && !x.EquippedSlot.HasValue)
+                .Sum(x => x.Amount);
         }
         #endregion
     }

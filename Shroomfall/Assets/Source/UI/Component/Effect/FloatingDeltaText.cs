@@ -38,8 +38,15 @@ namespace Assets.Source.UI.Component.Effect
         public void Play(
             float delta)
         {
-            text.text = delta > 0f ? $"+{delta:0.##}" : $"{delta:0.##}";
-            baseColor = delta > 0f ? gainColor : lossColor;
+            Play(delta > 0f ? $"+{delta:0.##}" : $"{delta:0.##}", delta > 0f ? gainColor : lossColor);
+        }
+
+        public void Play(
+            string message,
+            Color color)
+        {
+            text.text = message;
+            baseColor = color;
             text.color = baseColor;
             startPosition = rectTransform.anchoredPosition;
             elapsed = 0f;

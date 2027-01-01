@@ -3,6 +3,7 @@ using Assets.Source.Enum;
 using Assets.Source.Service;
 using Assets.Source.Utility;
 using UnityEngine;
+using UnityEngine.Serialization;
 using UnityEngine.UI;
 
 namespace Assets.Source.UI.Feature
@@ -14,7 +15,7 @@ namespace Assets.Source.UI.Feature
         [SerializeField] private GameObject canvas;
 
         [Header("Buttons")]
-        [SerializeField] private Button sessionsButton;
+        [SerializeField, FormerlySerializedAs("sessionsButton")] private Button charactersButton;
         [SerializeField] private Button signInButton;
         [SerializeField] private Button signUpButton;
         [SerializeField] private Button settingButton;
@@ -47,7 +48,7 @@ namespace Assets.Source.UI.Feature
             uiService.OnGlobalInteractableChanged += SetInteractable;
 
             // Buttons
-            sessionsButton.onClick.AddListener(OnSessionsClicked);
+            charactersButton.onClick.AddListener(OnCharactersClicked);
             signInButton.onClick.AddListener(OnSignInClicked);
             signUpButton.onClick.AddListener(OnSignUpClicked);
             settingButton.onClick.AddListener(OnSettingClicked);
@@ -59,7 +60,7 @@ namespace Assets.Source.UI.Feature
             youtubeButton.onClick.AddListener(OnYoutubeClicked);
 
             // The intro sets MainMenu before this scene finishes loading, so that first state change is missed
-            RefreshSessionsButton();
+            RefreshCharactersButton();
         }
 
         private void OnDestroy()
@@ -69,7 +70,7 @@ namespace Assets.Source.UI.Feature
             uiService.OnGlobalInteractableChanged -= SetInteractable;
 
             // Buttons
-            sessionsButton.onClick.RemoveListener(OnSessionsClicked);
+            charactersButton.onClick.RemoveListener(OnCharactersClicked);
             signInButton.onClick.RemoveListener(OnSignInClicked);
             signUpButton.onClick.RemoveListener(OnSignUpClicked);
             settingButton.onClick.RemoveListener(OnSettingClicked);
@@ -85,19 +86,19 @@ namespace Assets.Source.UI.Feature
             UIService service)
         {
             canvas.SetActive(service.ShowMainMenu);
-            RefreshSessionsButton();
+            RefreshCharactersButton();
         }
 
-        // Only signed-in players have sessions to open
-        private void RefreshSessionsButton()
+        // Only signed-in players have characters to open
+        private void RefreshCharactersButton()
         {
-            sessionsButton.gameObject.SetActive(!string.IsNullOrEmpty(authService.Token?.AccessToken));
+            charactersButton.gameObject.SetActive(!string.IsNullOrEmpty(authService.Token?.AccessToken));
         }
 
         private void SetInteractable(
             bool interactable)
         {
-            sessionsButton.interactable = interactable;
+            charactersButton.interactable = interactable;
             signInButton.interactable = interactable;
             signUpButton.interactable = interactable;
             settingButton.interactable = interactable;
@@ -109,11 +110,11 @@ namespace Assets.Source.UI.Feature
             youtubeButton.interactable = interactable;
         }
 
-        private void OnSessionsClicked()
+        private void OnCharactersClicked()
         {
-            // Still connected when coming back from the session list; Start would open a second connection
+            // Still connected when coming back from the character list; Start would open a second connection
             if (networkService.IsConnected)
-                uiService.SetState(UIState.ListSession);
+                uiService.SetState(UIState.ListCharacter);
             else
                 gameService.Start();
         }
